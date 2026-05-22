@@ -1,0 +1,2001 @@
+order_id,customer_id,order_date,status,total_amount,payment_method,country,city,region
+1,558,2024-03-10,cancelled,266.32,PayPal,Jordan,Irbid,Middle East
+2,430,2024-09-21,processing,425.14,Credit Card,UAE,Abu Dhabi,Middle East
+3,46,2024-02-16,completed,3234.1,Credit Card,China,Beijing,Asia
+4,353,2024-10-20,refunded,2570.88,PayPal,China,Guangzhou,Asia
+5,262,2023-07-28,completed,270.14,Bank Transfer,New Zealand,Christchurch,Oceania
+6,196,2023-02-22,completed,2564.59,PayPal,Egypt,Cairo,Middle East
+7,246,2024-07-19,completed,1792.69,Digital Wallet,Kenya,Nakuru,Africa
+8,424,2023-02-16,cancelled,990.52,Credit Card,Tunisia,Sousse,Middle East
+9,252,2024-05-26,cancelled,3392.24,Bank Transfer,Egypt,Aswan,Middle East
+10,501,2023-07-08,cancelled,383.35,Bank Transfer,South Korea,Daejeon,Asia
+11,423,2023-05-21,refunded,510.68,Credit Card,UAE,Sharjah,Middle East
+12,383,2023-03-03,cancelled,1441.7,Bank Transfer,Poland,Warsaw,Europe
+13,259,2023-12-29,completed,1138.72,PayPal,Italy,Milan,Europe
+14,232,2023-11-04,refunded,766.8,Credit Card,Tunisia,Sfax,Middle East
+15,488,2023-02-27,refunded,1744.84,Credit Card,Oman,Sohar,Middle East
+16,44,2023-08-24,completed,2764.15,Bank Transfer,Nigeria,Abuja,Africa
+17,554,2023-12-06,completed,967.03,Digital Wallet,UK,London,Europe
+18,407,2023-12-01,completed,2245.28,Bank Transfer,Egypt,Aswan,Middle East
+19,76,2023-03-26,completed,1547.01,Credit Card,Malaysia,Penang,Asia
+20,92,2023-12-29,cancelled,1822.47,Credit Card,Indonesia,Jakarta,Asia
+21,496,2023-03-20,completed,937.95,Credit Card,Egypt,Cairo,Middle East
+22,341,2024-09-27,completed,2025.13,PayPal,Tunisia,Sousse,Middle East
+23,288,2024-02-07,completed,2828.05,Credit Card,France,Paris,Europe
+24,434,2024-01-22,completed,3244.7,PayPal,UAE,Sharjah,Middle East
+25,441,2023-04-19,completed,954.08,Credit Card,Saudi Arabia,Dammam,Middle East
+26,88,2023-04-29,processing,1939.75,Credit Card,Poland,Warsaw,Europe
+27,118,2023-01-24,completed,556.4,Bank Transfer,Qatar,Lusail,Middle East
+28,339,2024-07-27,completed,564.53,PayPal,Morocco,Rabat,Middle East
+29,203,2024-04-05,cancelled,1694.06,PayPal,Kuwait,Salmiya,Middle East
+30,402,2024-08-24,completed,1465.61,PayPal,Nigeria,Ibadan,Africa
+31,188,2024-01-18,refunded,3985.98,Credit Card,UK,Birmingham,Europe
+32,394,2024-07-29,completed,1263.12,Bank Transfer,Bangladesh,Sylhet,Asia
+33,469,2024-08-02,processing,3851.21,Digital Wallet,Bahrain,Hamad Town,Middle East
+34,34,2024-04-05,completed,217.78,PayPal,Ethiopia,Mekelle,Africa
+35,360,2024-12-28,cancelled,2233.5,Bank Transfer,Italy,Naples,Europe
+36,422,2023-03-02,completed,1703.4,Bank Transfer,Vietnam,Ho Chi Minh,Asia
+37,592,2024-10-09,completed,3310.33,Bank Transfer,Turkey,Bursa,Europe
+38,367,2023-03-06,cancelled,1122.2,PayPal,Ghana,Accra,Africa
+39,497,2023-12-18,refunded,52.24,Digital Wallet,Spain,Valencia,Europe
+40,162,2024-03-27,completed,2484.66,Credit Card,Poland,Lodz,Europe
+41,240,2024-03-15,refunded,174.32,Credit Card,Qatar,Al Khor,Middle East
+42,232,2024-06-15,refunded,494.14,PayPal,Tunisia,Sfax,Middle East
+43,433,2024-12-11,completed,366.73,Cash on Delivery,Sweden,Malmö,Europe
+44,105,2023-04-16,completed,2040.07,PayPal,Nigeria,Lagos,Africa
+45,156,2024-02-26,cancelled,2975.71,Bank Transfer,Bahrain,Hamad Town,Middle East
+46,28,2024-11-05,completed,2631.79,Credit Card,Tunisia,Sfax,Middle East
+47,75,2023-01-18,cancelled,461.68,Credit Card,South Korea,Incheon,Asia
+48,408,2024-06-02,completed,2497.51,Bank Transfer,Jordan,Zarqa,Middle East
+49,445,2023-04-29,completed,1838.01,Cash on Delivery,Canada,Montreal,North America
+50,66,2023-09-27,processing,97.32,Cash on Delivery,France,Nice,Europe
+51,581,2023-06-20,completed,2711.47,Credit Card,Morocco,Tangier,Middle East
+52,184,2023-02-06,cancelled,1380.08,Digital Wallet,Colombia,Medellín,South America
+53,290,2023-11-15,completed,1868.12,Credit Card,Spain,Madrid,Europe
+54,386,2023-11-11,completed,3948.04,Credit Card,USA,Los Angeles,North America
+55,64,2024-03-21,refunded,1877.49,Credit Card,Egypt,Luxor,Middle East
+56,279,2023-08-28,completed,345.41,Credit Card,South Korea,Daejeon,Asia
+57,367,2023-08-01,completed,858.43,Credit Card,Ghana,Accra,Africa
+58,267,2023-06-28,completed,1375.98,PayPal,South Korea,Busan,Asia
+59,266,2023-03-18,completed,924.44,Credit Card,Thailand,Bangkok,Asia
+60,52,2023-06-22,cancelled,4806.99,PayPal,Bangladesh,Chittagong,Asia
+61,564,2024-05-05,completed,1610.87,Credit Card,Jordan,Aqaba,Middle East
+62,580,2024-05-29,completed,2460.76,PayPal,Bahrain,Hamad Town,Middle East
+63,239,2023-06-13,completed,1105.72,Credit Card,Turkey,Istanbul,Europe
+64,178,2023-06-30,completed,1196.39,Cash on Delivery,Egypt,Giza,Middle East
+65,39,2023-04-03,completed,3800.88,Credit Card,India,Bangalore,Asia
+66,345,2023-11-06,completed,1974.24,Credit Card,Iraq,Baghdad,Middle East
+67,180,2024-01-23,completed,1213.04,Digital Wallet,Kuwait,Kuwait City,Middle East
+68,107,2024-05-23,completed,264.3,PayPal,Iraq,Mosul,Middle East
+69,91,2024-12-26,refunded,2397.76,Bank Transfer,UAE,Al Ain,Middle East
+70,430,2023-06-20,completed,610.88,Cash on Delivery,UAE,Abu Dhabi,Middle East
+71,385,2023-06-14,processing,3938.35,Credit Card,Malaysia,Kuala Lumpur,Asia
+72,99,2023-02-20,completed,2631.74,Cash on Delivery,Jordan,Amman,Middle East
+73,272,2023-04-04,refunded,2608.04,Cash on Delivery,USA,Phoenix,North America
+74,555,2024-02-28,processing,2413.46,Cash on Delivery,Colombia,Barranquilla,South America
+75,81,2024-02-09,processing,3406.19,Credit Card,Argentina,Córdoba,South America
+76,566,2023-11-30,completed,2964.96,Cash on Delivery,Spain,Valencia,Europe
+77,485,2023-02-08,completed,1571.41,Credit Card,Spain,Bilbao,Europe
+78,101,2023-08-22,completed,3255.16,Credit Card,Jordan,Amman,Middle East
+79,519,2024-02-18,completed,2857.26,Digital Wallet,New Zealand,Auckland,Oceania
+80,457,2023-07-01,completed,3557.87,Cash on Delivery,Jordan,Irbid,Middle East
+81,10,2024-04-30,completed,1562.73,Bank Transfer,South Korea,Daegu,Asia
+82,386,2023-12-24,completed,1635.53,Credit Card,USA,Los Angeles,North America
+83,111,2024-05-08,completed,2839.3,PayPal,Oman,Salalah,Middle East
+84,144,2023-01-27,refunded,3697.64,Cash on Delivery,Oman,Muscat,Middle East
+85,368,2024-06-03,completed,2824.49,Credit Card,Nigeria,Ibadan,Africa
+86,475,2023-05-01,completed,3457.46,Credit Card,Germany,Berlin,Europe
+87,182,2023-11-17,refunded,763.58,Credit Card,UAE,Ajman,Middle East
+88,173,2024-08-13,processing,3506.86,Credit Card,Tunisia,Bizerte,Middle East
+89,5,2024-10-03,processing,524.48,Credit Card,Kuwait,Kuwait City,Middle East
+90,306,2023-10-25,completed,2122.52,Digital Wallet,Australia,Brisbane,Oceania
+91,39,2024-01-20,refunded,1838.0,Credit Card,India,Bangalore,Asia
+92,108,2024-06-07,processing,251.38,Cash on Delivery,Pakistan,Karachi,Asia
+93,205,2023-09-27,cancelled,1177.53,Credit Card,Netherlands,Amsterdam,Europe
+94,588,2024-11-16,completed,971.85,Credit Card,UAE,Al Ain,Middle East
+95,468,2023-10-31,completed,426.86,PayPal,Argentina,Córdoba,South America
+96,369,2024-11-24,completed,426.74,PayPal,Qatar,Doha,Middle East
+97,175,2023-12-03,completed,2111.68,PayPal,Turkey,Izmir,Europe
+98,495,2024-08-05,refunded,675.58,PayPal,Morocco,Tangier,Middle East
+99,422,2024-03-27,completed,2198.0,Credit Card,Vietnam,Ho Chi Minh,Asia
+100,395,2023-06-02,cancelled,1706.72,Cash on Delivery,Lebanon,Tyre,Middle East
+101,170,2023-03-18,processing,1807.72,Cash on Delivery,Spain,Seville,Europe
+102,587,2024-04-03,completed,5570.52,Cash on Delivery,Saudi Arabia,Mecca,Middle East
+103,373,2023-02-25,completed,1918.65,PayPal,UAE,Abu Dhabi,Middle East
+104,383,2024-12-19,completed,697.26,Credit Card,Poland,Warsaw,Europe
+105,403,2023-08-09,completed,2054.97,Credit Card,Tunisia,Sousse,Middle East
+106,50,2024-07-20,completed,3036.2,Cash on Delivery,Qatar,Al Khor,Middle East
+107,525,2023-11-03,refunded,3080.75,Cash on Delivery,Mexico,Guadalajara,North America
+108,361,2024-07-29,completed,2428.01,Cash on Delivery,Egypt,Luxor,Middle East
+109,34,2024-01-03,completed,3856.25,Credit Card,Ethiopia,Mekelle,Africa
+110,560,2024-09-09,completed,1721.34,Digital Wallet,Sweden,Gothenburg,Europe
+111,123,2024-01-22,completed,2224.97,PayPal,Lebanon,Tripoli,Middle East
+112,53,2024-10-02,cancelled,2175.94,Bank Transfer,Kenya,Nakuru,Africa
+113,414,2023-04-05,completed,512.75,Credit Card,Italy,Florence,Europe
+114,355,2024-04-01,completed,2803.43,Bank Transfer,Saudi Arabia,Riyadh,Middle East
+115,172,2024-07-04,cancelled,866.3,Credit Card,Jordan,Madaba,Middle East
+116,435,2023-04-17,completed,1351.51,Cash on Delivery,Saudi Arabia,Jeddah,Middle East
+117,415,2024-03-19,completed,3463.29,Credit Card,Poland,Poznan,Europe
+118,32,2024-04-30,completed,2877.54,Cash on Delivery,Kuwait,Kuwait City,Middle East
+119,12,2024-07-20,cancelled,1083.56,Credit Card,Ghana,Accra,Africa
+120,88,2023-11-09,completed,1769.35,Digital Wallet,Poland,Warsaw,Europe
+121,75,2023-10-25,refunded,2749.58,Credit Card,South Korea,Incheon,Asia
+122,337,2024-09-23,refunded,4871.22,Credit Card,Argentina,Buenos Aires,South America
+123,499,2024-07-18,completed,3994.68,Credit Card,Australia,Sydney,Oceania
+124,229,2024-08-26,processing,961.05,Credit Card,Chile,Santiago,South America
+125,144,2024-04-01,completed,2739.33,Credit Card,Oman,Muscat,Middle East
+126,534,2024-10-10,completed,3407.88,Digital Wallet,UK,Manchester,Europe
+127,354,2024-05-13,completed,237.7,Cash on Delivery,Kuwait,Salmiya,Middle East
+128,527,2024-10-20,completed,2535.12,Credit Card,Iraq,Najaf,Middle East
+129,117,2024-05-08,refunded,1415.12,Cash on Delivery,USA,Phoenix,North America
+130,185,2024-06-13,completed,1981.75,Cash on Delivery,Bahrain,Muharraq,Middle East
+131,395,2023-05-16,completed,336.53,Credit Card,Lebanon,Tyre,Middle East
+132,134,2024-09-09,cancelled,3060.25,Credit Card,Lebanon,Tyre,Middle East
+133,86,2023-10-18,cancelled,2478.93,Cash on Delivery,Lebanon,Tripoli,Middle East
+134,260,2023-09-25,cancelled,5175.49,PayPal,UAE,Ajman,Middle East
+135,122,2023-08-24,completed,3506.28,Bank Transfer,Chile,Antofagasta,South America
+136,6,2023-04-04,completed,2763.93,Cash on Delivery,Kuwait,Farwaniya,Middle East
+137,523,2024-06-12,refunded,3154.61,Credit Card,Ghana,Kumasi,Africa
+138,573,2024-08-19,completed,875.99,PayPal,Iraq,Basra,Middle East
+139,516,2023-10-29,completed,5198.26,Credit Card,Jordan,Madaba,Middle East
+140,236,2023-11-20,completed,2340.33,PayPal,Indonesia,Makassar,Asia
+141,212,2023-08-23,completed,2880.84,Credit Card,India,Bangalore,Asia
+142,132,2023-02-25,cancelled,2251.17,PayPal,Bahrain,Riffa,Middle East
+143,266,2023-07-11,cancelled,983.29,Credit Card,Thailand,Bangkok,Asia
+144,382,2024-01-09,completed,2270.28,Credit Card,South Korea,Incheon,Asia
+145,512,2023-05-18,refunded,2384.0,Cash on Delivery,Iraq,Erbil,Middle East
+146,422,2023-05-05,completed,5120.83,Bank Transfer,Vietnam,Ho Chi Minh,Asia
+147,586,2024-02-19,completed,1399.56,Credit Card,Bahrain,Riffa,Middle East
+148,405,2023-10-05,completed,1260.52,Digital Wallet,Lebanon,Tripoli,Middle East
+149,98,2023-03-07,completed,56.44,Cash on Delivery,Iraq,Basra,Middle East
+150,160,2023-03-28,refunded,1656.4,PayPal,Malaysia,Penang,Asia
+151,554,2023-10-06,cancelled,2145.0,PayPal,UK,London,Europe
+152,92,2024-03-28,completed,2154.48,PayPal,Indonesia,Jakarta,Asia
+153,562,2024-01-18,completed,1888.31,PayPal,Qatar,Al Wakrah,Middle East
+154,467,2024-09-24,completed,2453.09,Credit Card,Oman,Nizwa,Middle East
+155,511,2024-01-16,completed,65.48,Bank Transfer,Sweden,Malmö,Europe
+156,402,2023-03-15,cancelled,3206.96,Cash on Delivery,Nigeria,Ibadan,Africa
+157,454,2023-09-11,processing,1632.2,Credit Card,Nigeria,Kano,Africa
+158,320,2023-11-27,completed,1284.28,Bank Transfer,Bahrain,Manama,Middle East
+159,204,2024-01-05,completed,863.45,Bank Transfer,Nigeria,Kano,Africa
+160,249,2023-01-10,completed,2978.29,Cash on Delivery,Ghana,Kumasi,Africa
+161,572,2024-10-22,processing,2343.51,PayPal,Vietnam,Hanoi,Asia
+162,332,2024-04-24,completed,2884.61,Cash on Delivery,Pakistan,Faisalabad,Asia
+163,510,2024-07-18,completed,611.16,Cash on Delivery,Malaysia,Ipoh,Asia
+164,102,2023-02-02,cancelled,2141.28,Bank Transfer,Poland,Krakow,Europe
+165,426,2024-01-13,processing,2824.43,Credit Card,France,Toulouse,Europe
+166,591,2024-01-02,refunded,3457.97,PayPal,Kuwait,Farwaniya,Middle East
+167,441,2023-11-28,cancelled,2694.96,Credit Card,Saudi Arabia,Dammam,Middle East
+168,283,2024-07-20,cancelled,3242.77,Cash on Delivery,Egypt,Aswan,Middle East
+169,591,2023-04-08,cancelled,1554.65,Bank Transfer,Kuwait,Farwaniya,Middle East
+170,392,2023-02-25,completed,333.56,Cash on Delivery,Iraq,Erbil,Middle East
+171,227,2023-06-06,completed,1720.78,Bank Transfer,Australia,Melbourne,Oceania
+172,514,2024-03-20,processing,742.88,Bank Transfer,Argentina,Rosario,South America
+173,273,2024-03-16,completed,3065.72,Bank Transfer,Argentina,Rosario,South America
+174,88,2023-04-26,processing,1127.88,Credit Card,Poland,Warsaw,Europe
+175,340,2023-08-03,processing,2004.34,Cash on Delivery,UAE,Abu Dhabi,Middle East
+176,540,2023-02-14,completed,93.84,Credit Card,UAE,Ajman,Middle East
+177,9,2023-03-10,completed,2912.91,Bank Transfer,Netherlands,Rotterdam,Europe
+178,545,2023-04-01,completed,2535.32,Credit Card,Sweden,Uppsala,Europe
+179,397,2023-01-31,cancelled,1743.88,Credit Card,Argentina,Córdoba,South America
+180,587,2023-06-06,completed,2732.8,Credit Card,Saudi Arabia,Mecca,Middle East
+181,150,2023-01-31,processing,2764.93,PayPal,Oman,Muscat,Middle East
+182,27,2024-01-03,completed,1248.38,Bank Transfer,Qatar,Lusail,Middle East
+183,208,2023-07-29,completed,4384.05,Credit Card,China,Beijing,Asia
+184,44,2023-09-09,cancelled,3354.33,Cash on Delivery,Nigeria,Abuja,Africa
+185,463,2023-04-03,processing,838.84,Cash on Delivery,Thailand,Chiang Mai,Asia
+186,462,2023-01-26,completed,1630.03,PayPal,Turkey,Bursa,Europe
+187,580,2024-11-06,completed,756.34,Credit Card,Bahrain,Hamad Town,Middle East
+188,135,2023-07-27,completed,2833.34,Cash on Delivery,Ethiopia,Mekelle,Africa
+189,7,2023-09-08,cancelled,3114.95,Credit Card,Saudi Arabia,Dammam,Middle East
+190,96,2023-11-03,completed,1597.12,PayPal,Tunisia,Sfax,Middle East
+191,295,2024-03-13,cancelled,3403.01,PayPal,UAE,Dubai,Middle East
+192,2,2023-05-02,completed,839.8,PayPal,Ethiopia,Dire Dawa,Africa
+193,342,2023-12-25,cancelled,1160.25,Bank Transfer,Morocco,Rabat,Middle East
+194,332,2023-01-07,completed,2126.05,Bank Transfer,Pakistan,Faisalabad,Asia
+195,494,2023-06-09,refunded,5446.92,PayPal,Qatar,Doha,Middle East
+196,170,2024-08-07,cancelled,1320.15,PayPal,Spain,Seville,Europe
+197,244,2024-01-16,completed,414.91,Credit Card,Egypt,Giza,Middle East
+198,26,2024-05-09,completed,1379.81,Credit Card,Vietnam,Hanoi,Asia
+199,38,2024-04-15,completed,4604.14,Digital Wallet,UAE,Ajman,Middle East
+200,452,2024-11-18,completed,843.37,Credit Card,UK,London,Europe
+201,278,2023-05-25,processing,1611.98,Credit Card,Turkey,Istanbul,Europe
+202,203,2024-12-31,processing,3267.04,Bank Transfer,Kuwait,Salmiya,Middle East
+203,67,2024-05-01,completed,3683.76,PayPal,Kuwait,Hawalli,Middle East
+204,250,2024-07-15,completed,2674.63,Cash on Delivery,Brazil,Salvador,South America
+205,100,2024-03-31,completed,2352.98,Credit Card,UAE,Ajman,Middle East
+206,325,2023-11-03,cancelled,2344.97,Bank Transfer,Ethiopia,Gondar,Africa
+207,574,2024-01-03,completed,1257.92,Credit Card,Sweden,Malmö,Europe
+208,392,2024-02-20,completed,3828.69,PayPal,Iraq,Erbil,Middle East
+209,140,2023-03-28,completed,3008.38,Bank Transfer,Australia,Melbourne,Oceania
+210,243,2024-12-30,completed,3393.61,Credit Card,South Africa,Cape Town,Africa
+211,80,2024-12-01,refunded,2278.73,Cash on Delivery,UAE,Dubai,Middle East
+212,485,2024-08-15,completed,146.97,Cash on Delivery,Spain,Bilbao,Europe
+213,85,2023-05-10,completed,1942.22,Credit Card,Lebanon,Tripoli,Middle East
+214,268,2024-12-18,completed,2029.16,Cash on Delivery,South Korea,Busan,Asia
+215,244,2024-11-07,completed,126.67,Digital Wallet,Egypt,Giza,Middle East
+216,476,2024-02-13,completed,3985.77,Credit Card,New Zealand,Wellington,Oceania
+217,443,2024-09-17,refunded,1889.79,Credit Card,Egypt,Luxor,Middle East
+218,185,2023-11-17,cancelled,213.44,Credit Card,Bahrain,Muharraq,Middle East
+219,107,2024-12-02,completed,994.68,PayPal,Iraq,Mosul,Middle East
+220,125,2024-12-26,completed,3740.36,Credit Card,Bahrain,Muharraq,Middle East
+221,341,2023-03-03,completed,2332.56,Credit Card,Tunisia,Sousse,Middle East
+222,504,2023-04-22,completed,1021.78,Cash on Delivery,Canada,Toronto,North America
+223,400,2023-09-30,completed,1275.16,Bank Transfer,Pakistan,Islamabad,Asia
+224,494,2023-05-05,cancelled,929.25,Cash on Delivery,Qatar,Doha,Middle East
+225,41,2024-01-29,refunded,1380.34,Credit Card,UAE,Dubai,Middle East
+226,65,2024-07-07,refunded,2283.29,Credit Card,Oman,Nizwa,Middle East
+227,145,2024-05-15,refunded,748.49,Credit Card,Oman,Sohar,Middle East
+228,412,2023-11-29,completed,2853.68,Bank Transfer,Ethiopia,Gondar,Africa
+229,386,2023-06-11,completed,926.88,Cash on Delivery,USA,Los Angeles,North America
+230,291,2024-03-02,refunded,3450.86,Digital Wallet,Jordan,Madaba,Middle East
+231,572,2023-08-30,completed,2308.91,Credit Card,Vietnam,Hanoi,Asia
+232,465,2023-02-14,completed,245.11,Digital Wallet,Ghana,Cape Coast,Africa
+233,119,2023-03-14,completed,2896.56,Digital Wallet,Chile,Concepción,South America
+234,497,2023-02-25,completed,1395.22,Credit Card,Spain,Valencia,Europe
+235,277,2023-07-27,completed,120.0,Credit Card,USA,Chicago,North America
+236,477,2024-04-14,completed,2677.69,Credit Card,Saudi Arabia,Riyadh,Middle East
+237,286,2023-01-15,processing,3128.12,PayPal,Jordan,Irbid,Middle East
+238,42,2024-04-26,processing,3338.11,Digital Wallet,Tunisia,Bizerte,Middle East
+239,598,2023-01-25,completed,2734.81,PayPal,Kuwait,Salmiya,Middle East
+240,341,2024-06-27,completed,1430.13,Credit Card,Tunisia,Sousse,Middle East
+241,180,2024-10-25,cancelled,369.36,Digital Wallet,Kuwait,Kuwait City,Middle East
+242,117,2024-10-26,completed,2367.27,Digital Wallet,USA,Phoenix,North America
+243,469,2023-03-31,completed,404.56,PayPal,Bahrain,Hamad Town,Middle East
+244,210,2024-06-17,refunded,1465.06,Credit Card,Kuwait,Salmiya,Middle East
+245,533,2024-10-22,completed,2646.94,PayPal,New Zealand,Wellington,Oceania
+246,165,2024-12-29,cancelled,692.0,Credit Card,UAE,Ajman,Middle East
+247,379,2023-07-08,completed,379.18,Cash on Delivery,Canada,Vancouver,North America
+248,553,2023-06-16,cancelled,1541.68,Credit Card,UK,Glasgow,Europe
+249,470,2023-11-24,completed,2496.53,Credit Card,Ghana,Tamale,Africa
+250,95,2023-12-01,completed,520.36,Cash on Delivery,Bangladesh,Sylhet,Asia
+251,404,2023-07-19,completed,3266.67,PayPal,Mexico,Puebla,North America
+252,296,2023-06-17,processing,1096.83,PayPal,Germany,Frankfurt,Europe
+253,582,2023-05-21,completed,2683.72,Credit Card,Australia,Melbourne,Oceania
+254,484,2023-05-08,refunded,3076.87,Bank Transfer,Poland,Poznan,Europe
+255,580,2024-03-22,completed,899.58,Bank Transfer,Bahrain,Hamad Town,Middle East
+256,299,2024-06-26,refunded,3075.75,Credit Card,Sweden,Uppsala,Europe
+257,167,2023-04-15,completed,2562.77,Credit Card,Lebanon,Sidon,Middle East
+258,146,2024-12-05,completed,603.75,Credit Card,Jordan,Madaba,Middle East
+259,442,2023-02-13,completed,454.72,Credit Card,New Zealand,Hamilton,Oceania
+260,45,2023-03-09,completed,591.72,Bank Transfer,Bahrain,Muharraq,Middle East
+261,205,2023-07-09,refunded,1423.95,PayPal,Netherlands,Amsterdam,Europe
+262,357,2023-12-27,completed,3398.65,Cash on Delivery,Jordan,Irbid,Middle East
+263,435,2023-08-08,cancelled,3254.07,Credit Card,Saudi Arabia,Jeddah,Middle East
+264,320,2024-12-04,completed,1462.15,Credit Card,Bahrain,Manama,Middle East
+265,204,2023-12-13,completed,4167.88,Cash on Delivery,Nigeria,Kano,Africa
+266,466,2023-04-21,completed,3233.46,Credit Card,Egypt,Cairo,Middle East
+267,207,2023-10-28,refunded,3713.79,Cash on Delivery,UAE,Abu Dhabi,Middle East
+268,182,2024-07-24,refunded,1535.18,Digital Wallet,UAE,Ajman,Middle East
+269,161,2024-06-02,completed,1880.83,PayPal,Egypt,Cairo,Middle East
+270,598,2023-01-28,processing,1453.82,Bank Transfer,Kuwait,Salmiya,Middle East
+271,87,2024-12-05,completed,271.52,Credit Card,Malaysia,Johor Bahru,Asia
+272,39,2024-04-16,refunded,3211.13,PayPal,India,Bangalore,Asia
+273,447,2023-07-26,completed,85.59,Bank Transfer,New Zealand,Christchurch,Oceania
+274,588,2024-02-16,completed,114.9,Cash on Delivery,UAE,Al Ain,Middle East
+275,544,2024-05-01,completed,2356.51,Credit Card,Japan,Yokohama,Asia
+276,529,2023-07-11,cancelled,2572.35,Cash on Delivery,Saudi Arabia,Dammam,Middle East
+277,247,2023-06-04,processing,2104.77,Bank Transfer,Iraq,Najaf,Middle East
+278,242,2024-02-20,completed,1927.52,Credit Card,Ethiopia,Mekelle,Africa
+279,447,2024-03-08,refunded,686.72,Credit Card,New Zealand,Christchurch,Oceania
+280,44,2024-05-12,completed,1302.75,Credit Card,Nigeria,Abuja,Africa
+281,417,2024-01-08,refunded,243.68,Bank Transfer,Oman,Muscat,Middle East
+282,585,2024-05-27,completed,2925.24,Cash on Delivery,Poland,Warsaw,Europe
+283,58,2024-05-17,cancelled,960.2,PayPal,Qatar,Lusail,Middle East
+284,253,2023-10-12,completed,2730.27,PayPal,Brazil,São Paulo,South America
+285,403,2023-09-19,completed,2499.58,Credit Card,Tunisia,Sousse,Middle East
+286,281,2023-03-24,processing,3844.86,Cash on Delivery,Chile,Valparaíso,South America
+287,140,2023-01-04,completed,1875.52,Credit Card,Australia,Melbourne,Oceania
+288,137,2023-09-24,completed,3966.94,Bank Transfer,Tunisia,Sousse,Middle East
+289,267,2023-06-02,completed,1805.88,PayPal,South Korea,Busan,Asia
+290,209,2023-07-15,completed,4104.87,Credit Card,Jordan,Aqaba,Middle East
+291,379,2024-08-19,refunded,3421.91,Bank Transfer,Canada,Vancouver,North America
+292,54,2023-12-07,completed,2381.01,Cash on Delivery,Chile,Antofagasta,South America
+293,516,2024-05-19,completed,790.13,PayPal,Jordan,Madaba,Middle East
+294,512,2023-10-15,processing,2208.61,PayPal,Iraq,Erbil,Middle East
+295,482,2023-09-24,completed,2041.77,Digital Wallet,South Korea,Daegu,Asia
+296,521,2023-10-07,cancelled,1075.17,Bank Transfer,Spain,Barcelona,Europe
+297,472,2024-12-25,refunded,2364.93,Cash on Delivery,Ghana,Kumasi,Africa
+298,561,2024-09-08,completed,2720.38,Credit Card,South Korea,Busan,Asia
+299,443,2023-11-14,refunded,2189.99,Cash on Delivery,Egypt,Luxor,Middle East
+300,488,2023-10-02,cancelled,1930.66,Cash on Delivery,Oman,Sohar,Middle East
+301,448,2023-03-23,completed,805.6,Credit Card,Thailand,Phuket,Asia
+302,47,2024-06-09,completed,2634.81,Cash on Delivery,Lebanon,Sidon,Middle East
+303,305,2023-11-18,cancelled,1080.09,Digital Wallet,Malaysia,Johor Bahru,Asia
+304,176,2024-11-02,completed,2002.76,PayPal,Qatar,Lusail,Middle East
+305,149,2024-10-27,completed,4449.27,PayPal,Saudi Arabia,Mecca,Middle East
+306,9,2023-04-16,refunded,3490.88,Digital Wallet,Netherlands,Rotterdam,Europe
+307,120,2024-05-21,cancelled,1127.52,Bank Transfer,France,Marseille,Europe
+308,348,2024-09-08,processing,3045.97,Bank Transfer,Saudi Arabia,Jeddah,Middle East
+309,504,2023-04-14,completed,1692.05,Cash on Delivery,Canada,Toronto,North America
+310,117,2024-09-24,completed,5484.93,Credit Card,USA,Phoenix,North America
+311,211,2024-01-06,completed,2427.05,Digital Wallet,France,Toulouse,Europe
+312,426,2023-01-07,completed,2407.14,Cash on Delivery,France,Toulouse,Europe
+313,142,2024-03-15,completed,1111.4,PayPal,Bahrain,Muharraq,Middle East
+314,533,2023-10-30,completed,4430.57,PayPal,New Zealand,Wellington,Oceania
+315,551,2023-12-09,completed,1397.5,Digital Wallet,Tunisia,Sousse,Middle East
+316,164,2023-01-24,completed,4213.86,Cash on Delivery,Germany,Berlin,Europe
+317,596,2024-08-02,processing,1261.67,Bank Transfer,Morocco,Rabat,Middle East
+318,80,2024-01-14,refunded,3535.92,Cash on Delivery,UAE,Dubai,Middle East
+319,526,2024-06-25,completed,613.0,Bank Transfer,Morocco,Rabat,Middle East
+320,379,2024-08-08,completed,1788.0,Credit Card,Canada,Vancouver,North America
+321,70,2023-02-15,completed,4147.87,Cash on Delivery,New Zealand,Wellington,Oceania
+322,454,2023-10-12,refunded,802.6,Credit Card,Nigeria,Kano,Africa
+323,535,2023-07-13,processing,2431.08,Cash on Delivery,Bangladesh,Dhaka,Asia
+324,325,2024-01-27,completed,228.9,Credit Card,Ethiopia,Gondar,Africa
+325,262,2023-04-02,completed,1145.24,Credit Card,New Zealand,Christchurch,Oceania
+326,243,2024-05-19,cancelled,2199.2,Digital Wallet,South Africa,Cape Town,Africa
+327,513,2023-07-28,completed,4192.23,PayPal,Kenya,Nairobi,Africa
+328,523,2023-10-16,completed,4983.0,Credit Card,Ghana,Kumasi,Africa
+329,330,2023-12-16,completed,3257.43,PayPal,Bahrain,Muharraq,Middle East
+330,386,2024-09-07,completed,868.21,PayPal,USA,Los Angeles,North America
+331,21,2023-10-15,refunded,4961.67,Digital Wallet,Sweden,Gothenburg,Europe
+332,215,2023-01-08,completed,999.19,Bank Transfer,Indonesia,Surabaya,Asia
+333,24,2024-12-10,refunded,1939.84,Cash on Delivery,Egypt,Alexandria,Middle East
+334,431,2024-06-29,completed,136.5,PayPal,Kuwait,Farwaniya,Middle East
+335,586,2023-01-26,processing,1946.75,Credit Card,Bahrain,Riffa,Middle East
+336,349,2023-02-25,completed,773.32,Cash on Delivery,Egypt,Giza,Middle East
+337,387,2023-11-17,refunded,494.62,Credit Card,Oman,Salalah,Middle East
+338,573,2023-02-23,completed,2866.08,PayPal,Iraq,Basra,Middle East
+339,111,2023-04-16,completed,641.0,Cash on Delivery,Oman,Salalah,Middle East
+340,263,2023-12-30,completed,3028.98,Cash on Delivery,Kuwait,Kuwait City,Middle East
+341,531,2024-08-23,refunded,1001.34,Bank Transfer,Canada,Toronto,North America
+342,350,2023-07-13,refunded,2436.35,Cash on Delivery,Poland,Lodz,Europe
+343,219,2023-09-02,completed,723.98,Digital Wallet,Turkey,Istanbul,Europe
+344,200,2024-10-08,cancelled,1475.06,Digital Wallet,Bangladesh,Dhaka,Asia
+345,23,2023-06-30,completed,172.5,Credit Card,Oman,Muscat,Middle East
+346,216,2023-11-09,completed,1542.63,Credit Card,Bahrain,Muharraq,Middle East
+347,384,2023-11-22,cancelled,1504.13,PayPal,Colombia,Bogotá,South America
+348,287,2023-05-10,cancelled,3712.41,Cash on Delivery,Morocco,Fes,Middle East
+349,507,2024-04-30,completed,2356.37,Cash on Delivery,Nigeria,Kano,Africa
+350,87,2023-10-30,completed,1828.78,Cash on Delivery,Malaysia,Johor Bahru,Asia
+351,392,2023-01-26,completed,576.76,PayPal,Iraq,Erbil,Middle East
+352,234,2023-04-11,completed,2427.08,Credit Card,Tunisia,Sfax,Middle East
+353,557,2023-09-25,completed,1651.25,Digital Wallet,Kuwait,Farwaniya,Middle East
+354,215,2024-04-30,completed,2874.12,Cash on Delivery,Indonesia,Surabaya,Asia
+355,364,2023-12-14,completed,2891.72,PayPal,France,Toulouse,Europe
+356,193,2024-05-01,completed,1202.74,PayPal,Nigeria,Kano,Africa
+357,12,2023-06-25,completed,1942.72,PayPal,Ghana,Accra,Africa
+358,515,2024-12-02,completed,677.28,Credit Card,Saudi Arabia,Riyadh,Middle East
+359,583,2024-05-17,completed,4985.07,PayPal,Tunisia,Tunis,Middle East
+360,45,2023-09-03,completed,3294.54,Credit Card,Bahrain,Muharraq,Middle East
+361,75,2024-10-16,refunded,3539.77,Bank Transfer,South Korea,Incheon,Asia
+362,449,2023-05-24,completed,179.53,Credit Card,Egypt,Luxor,Middle East
+363,12,2024-11-24,completed,3349.52,Credit Card,Ghana,Accra,Africa
+364,256,2024-01-19,completed,494.7,Credit Card,UK,Leeds,Europe
+365,346,2023-07-16,refunded,726.78,Bank Transfer,Sweden,Uppsala,Europe
+366,46,2024-03-01,cancelled,1021.28,Credit Card,China,Beijing,Asia
+367,412,2024-10-31,completed,1569.82,Credit Card,Ethiopia,Gondar,Africa
+368,98,2024-09-06,completed,1944.66,Bank Transfer,Iraq,Basra,Middle East
+369,128,2023-11-13,completed,686.88,Digital Wallet,Argentina,Córdoba,South America
+370,326,2024-10-21,processing,3006.85,Credit Card,Malaysia,Ipoh,Asia
+371,7,2023-03-08,completed,646.66,Credit Card,Saudi Arabia,Dammam,Middle East
+372,437,2024-04-23,completed,2545.88,Credit Card,Saudi Arabia,Riyadh,Middle East
+373,207,2023-10-06,completed,2867.68,Credit Card,UAE,Abu Dhabi,Middle East
+374,86,2023-11-04,cancelled,2071.08,Cash on Delivery,Lebanon,Tripoli,Middle East
+375,493,2023-03-15,completed,2659.67,Credit Card,Oman,Sohar,Middle East
+376,40,2023-05-08,completed,2437.58,Cash on Delivery,Morocco,Tangier,Middle East
+377,378,2024-12-14,completed,3095.93,Bank Transfer,Jordan,Aqaba,Middle East
+378,166,2023-01-13,completed,261.68,Digital Wallet,Mexico,Mexico City,North America
+379,194,2024-03-09,completed,2366.39,PayPal,Poland,Krakow,Europe
+380,408,2024-12-16,completed,1355.53,Credit Card,Jordan,Zarqa,Middle East
+381,442,2023-06-24,completed,574.1,PayPal,New Zealand,Hamilton,Oceania
+382,61,2023-07-07,processing,751.47,Credit Card,Egypt,Aswan,Middle East
+383,600,2023-08-29,completed,1131.42,Cash on Delivery,Jordan,Amman,Middle East
+384,8,2024-11-12,cancelled,190.95,Credit Card,Argentina,Mendoza,South America
+385,533,2023-09-30,completed,2456.92,Cash on Delivery,New Zealand,Wellington,Oceania
+386,339,2023-04-13,completed,2455.86,PayPal,Morocco,Rabat,Middle East
+387,47,2023-11-30,refunded,545.9,PayPal,Lebanon,Sidon,Middle East
+388,301,2024-09-13,completed,1950.48,Digital Wallet,Saudi Arabia,Mecca,Middle East
+389,457,2023-04-29,completed,4723.99,Bank Transfer,Jordan,Irbid,Middle East
+390,341,2023-08-18,cancelled,4995.2,Digital Wallet,Tunisia,Sousse,Middle East
+391,131,2023-11-17,completed,848.64,Cash on Delivery,Iraq,Basra,Middle East
+392,434,2023-11-24,processing,856.18,PayPal,UAE,Sharjah,Middle East
+393,304,2023-08-13,completed,3840.79,Bank Transfer,Poland,Krakow,Europe
+394,386,2023-03-02,completed,1074.2,Credit Card,USA,Los Angeles,North America
+395,164,2023-01-23,cancelled,2951.22,PayPal,Germany,Berlin,Europe
+396,562,2024-02-08,completed,2718.84,Credit Card,Qatar,Al Wakrah,Middle East
+397,201,2024-10-28,completed,4144.05,PayPal,Turkey,Antalya,Europe
+398,247,2024-02-11,completed,2743.32,Credit Card,Iraq,Najaf,Middle East
+399,445,2023-11-02,cancelled,411.28,Credit Card,Canada,Montreal,North America
+400,21,2024-02-08,cancelled,3936.17,Cash on Delivery,Sweden,Gothenburg,Europe
+401,36,2023-03-28,completed,809.29,Cash on Delivery,USA,Phoenix,North America
+402,503,2024-12-12,completed,1388.94,Cash on Delivery,Lebanon,Beirut,Middle East
+403,566,2023-08-10,cancelled,2564.84,PayPal,Spain,Valencia,Europe
+404,147,2024-07-02,completed,1657.39,Credit Card,Sweden,Malmö,Europe
+405,254,2023-03-21,completed,4162.05,Credit Card,Lebanon,Tyre,Middle East
+406,502,2023-04-08,cancelled,4201.19,PayPal,Germany,Hamburg,Europe
+407,274,2023-02-24,processing,3670.92,Bank Transfer,South Africa,Pretoria,Africa
+408,235,2023-11-09,refunded,1243.82,Credit Card,Qatar,Lusail,Middle East
+409,505,2023-01-11,completed,2591.92,Bank Transfer,India,Delhi,Asia
+410,137,2024-06-10,completed,2315.73,Credit Card,Tunisia,Sousse,Middle East
+411,583,2024-02-08,completed,2050.9,Credit Card,Tunisia,Tunis,Middle East
+412,527,2023-06-07,completed,1761.99,Credit Card,Iraq,Najaf,Middle East
+413,445,2023-01-06,completed,1427.76,Digital Wallet,Canada,Montreal,North America
+414,165,2024-11-13,completed,2601.97,Cash on Delivery,UAE,Ajman,Middle East
+415,22,2023-05-10,completed,2629.86,PayPal,Kuwait,Kuwait City,Middle East
+416,270,2024-12-18,completed,784.69,Bank Transfer,Oman,Nizwa,Middle East
+417,205,2023-04-04,completed,1134.22,PayPal,Netherlands,Amsterdam,Europe
+418,49,2023-07-06,completed,716.01,Credit Card,France,Paris,Europe
+419,104,2024-03-17,completed,1292.58,Credit Card,Tunisia,Sfax,Middle East
+420,109,2023-05-14,refunded,4044.08,Digital Wallet,Bahrain,Muharraq,Middle East
+421,574,2023-12-22,completed,849.64,PayPal,Sweden,Malmö,Europe
+422,516,2023-01-23,completed,2984.72,Cash on Delivery,Jordan,Madaba,Middle East
+423,394,2024-07-29,processing,1754.24,PayPal,Bangladesh,Sylhet,Asia
+424,176,2023-08-18,completed,2254.58,Cash on Delivery,Qatar,Lusail,Middle East
+425,53,2024-10-19,completed,2890.31,Credit Card,Kenya,Nakuru,Africa
+426,287,2023-06-30,completed,3095.48,Credit Card,Morocco,Fes,Middle East
+427,190,2023-06-30,completed,1427.27,Cash on Delivery,Bahrain,Riffa,Middle East
+428,13,2024-09-09,completed,2833.87,PayPal,Mexico,Monterrey,North America
+429,88,2023-07-27,completed,1421.04,Cash on Delivery,Poland,Warsaw,Europe
+430,25,2023-08-21,completed,598.88,PayPal,Morocco,Fes,Middle East
+431,113,2023-08-18,completed,1052.36,Credit Card,Kenya,Mombasa,Africa
+432,154,2024-11-14,refunded,3007.26,Credit Card,Tunisia,Bizerte,Middle East
+433,286,2023-05-29,completed,1700.62,PayPal,Jordan,Irbid,Middle East
+434,342,2023-05-22,refunded,2289.18,Credit Card,Morocco,Rabat,Middle East
+435,18,2024-01-07,cancelled,856.26,Cash on Delivery,Germany,Munich,Europe
+436,565,2024-03-07,completed,830.8,Credit Card,Egypt,Luxor,Middle East
+437,435,2024-01-16,completed,39.88,Bank Transfer,Saudi Arabia,Jeddah,Middle East
+438,375,2023-05-25,completed,767.76,Credit Card,Saudi Arabia,Dammam,Middle East
+439,482,2023-05-24,processing,777.23,Cash on Delivery,South Korea,Daegu,Asia
+440,434,2024-11-27,completed,1938.3,Cash on Delivery,UAE,Sharjah,Middle East
+441,225,2024-02-06,completed,1583.72,Digital Wallet,Oman,Muscat,Middle East
+442,555,2023-04-20,completed,1537.92,Credit Card,Colombia,Barranquilla,South America
+443,401,2023-12-31,completed,253.58,Bank Transfer,UAE,Al Ain,Middle East
+444,154,2023-01-25,cancelled,2982.81,PayPal,Tunisia,Bizerte,Middle East
+445,348,2023-10-25,completed,1487.24,Cash on Delivery,Saudi Arabia,Jeddah,Middle East
+446,174,2023-10-30,completed,2938.05,Credit Card,Bahrain,Muharraq,Middle East
+447,583,2024-05-14,completed,1101.31,PayPal,Tunisia,Tunis,Middle East
+448,59,2023-09-08,refunded,573.09,Cash on Delivery,Saudi Arabia,Dammam,Middle East
+449,584,2024-02-13,completed,2065.57,Credit Card,Lebanon,Sidon,Middle East
+450,351,2024-09-10,completed,2421.08,Credit Card,Tunisia,Sfax,Middle East
+451,485,2023-08-07,completed,959.01,Credit Card,Spain,Bilbao,Europe
+452,86,2023-05-26,completed,3086.5,Credit Card,Lebanon,Tripoli,Middle East
+453,430,2024-05-08,completed,1980.06,Cash on Delivery,UAE,Abu Dhabi,Middle East
+454,325,2023-01-15,completed,891.23,PayPal,Ethiopia,Gondar,Africa
+455,129,2024-10-11,completed,2696.25,Bank Transfer,Jordan,Zarqa,Middle East
+456,467,2024-02-28,completed,1526.52,PayPal,Oman,Nizwa,Middle East
+457,448,2024-10-11,completed,2272.51,Bank Transfer,Thailand,Phuket,Asia
+458,128,2023-12-26,completed,1016.07,PayPal,Argentina,Córdoba,South America
+459,384,2024-06-15,processing,4114.52,Cash on Delivery,Colombia,Bogotá,South America
+460,178,2024-02-17,completed,2045.66,Cash on Delivery,Egypt,Giza,Middle East
+461,267,2024-07-20,completed,509.56,PayPal,South Korea,Busan,Asia
+462,26,2023-05-14,completed,2317.13,Bank Transfer,Vietnam,Hanoi,Asia
+463,24,2024-10-15,cancelled,58.0,Credit Card,Egypt,Alexandria,Middle East
+464,290,2023-09-26,completed,396.9,Credit Card,Spain,Madrid,Europe
+465,503,2023-01-23,completed,4326.92,Credit Card,Lebanon,Beirut,Middle East
+466,496,2024-09-20,cancelled,100.46,Cash on Delivery,Egypt,Cairo,Middle East
+467,31,2024-07-02,completed,2777.51,Cash on Delivery,Netherlands,Utrecht,Europe
+468,410,2023-07-17,completed,1248.13,Credit Card,UAE,Abu Dhabi,Middle East
+469,500,2024-03-19,completed,2401.78,PayPal,New Zealand,Hamilton,Oceania
+470,331,2024-03-15,completed,730.06,PayPal,Egypt,Giza,Middle East
+471,12,2023-12-03,completed,1305.23,PayPal,Ghana,Accra,Africa
+472,506,2024-05-25,completed,1380.18,Credit Card,Kuwait,Farwaniya,Middle East
+473,413,2023-02-07,cancelled,39.38,Cash on Delivery,Ethiopia,Mekelle,Africa
+474,98,2024-03-01,processing,799.94,Credit Card,Iraq,Basra,Middle East
+475,106,2023-01-30,completed,1294.17,Credit Card,Bahrain,Hamad Town,Middle East
+476,447,2023-08-20,completed,527.23,Credit Card,New Zealand,Christchurch,Oceania
+477,312,2023-03-18,completed,4391.34,PayPal,Saudi Arabia,Jeddah,Middle East
+478,271,2023-10-31,processing,1200.28,Credit Card,USA,Los Angeles,North America
+479,108,2023-12-15,completed,3738.44,Cash on Delivery,Pakistan,Karachi,Asia
+480,110,2023-04-23,completed,1897.01,Credit Card,Saudi Arabia,Medina,Middle East
+481,55,2024-03-27,completed,404.0,PayPal,Netherlands,Utrecht,Europe
+482,194,2024-02-17,completed,719.46,Cash on Delivery,Poland,Krakow,Europe
+483,545,2023-04-14,completed,2795.83,Credit Card,Sweden,Uppsala,Europe
+484,245,2023-06-24,completed,1351.32,Bank Transfer,Jordan,Irbid,Middle East
+485,146,2023-01-14,refunded,1547.72,Cash on Delivery,Jordan,Madaba,Middle East
+486,18,2024-08-03,refunded,1529.42,Credit Card,Germany,Munich,Europe
+487,559,2023-09-21,refunded,2786.81,Cash on Delivery,Pakistan,Karachi,Asia
+488,22,2023-06-01,completed,872.88,Credit Card,Kuwait,Kuwait City,Middle East
+489,199,2024-01-22,refunded,1509.86,Credit Card,Chile,Santiago,South America
+490,533,2024-12-19,completed,443.28,Cash on Delivery,New Zealand,Wellington,Oceania
+491,9,2024-05-25,refunded,2215.11,Credit Card,Netherlands,Rotterdam,Europe
+492,441,2023-12-27,refunded,1319.91,Credit Card,Saudi Arabia,Dammam,Middle East
+493,515,2024-11-12,processing,1144.91,Cash on Delivery,Saudi Arabia,Riyadh,Middle East
+494,33,2024-04-29,completed,2145.41,Credit Card,Saudi Arabia,Riyadh,Middle East
+495,568,2023-07-24,completed,1100.76,Credit Card,Morocco,Marrakech,Middle East
+496,385,2024-03-23,completed,2451.74,Credit Card,Malaysia,Kuala Lumpur,Asia
+497,383,2023-05-11,cancelled,4908.74,Cash on Delivery,Poland,Warsaw,Europe
+498,125,2024-08-21,refunded,566.42,Cash on Delivery,Bahrain,Muharraq,Middle East
+499,508,2023-05-20,completed,1206.5,Bank Transfer,Canada,Calgary,North America
+500,1,2023-06-06,cancelled,2674.75,Credit Card,Egypt,Cairo,Middle East
+501,23,2023-07-09,completed,1451.07,Digital Wallet,Oman,Muscat,Middle East
+502,505,2024-01-12,refunded,1126.83,Credit Card,India,Delhi,Asia
+503,364,2023-05-23,completed,2674.65,Digital Wallet,France,Toulouse,Europe
+504,311,2024-02-08,completed,1729.1,Bank Transfer,Morocco,Rabat,Middle East
+505,109,2024-05-26,refunded,1984.22,Cash on Delivery,Bahrain,Muharraq,Middle East
+506,75,2024-03-28,processing,2748.05,PayPal,South Korea,Incheon,Asia
+507,25,2024-10-06,refunded,356.63,Credit Card,Morocco,Fes,Middle East
+508,541,2024-05-23,completed,1846.57,Credit Card,Ethiopia,Mekelle,Africa
+509,297,2023-09-15,completed,2608.98,Digital Wallet,Bangladesh,Dhaka,Asia
+510,270,2024-10-30,completed,1014.45,Credit Card,Oman,Nizwa,Middle East
+511,75,2024-07-31,cancelled,1204.32,Bank Transfer,South Korea,Incheon,Asia
+512,83,2024-07-18,completed,937.84,Credit Card,Lebanon,Sidon,Middle East
+513,57,2023-01-27,processing,3582.32,Credit Card,UAE,Dubai,Middle East
+514,60,2023-09-01,completed,3903.01,Credit Card,Lebanon,Tyre,Middle East
+515,491,2024-11-04,completed,499.98,Bank Transfer,Morocco,Tangier,Middle East
+516,366,2023-08-14,completed,3146.07,Digital Wallet,Egypt,Luxor,Middle East
+517,498,2023-10-14,completed,832.88,Credit Card,Saudi Arabia,Mecca,Middle East
+518,465,2023-04-27,completed,614.8,Cash on Delivery,Ghana,Cape Coast,Africa
+519,87,2023-03-03,completed,1954.56,Cash on Delivery,Malaysia,Johor Bahru,Asia
+520,345,2023-09-26,processing,3640.04,Cash on Delivery,Iraq,Baghdad,Middle East
+521,295,2024-07-01,completed,2953.29,PayPal,UAE,Dubai,Middle East
+522,13,2023-05-08,completed,1099.79,Cash on Delivery,Mexico,Monterrey,North America
+523,594,2023-03-23,completed,2412.38,Cash on Delivery,Lebanon,Beirut,Middle East
+524,266,2023-09-21,completed,1545.68,Bank Transfer,Thailand,Bangkok,Asia
+525,426,2023-03-15,refunded,3651.74,PayPal,France,Toulouse,Europe
+526,165,2024-01-13,completed,2474.8,Credit Card,UAE,Ajman,Middle East
+527,34,2024-11-03,processing,3009.76,Credit Card,Ethiopia,Mekelle,Africa
+528,337,2023-09-06,processing,1084.59,PayPal,Argentina,Buenos Aires,South America
+529,361,2024-07-27,completed,1990.44,Credit Card,Egypt,Luxor,Middle East
+530,294,2023-12-16,completed,580.26,Credit Card,Egypt,Aswan,Middle East
+531,203,2023-07-04,completed,1219.36,Credit Card,Kuwait,Salmiya,Middle East
+532,35,2024-03-17,completed,3210.36,Bank Transfer,Ghana,Kumasi,Africa
+533,248,2024-12-30,completed,3409.33,Credit Card,Ghana,Kumasi,Africa
+534,447,2023-10-24,processing,1667.8,Cash on Delivery,New Zealand,Christchurch,Oceania
+535,450,2023-06-30,cancelled,2266.54,Digital Wallet,Saudi Arabia,Mecca,Middle East
+536,322,2023-04-12,completed,2147.37,Credit Card,Indonesia,Medan,Asia
+537,266,2024-09-12,processing,587.52,Credit Card,Thailand,Bangkok,Asia
+538,553,2024-07-04,completed,2696.56,Credit Card,UK,Glasgow,Europe
+539,89,2023-05-21,completed,730.08,Digital Wallet,Chile,Santiago,South America
+540,335,2023-06-10,completed,1048.6,PayPal,Saudi Arabia,Medina,Middle East
+541,9,2023-09-09,completed,1867.27,Cash on Delivery,Netherlands,Rotterdam,Europe
+542,503,2024-07-25,cancelled,1659.96,Credit Card,Lebanon,Beirut,Middle East
+543,185,2023-11-04,completed,2451.45,Credit Card,Bahrain,Muharraq,Middle East
+544,327,2024-11-07,completed,2531.94,PayPal,UK,Glasgow,Europe
+545,453,2024-03-11,completed,346.44,Credit Card,Iraq,Najaf,Middle East
+546,47,2023-11-12,completed,949.59,PayPal,Lebanon,Sidon,Middle East
+547,22,2024-01-24,completed,1611.83,Digital Wallet,Kuwait,Kuwait City,Middle East
+548,166,2024-01-18,completed,527.23,PayPal,Mexico,Mexico City,North America
+549,290,2023-11-05,completed,687.19,Credit Card,Spain,Madrid,Europe
+550,277,2023-03-28,completed,2885.76,Credit Card,USA,Chicago,North America
+551,440,2023-04-06,completed,2864.17,PayPal,Saudi Arabia,Jeddah,Middle East
+552,341,2023-05-28,refunded,1194.96,Credit Card,Tunisia,Sousse,Middle East
+553,86,2023-05-25,completed,4275.89,Cash on Delivery,Lebanon,Tripoli,Middle East
+554,501,2024-07-12,completed,2443.08,PayPal,South Korea,Daejeon,Asia
+555,385,2023-05-11,processing,1443.7,Credit Card,Malaysia,Kuala Lumpur,Asia
+556,538,2024-05-13,completed,2316.19,Digital Wallet,Bahrain,Hamad Town,Middle East
+557,339,2023-05-19,completed,1119.78,Cash on Delivery,Morocco,Rabat,Middle East
+558,161,2023-03-10,completed,3893.7,Bank Transfer,Egypt,Cairo,Middle East
+559,105,2023-05-10,cancelled,2408.97,Cash on Delivery,Nigeria,Lagos,Africa
+560,1,2023-11-28,completed,1434.72,Credit Card,Egypt,Cairo,Middle East
+561,395,2024-12-24,completed,2503.99,PayPal,Lebanon,Tyre,Middle East
+562,257,2024-12-02,completed,2366.84,Cash on Delivery,Kenya,Nakuru,Africa
+563,539,2023-07-19,completed,2198.22,Cash on Delivery,Morocco,Tangier,Middle East
+564,260,2023-10-08,refunded,4840.55,Credit Card,UAE,Ajman,Middle East
+565,64,2023-11-18,completed,1546.9,Cash on Delivery,Egypt,Luxor,Middle East
+566,413,2024-03-02,refunded,731.66,Bank Transfer,Ethiopia,Mekelle,Africa
+567,86,2023-06-26,completed,2354.92,Credit Card,Lebanon,Tripoli,Middle East
+568,89,2024-08-02,completed,96.9,Credit Card,Chile,Santiago,South America
+569,21,2023-06-23,completed,911.41,Credit Card,Sweden,Gothenburg,Europe
+570,144,2024-08-01,completed,729.14,PayPal,Oman,Muscat,Middle East
+571,502,2023-12-30,cancelled,1363.25,PayPal,Germany,Hamburg,Europe
+572,516,2024-07-18,processing,473.02,Credit Card,Jordan,Madaba,Middle East
+573,33,2023-04-29,cancelled,2505.36,Bank Transfer,Saudi Arabia,Riyadh,Middle East
+574,35,2023-11-27,refunded,1531.28,Credit Card,Ghana,Kumasi,Africa
+575,191,2023-01-23,completed,2692.84,Cash on Delivery,UAE,Sharjah,Middle East
+576,276,2024-08-14,completed,1331.58,Cash on Delivery,Tunisia,Sousse,Middle East
+577,537,2023-07-23,cancelled,1288.79,Digital Wallet,Brazil,Rio de Janeiro,South America
+578,470,2024-02-10,completed,308.26,PayPal,Ghana,Tamale,Africa
+579,83,2023-07-09,completed,4093.02,Credit Card,Lebanon,Sidon,Middle East
+580,249,2023-04-09,completed,2540.86,Credit Card,Ghana,Kumasi,Africa
+581,183,2023-08-29,completed,551.46,PayPal,South Africa,Durban,Africa
+582,185,2024-03-11,completed,669.61,Credit Card,Bahrain,Muharraq,Middle East
+583,104,2024-11-02,completed,2235.36,Credit Card,Tunisia,Sfax,Middle East
+584,56,2023-11-07,completed,1174.8,Credit Card,South Africa,Johannesburg,Africa
+585,344,2024-07-01,completed,1915.11,Credit Card,Iraq,Mosul,Middle East
+586,265,2023-07-22,cancelled,2286.5,Cash on Delivery,Colombia,Barranquilla,South America
+587,184,2023-10-28,completed,959.43,PayPal,Colombia,Medellín,South America
+588,115,2024-01-01,processing,2366.13,Credit Card,Poland,Lodz,Europe
+589,104,2024-01-27,cancelled,642.45,Digital Wallet,Tunisia,Sfax,Middle East
+590,23,2023-07-08,processing,575.18,Credit Card,Oman,Muscat,Middle East
+591,311,2024-09-22,cancelled,730.2,Cash on Delivery,Morocco,Rabat,Middle East
+592,47,2024-09-11,completed,871.41,Credit Card,Lebanon,Sidon,Middle East
+593,231,2023-01-19,processing,2145.76,PayPal,Vietnam,Ho Chi Minh,Asia
+594,572,2023-01-13,completed,1475.63,PayPal,Vietnam,Hanoi,Asia
+595,586,2023-03-22,refunded,4781.11,Cash on Delivery,Bahrain,Riffa,Middle East
+596,385,2024-07-04,completed,2858.58,PayPal,Malaysia,Kuala Lumpur,Asia
+597,326,2024-05-29,cancelled,2555.79,Cash on Delivery,Malaysia,Ipoh,Asia
+598,101,2024-01-28,cancelled,2338.59,Bank Transfer,Jordan,Amman,Middle East
+599,24,2024-09-07,refunded,4828.62,PayPal,Egypt,Alexandria,Middle East
+600,513,2024-10-18,completed,3519.32,Cash on Delivery,Kenya,Nairobi,Africa
+601,73,2024-03-03,completed,4489.64,Digital Wallet,Jordan,Zarqa,Middle East
+602,376,2024-02-27,refunded,503.69,PayPal,Lebanon,Tripoli,Middle East
+603,504,2023-09-08,processing,2060.09,Credit Card,Canada,Toronto,North America
+604,27,2023-08-15,completed,2536.42,Cash on Delivery,Qatar,Lusail,Middle East
+605,394,2023-09-21,refunded,235.32,Credit Card,Bangladesh,Sylhet,Asia
+606,13,2023-09-23,completed,4566.25,Digital Wallet,Mexico,Monterrey,North America
+607,212,2023-08-18,completed,2339.48,Credit Card,India,Bangalore,Asia
+608,188,2024-12-07,refunded,640.45,Credit Card,UK,Birmingham,Europe
+609,195,2023-03-07,completed,624.51,Cash on Delivery,Lebanon,Sidon,Middle East
+610,120,2024-03-28,completed,975.31,Cash on Delivery,France,Marseille,Europe
+611,454,2024-10-20,completed,3487.23,Cash on Delivery,Nigeria,Kano,Africa
+612,187,2024-05-14,completed,1081.97,PayPal,Canada,Montreal,North America
+613,308,2024-09-16,completed,1101.16,Cash on Delivery,Lebanon,Beirut,Middle East
+614,529,2024-04-30,refunded,3242.02,Cash on Delivery,Saudi Arabia,Dammam,Middle East
+615,6,2024-02-18,completed,1146.51,PayPal,Kuwait,Farwaniya,Middle East
+616,392,2023-11-30,cancelled,1884.5,Cash on Delivery,Iraq,Erbil,Middle East
+617,492,2024-08-30,completed,2464.86,Credit Card,Sweden,Gothenburg,Europe
+618,76,2023-11-29,processing,3677.52,Digital Wallet,Malaysia,Penang,Asia
+619,370,2024-04-01,processing,860.4,Credit Card,Saudi Arabia,Mecca,Middle East
+620,24,2023-05-24,completed,2833.45,Bank Transfer,Egypt,Alexandria,Middle East
+621,579,2023-04-05,cancelled,1227.88,Digital Wallet,Tunisia,Sfax,Middle East
+622,196,2023-03-16,processing,3681.3,Bank Transfer,Egypt,Cairo,Middle East
+623,400,2023-01-20,completed,3941.17,Credit Card,Pakistan,Islamabad,Asia
+624,591,2023-06-06,completed,1542.56,Digital Wallet,Kuwait,Farwaniya,Middle East
+625,336,2023-11-19,completed,1204.66,Bank Transfer,Jordan,Aqaba,Middle East
+626,28,2023-05-21,completed,1609.94,Credit Card,Tunisia,Sfax,Middle East
+627,124,2024-05-15,processing,752.29,Cash on Delivery,UAE,Al Ain,Middle East
+628,431,2024-02-14,completed,1022.76,PayPal,Kuwait,Farwaniya,Middle East
+629,282,2024-10-24,completed,1597.65,Credit Card,Lebanon,Beirut,Middle East
+630,63,2024-09-02,completed,3907.38,Digital Wallet,Mexico,Guadalajara,North America
+631,113,2023-06-16,completed,1422.15,Cash on Delivery,Kenya,Mombasa,Africa
+632,27,2023-12-06,completed,272.04,Cash on Delivery,Qatar,Lusail,Middle East
+633,538,2023-06-23,completed,212.84,Credit Card,Bahrain,Hamad Town,Middle East
+634,68,2023-04-26,completed,1249.89,PayPal,USA,Phoenix,North America
+635,147,2023-08-19,refunded,128.64,Credit Card,Sweden,Malmö,Europe
+636,257,2023-07-09,processing,2261.6,Bank Transfer,Kenya,Nakuru,Africa
+637,36,2024-01-30,refunded,1296.88,Credit Card,USA,Phoenix,North America
+638,586,2024-05-07,completed,711.94,PayPal,Bahrain,Riffa,Middle East
+639,287,2024-11-02,processing,1963.33,Cash on Delivery,Morocco,Fes,Middle East
+640,375,2024-03-12,refunded,4483.3,Credit Card,Saudi Arabia,Dammam,Middle East
+641,204,2023-12-29,cancelled,805.9,Cash on Delivery,Nigeria,Kano,Africa
+642,170,2024-10-12,refunded,2089.52,Cash on Delivery,Spain,Seville,Europe
+643,432,2024-05-02,completed,163.73,PayPal,Pakistan,Karachi,Asia
+644,421,2023-05-24,completed,905.7,Cash on Delivery,Vietnam,Can Tho,Asia
+645,359,2023-03-14,completed,244.77,Credit Card,Kenya,Kisumu,Africa
+646,121,2024-06-17,completed,611.68,Cash on Delivery,USA,Phoenix,North America
+647,128,2024-07-08,processing,2902.37,Cash on Delivery,Argentina,Córdoba,South America
+648,91,2024-09-09,cancelled,2213.44,PayPal,UAE,Al Ain,Middle East
+649,521,2023-12-03,completed,682.8,Bank Transfer,Spain,Barcelona,Europe
+650,500,2024-07-28,cancelled,4122.47,Cash on Delivery,New Zealand,Hamilton,Oceania
+651,588,2024-06-19,completed,2247.45,PayPal,UAE,Al Ain,Middle East
+652,49,2023-11-29,completed,3154.47,Bank Transfer,France,Paris,Europe
+653,314,2023-04-14,processing,4113.59,Credit Card,Ghana,Kumasi,Africa
+654,115,2023-07-14,cancelled,2259.88,Credit Card,Poland,Lodz,Europe
+655,231,2024-03-29,completed,2537.82,Credit Card,Vietnam,Ho Chi Minh,Asia
+656,595,2024-02-14,refunded,2691.41,Cash on Delivery,Chile,Santiago,South America
+657,593,2023-05-12,completed,2626.9,Cash on Delivery,Qatar,Doha,Middle East
+658,460,2024-07-26,refunded,2348.59,Credit Card,UAE,Ajman,Middle East
+659,137,2024-02-10,completed,3656.58,Bank Transfer,Tunisia,Sousse,Middle East
+660,200,2023-09-12,cancelled,1936.1,Digital Wallet,Bangladesh,Dhaka,Asia
+661,588,2024-12-18,refunded,1627.5,PayPal,UAE,Al Ain,Middle East
+662,360,2024-10-24,refunded,368.91,Credit Card,Italy,Naples,Europe
+663,314,2023-01-29,cancelled,2483.5,Cash on Delivery,Ghana,Kumasi,Africa
+664,452,2024-12-24,processing,2933.97,Credit Card,UK,London,Europe
+665,68,2023-12-13,completed,1254.84,PayPal,USA,Phoenix,North America
+666,492,2024-11-06,processing,2952.03,Digital Wallet,Sweden,Gothenburg,Europe
+667,575,2024-05-10,cancelled,692.63,PayPal,Argentina,Rosario,South America
+668,49,2023-11-07,completed,868.35,Credit Card,France,Paris,Europe
+669,209,2024-05-22,completed,3944.06,Cash on Delivery,Jordan,Aqaba,Middle East
+670,433,2024-11-27,cancelled,2295.58,Digital Wallet,Sweden,Malmö,Europe
+671,405,2023-02-12,refunded,2343.72,Digital Wallet,Lebanon,Tripoli,Middle East
+672,584,2023-09-25,completed,279.6,Digital Wallet,Lebanon,Sidon,Middle East
+673,510,2023-07-25,completed,60.15,Cash on Delivery,Malaysia,Ipoh,Asia
+674,39,2024-02-02,completed,665.58,Credit Card,India,Bangalore,Asia
+675,147,2024-03-28,cancelled,79.98,Digital Wallet,Sweden,Malmö,Europe
+676,15,2023-06-06,completed,1225.66,Credit Card,Qatar,Al Khor,Middle East
+677,299,2024-06-01,completed,675.76,Credit Card,Sweden,Uppsala,Europe
+678,295,2024-07-24,completed,1350.14,Credit Card,UAE,Dubai,Middle East
+679,37,2024-07-31,cancelled,579.28,Credit Card,Lebanon,Tripoli,Middle East
+680,397,2024-04-05,processing,2653.88,Credit Card,Argentina,Córdoba,South America
+681,22,2024-03-18,completed,987.62,Credit Card,Kuwait,Kuwait City,Middle East
+682,129,2024-10-03,completed,3211.1,Credit Card,Jordan,Zarqa,Middle East
+683,583,2023-07-19,processing,3022.43,Bank Transfer,Tunisia,Tunis,Middle East
+684,454,2023-01-25,refunded,2396.17,Credit Card,Nigeria,Kano,Africa
+685,67,2023-03-29,completed,1398.36,Credit Card,Kuwait,Hawalli,Middle East
+686,366,2023-07-27,processing,1145.34,Credit Card,Egypt,Luxor,Middle East
+687,180,2023-10-24,completed,3953.34,Credit Card,Kuwait,Kuwait City,Middle East
+688,175,2023-01-21,cancelled,1875.7,Bank Transfer,Turkey,Izmir,Europe
+689,308,2024-11-24,completed,449.13,Credit Card,Lebanon,Beirut,Middle East
+690,86,2023-12-30,cancelled,1279.11,Cash on Delivery,Lebanon,Tripoli,Middle East
+691,197,2024-06-09,completed,61.5,Cash on Delivery,Malaysia,Ipoh,Asia
+692,245,2024-12-18,completed,1093.77,Credit Card,Jordan,Irbid,Middle East
+693,482,2024-01-25,completed,2254.5,Credit Card,South Korea,Daegu,Asia
+694,501,2023-10-16,completed,686.02,Credit Card,South Korea,Daejeon,Asia
+695,14,2023-12-16,cancelled,1535.97,Credit Card,Qatar,Doha,Middle East
+696,205,2023-03-25,completed,218.12,Credit Card,Netherlands,Amsterdam,Europe
+697,82,2024-02-01,completed,2321.72,Bank Transfer,Poland,Lodz,Europe
+698,78,2023-07-12,completed,1425.19,PayPal,Saudi Arabia,Medina,Middle East
+699,354,2023-09-04,cancelled,1768.14,Credit Card,Kuwait,Salmiya,Middle East
+700,457,2023-01-13,processing,1051.65,Bank Transfer,Jordan,Irbid,Middle East
+701,68,2024-08-05,completed,1446.44,Digital Wallet,USA,Phoenix,North America
+702,362,2024-02-24,completed,4795.32,PayPal,Turkey,Bursa,Europe
+703,153,2024-02-14,completed,1145.98,Credit Card,Kuwait,Hawalli,Middle East
+704,499,2024-09-13,processing,4811.56,Cash on Delivery,Australia,Sydney,Oceania
+705,427,2024-05-17,completed,1332.39,Credit Card,Morocco,Casablanca,Middle East
+706,543,2023-10-16,completed,1563.32,Digital Wallet,Bahrain,Muharraq,Middle East
+707,321,2024-10-11,completed,3360.47,Credit Card,France,Toulouse,Europe
+708,474,2024-09-09,processing,793.36,Credit Card,Chile,Santiago,South America
+709,283,2024-12-29,completed,636.74,PayPal,Egypt,Aswan,Middle East
+710,336,2023-12-31,cancelled,2248.23,Cash on Delivery,Jordan,Aqaba,Middle East
+711,210,2023-05-28,completed,705.45,Credit Card,Kuwait,Salmiya,Middle East
+712,152,2024-04-02,refunded,1855.54,PayPal,Bahrain,Riffa,Middle East
+713,323,2024-01-20,cancelled,1801.22,Credit Card,China,Chengdu,Asia
+714,168,2024-12-31,completed,2703.86,Credit Card,Qatar,Al Khor,Middle East
+715,562,2023-04-02,completed,730.78,PayPal,Qatar,Al Wakrah,Middle East
+716,44,2023-08-13,processing,1336.44,Credit Card,Nigeria,Abuja,Africa
+717,425,2024-07-17,completed,879.8,Credit Card,Saudi Arabia,Dammam,Middle East
+718,377,2024-06-05,completed,746.02,PayPal,Brazil,Salvador,South America
+719,207,2024-09-14,completed,481.5,PayPal,UAE,Abu Dhabi,Middle East
+720,525,2024-02-20,completed,372.69,Credit Card,Mexico,Guadalajara,North America
+721,211,2023-07-24,processing,1000.07,Cash on Delivery,France,Toulouse,Europe
+722,186,2023-12-08,completed,2740.48,Cash on Delivery,China,Shenzhen,Asia
+723,12,2023-10-08,completed,2162.25,Credit Card,Ghana,Accra,Africa
+724,310,2023-05-26,completed,826.38,PayPal,Oman,Salalah,Middle East
+725,594,2024-12-12,cancelled,820.06,Credit Card,Lebanon,Beirut,Middle East
+726,477,2024-02-27,completed,3388.39,Credit Card,Saudi Arabia,Riyadh,Middle East
+727,49,2023-10-21,completed,6136.38,Credit Card,France,Paris,Europe
+728,418,2024-01-04,completed,5472.14,Credit Card,Lebanon,Sidon,Middle East
+729,514,2024-07-11,completed,742.32,Cash on Delivery,Argentina,Rosario,South America
+730,343,2024-05-15,completed,2163.88,PayPal,Kuwait,Kuwait City,Middle East
+731,193,2023-01-01,completed,1127.56,Credit Card,Nigeria,Kano,Africa
+732,74,2023-03-10,completed,40.92,PayPal,Canada,Calgary,North America
+733,308,2023-12-18,completed,1530.22,PayPal,Lebanon,Beirut,Middle East
+734,360,2023-02-01,completed,4549.01,Bank Transfer,Italy,Naples,Europe
+735,85,2023-09-09,processing,373.44,Digital Wallet,Lebanon,Tripoli,Middle East
+736,481,2023-02-05,completed,2448.62,Credit Card,Poland,Wroclaw,Europe
+737,301,2023-06-16,completed,3954.33,Credit Card,Saudi Arabia,Mecca,Middle East
+738,119,2023-04-14,completed,1703.72,Credit Card,Chile,Concepción,South America
+739,109,2024-03-04,completed,889.27,Credit Card,Bahrain,Muharraq,Middle East
+740,89,2024-08-07,completed,1429.0,Bank Transfer,Chile,Santiago,South America
+741,119,2024-07-27,completed,853.28,Credit Card,Chile,Concepción,South America
+742,13,2023-04-26,cancelled,967.08,Bank Transfer,Mexico,Monterrey,North America
+743,177,2024-02-02,cancelled,4311.24,Bank Transfer,India,Bangalore,Asia
+744,44,2023-11-25,processing,595.29,PayPal,Nigeria,Abuja,Africa
+745,231,2023-05-11,completed,1643.78,Cash on Delivery,Vietnam,Ho Chi Minh,Asia
+746,549,2024-09-11,completed,3002.92,Credit Card,Tunisia,Tunis,Middle East
+747,332,2023-09-03,cancelled,2490.64,Credit Card,Pakistan,Faisalabad,Asia
+748,303,2023-07-14,refunded,2422.04,Bank Transfer,France,Marseille,Europe
+749,509,2024-01-19,completed,2161.01,PayPal,Ethiopia,Mekelle,Africa
+750,564,2024-08-20,completed,2255.55,Cash on Delivery,Jordan,Aqaba,Middle East
+751,562,2024-07-02,completed,446.2,Credit Card,Qatar,Al Wakrah,Middle East
+752,581,2023-03-03,completed,1922.15,Credit Card,Morocco,Tangier,Middle East
+753,599,2023-11-21,processing,744.1,Credit Card,Qatar,Lusail,Middle East
+754,253,2024-02-21,completed,2084.0,Credit Card,Brazil,São Paulo,South America
+755,394,2024-09-21,processing,884.56,PayPal,Bangladesh,Sylhet,Asia
+756,537,2023-12-17,completed,3058.22,Credit Card,Brazil,Rio de Janeiro,South America
+757,389,2024-09-06,completed,4125.1,Credit Card,Thailand,Chiang Mai,Asia
+758,267,2024-05-05,completed,843.3,Credit Card,South Korea,Busan,Asia
+759,567,2023-02-21,completed,1196.01,Credit Card,Iraq,Mosul,Middle East
+760,201,2024-09-09,processing,538.62,Credit Card,Turkey,Antalya,Europe
+761,474,2024-07-20,processing,1566.22,PayPal,Chile,Santiago,South America
+762,22,2024-05-27,completed,2208.51,Credit Card,Kuwait,Kuwait City,Middle East
+763,44,2023-03-10,completed,1361.52,Credit Card,Nigeria,Abuja,Africa
+764,405,2024-07-17,cancelled,1944.81,Digital Wallet,Lebanon,Tripoli,Middle East
+765,423,2024-01-27,completed,2620.66,Credit Card,UAE,Sharjah,Middle East
+766,310,2024-02-10,completed,737.85,Credit Card,Oman,Salalah,Middle East
+767,478,2024-12-30,completed,2071.27,PayPal,UK,Leeds,Europe
+768,55,2023-12-25,completed,2849.86,PayPal,Netherlands,Utrecht,Europe
+769,576,2023-10-04,completed,2660.15,Credit Card,Ethiopia,Addis Ababa,Africa
+770,387,2023-12-05,refunded,2632.62,Digital Wallet,Oman,Salalah,Middle East
+771,428,2023-06-05,completed,4745.16,Cash on Delivery,Chile,Valparaíso,South America
+772,265,2024-08-13,cancelled,1463.94,Cash on Delivery,Colombia,Barranquilla,South America
+773,522,2023-11-04,completed,2832.1,Digital Wallet,Egypt,Luxor,Middle East
+774,340,2023-11-03,completed,2022.45,Credit Card,UAE,Abu Dhabi,Middle East
+775,158,2024-02-29,completed,1390.7,Credit Card,Pakistan,Karachi,Asia
+776,169,2023-12-11,completed,1047.11,Cash on Delivery,Jordan,Amman,Middle East
+777,182,2023-02-03,completed,460.9,Credit Card,UAE,Ajman,Middle East
+778,197,2023-06-24,completed,928.92,Cash on Delivery,Malaysia,Ipoh,Asia
+779,539,2023-03-15,cancelled,940.87,Credit Card,Morocco,Tangier,Middle East
+780,33,2024-02-07,completed,2275.83,Bank Transfer,Saudi Arabia,Riyadh,Middle East
+781,241,2023-11-13,refunded,1002.1,PayPal,Kenya,Mombasa,Africa
+782,121,2023-06-01,completed,1880.45,PayPal,USA,Phoenix,North America
+783,446,2024-02-24,completed,3700.21,Bank Transfer,Ethiopia,Gondar,Africa
+784,332,2024-04-05,completed,2579.61,PayPal,Pakistan,Faisalabad,Asia
+785,208,2023-07-04,completed,1203.3,Credit Card,China,Beijing,Asia
+786,382,2023-12-12,completed,2458.92,Credit Card,South Korea,Incheon,Asia
+787,341,2023-01-19,completed,1829.92,Cash on Delivery,Tunisia,Sousse,Middle East
+788,586,2023-08-25,completed,1940.19,Cash on Delivery,Bahrain,Riffa,Middle East
+789,5,2024-06-27,completed,834.29,Credit Card,Kuwait,Kuwait City,Middle East
+790,560,2024-03-02,completed,1245.27,Cash on Delivery,Sweden,Gothenburg,Europe
+791,206,2023-01-15,refunded,947.12,PayPal,Jordan,Zarqa,Middle East
+792,22,2023-04-12,completed,1042.68,Digital Wallet,Kuwait,Kuwait City,Middle East
+793,160,2023-05-05,completed,383.63,Credit Card,Malaysia,Penang,Asia
+794,346,2023-05-05,completed,2065.01,Digital Wallet,Sweden,Uppsala,Europe
+795,165,2024-06-18,refunded,463.85,Cash on Delivery,UAE,Ajman,Middle East
+796,413,2023-08-06,completed,3304.18,Credit Card,Ethiopia,Mekelle,Africa
+797,382,2024-10-26,completed,71.37,PayPal,South Korea,Incheon,Asia
+798,99,2024-08-31,cancelled,1116.08,Cash on Delivery,Jordan,Amman,Middle East
+799,565,2023-12-15,completed,812.58,Cash on Delivery,Egypt,Luxor,Middle East
+800,436,2023-10-28,completed,698.94,Credit Card,South Korea,Seoul,Asia
+801,389,2023-06-06,completed,1167.63,PayPal,Thailand,Chiang Mai,Asia
+802,271,2023-12-08,completed,526.33,Credit Card,USA,Los Angeles,North America
+803,563,2024-08-14,refunded,1786.4,Cash on Delivery,Kuwait,Hawalli,Middle East
+804,97,2024-08-25,completed,1930.35,Credit Card,Germany,Hamburg,Europe
+805,130,2023-06-23,processing,3627.33,Bank Transfer,Tunisia,Tunis,Middle East
+806,295,2023-10-03,completed,22.88,Cash on Delivery,UAE,Dubai,Middle East
+807,118,2024-02-20,cancelled,969.99,Credit Card,Qatar,Lusail,Middle East
+808,405,2023-05-17,completed,415.84,Credit Card,Lebanon,Tripoli,Middle East
+809,15,2024-02-28,completed,2193.3,PayPal,Qatar,Al Khor,Middle East
+810,388,2024-11-06,cancelled,3477.78,Bank Transfer,Qatar,Al Khor,Middle East
+811,448,2023-02-20,completed,1239.36,Credit Card,Thailand,Phuket,Asia
+812,543,2023-03-08,cancelled,2839.32,PayPal,Bahrain,Muharraq,Middle East
+813,137,2023-01-18,processing,2406.04,Credit Card,Tunisia,Sousse,Middle East
+814,290,2023-09-16,completed,2568.74,Digital Wallet,Spain,Madrid,Europe
+815,579,2024-07-31,completed,2530.09,Credit Card,Tunisia,Sfax,Middle East
+816,106,2024-08-01,completed,2537.61,Credit Card,Bahrain,Hamad Town,Middle East
+817,419,2023-05-04,completed,1737.19,Bank Transfer,Japan,Nagoya,Asia
+818,339,2023-04-13,completed,2174.94,Cash on Delivery,Morocco,Rabat,Middle East
+819,201,2023-08-03,completed,2085.56,Credit Card,Turkey,Antalya,Europe
+820,443,2023-06-07,refunded,324.71,Credit Card,Egypt,Luxor,Middle East
+821,162,2023-08-05,completed,3296.69,Credit Card,Poland,Lodz,Europe
+822,220,2023-01-21,completed,3795.16,PayPal,Brazil,Brasília,South America
+823,595,2024-12-30,processing,248.08,Credit Card,Chile,Santiago,South America
+824,52,2024-06-04,cancelled,172.86,Cash on Delivery,Bangladesh,Chittagong,Asia
+825,551,2023-04-06,completed,1079.94,Credit Card,Tunisia,Sousse,Middle East
+826,560,2023-03-24,processing,1919.54,Digital Wallet,Sweden,Gothenburg,Europe
+827,169,2024-10-14,cancelled,222.29,Credit Card,Jordan,Amman,Middle East
+828,552,2024-10-25,completed,2457.13,Credit Card,Brazil,Rio de Janeiro,South America
+829,481,2023-02-11,completed,2211.31,PayPal,Poland,Wroclaw,Europe
+830,577,2023-05-06,completed,1177.03,PayPal,Kuwait,Farwaniya,Middle East
+831,175,2024-08-13,completed,206.33,Digital Wallet,Turkey,Izmir,Europe
+832,247,2024-02-25,cancelled,3610.74,Cash on Delivery,Iraq,Najaf,Middle East
+833,182,2024-07-14,completed,907.74,Cash on Delivery,UAE,Ajman,Middle East
+834,68,2023-05-25,refunded,3059.22,PayPal,USA,Phoenix,North America
+835,400,2023-10-26,refunded,2882.99,PayPal,Pakistan,Islamabad,Asia
+836,378,2023-12-15,cancelled,961.61,Bank Transfer,Jordan,Aqaba,Middle East
+837,287,2023-10-25,cancelled,2865.71,Cash on Delivery,Morocco,Fes,Middle East
+838,222,2023-08-02,processing,2135.6,PayPal,Italy,Florence,Europe
+839,105,2023-04-03,completed,4008.22,Digital Wallet,Nigeria,Lagos,Africa
+840,86,2024-09-18,processing,1913.74,Cash on Delivery,Lebanon,Tripoli,Middle East
+841,115,2024-07-16,completed,3323.2,Cash on Delivery,Poland,Lodz,Europe
+842,73,2023-05-07,cancelled,2054.17,Bank Transfer,Jordan,Zarqa,Middle East
+843,79,2023-04-05,completed,2846.34,Credit Card,Egypt,Alexandria,Middle East
+844,48,2024-06-15,refunded,469.73,Credit Card,Tunisia,Sfax,Middle East
+845,198,2023-02-26,cancelled,1207.0,Credit Card,Chile,Valparaíso,South America
+846,180,2023-08-12,completed,1748.57,PayPal,Kuwait,Kuwait City,Middle East
+847,42,2023-04-29,completed,2330.09,Credit Card,Tunisia,Bizerte,Middle East
+848,49,2024-06-03,completed,4764.6,Cash on Delivery,France,Paris,Europe
+849,375,2024-08-16,completed,2817.84,Bank Transfer,Saudi Arabia,Dammam,Middle East
+850,24,2024-07-25,completed,4202.34,Credit Card,Egypt,Alexandria,Middle East
+851,533,2023-05-22,refunded,449.14,Cash on Delivery,New Zealand,Wellington,Oceania
+852,418,2024-11-10,completed,2239.96,Credit Card,Lebanon,Sidon,Middle East
+853,437,2023-04-11,refunded,1643.14,Bank Transfer,Saudi Arabia,Riyadh,Middle East
+854,409,2024-07-08,completed,3643.16,Credit Card,Nigeria,Lagos,Africa
+855,397,2024-05-30,completed,1237.98,Credit Card,Argentina,Córdoba,South America
+856,27,2023-02-19,completed,2461.5,PayPal,Qatar,Lusail,Middle East
+857,452,2024-03-29,cancelled,4594.9,Credit Card,UK,London,Europe
+858,49,2023-06-14,cancelled,2186.12,Bank Transfer,France,Paris,Europe
+859,82,2024-04-20,completed,501.66,Credit Card,Poland,Lodz,Europe
+860,526,2024-11-16,completed,1710.18,Credit Card,Morocco,Rabat,Middle East
+861,406,2023-10-29,cancelled,1492.47,Credit Card,Chile,Santiago,South America
+862,243,2024-04-07,completed,2430.82,Bank Transfer,South Africa,Cape Town,Africa
+863,166,2024-10-16,completed,2812.92,Cash on Delivery,Mexico,Mexico City,North America
+864,235,2024-08-09,processing,817.52,PayPal,Qatar,Lusail,Middle East
+865,122,2024-04-09,completed,901.3,Bank Transfer,Chile,Antofagasta,South America
+866,531,2023-05-31,completed,93.5,PayPal,Canada,Toronto,North America
+867,176,2023-07-04,completed,2007.7,Bank Transfer,Qatar,Lusail,Middle East
+868,272,2024-02-19,cancelled,334.12,Credit Card,USA,Phoenix,North America
+869,408,2024-04-12,processing,1254.4,Cash on Delivery,Jordan,Zarqa,Middle East
+870,555,2023-10-23,cancelled,3151.12,Credit Card,Colombia,Barranquilla,South America
+871,257,2024-06-03,completed,1801.5,Bank Transfer,Kenya,Nakuru,Africa
+872,559,2024-06-03,completed,1386.63,Digital Wallet,Pakistan,Karachi,Asia
+873,241,2024-07-11,completed,3687.94,PayPal,Kenya,Mombasa,Africa
+874,589,2024-03-22,completed,701.26,Cash on Delivery,UAE,Ajman,Middle East
+875,191,2024-11-29,refunded,2941.31,Credit Card,UAE,Sharjah,Middle East
+876,32,2024-11-20,completed,2851.08,Credit Card,Kuwait,Kuwait City,Middle East
+877,302,2023-07-10,refunded,1837.39,Credit Card,Germany,Frankfurt,Europe
+878,169,2023-09-24,completed,2210.84,Bank Transfer,Jordan,Amman,Middle East
+879,228,2023-12-18,cancelled,1770.32,Cash on Delivery,Iraq,Erbil,Middle East
+880,573,2023-11-29,completed,2010.86,Cash on Delivery,Iraq,Basra,Middle East
+881,496,2023-06-18,completed,1742.5,Credit Card,Egypt,Cairo,Middle East
+882,220,2024-03-05,completed,2886.6,Digital Wallet,Brazil,Brasília,South America
+883,542,2023-05-05,refunded,3488.86,Cash on Delivery,Netherlands,The Hague,Europe
+884,461,2024-07-05,completed,4166.79,Credit Card,UAE,Abu Dhabi,Middle East
+885,325,2024-12-30,cancelled,556.36,Credit Card,Ethiopia,Gondar,Africa
+886,7,2023-02-10,completed,848.12,Credit Card,Saudi Arabia,Dammam,Middle East
+887,6,2023-11-28,completed,1120.0,Cash on Delivery,Kuwait,Farwaniya,Middle East
+888,187,2024-11-29,completed,4510.6,Credit Card,Canada,Montreal,North America
+889,452,2023-10-27,refunded,1596.84,PayPal,UK,London,Europe
+890,72,2024-06-22,completed,2893.64,Credit Card,Qatar,Al Wakrah,Middle East
+891,475,2023-12-20,completed,1062.17,Cash on Delivery,Germany,Berlin,Europe
+892,329,2023-09-24,processing,2533.58,PayPal,Iraq,Erbil,Middle East
+893,221,2023-07-23,completed,2050.45,Digital Wallet,China,Chengdu,Asia
+894,104,2024-03-13,completed,3571.58,Bank Transfer,Tunisia,Sfax,Middle East
+895,505,2023-08-13,completed,2847.99,PayPal,India,Delhi,Asia
+896,597,2024-03-25,completed,2655.22,Credit Card,Japan,Nagoya,Asia
+897,407,2023-02-25,cancelled,2191.95,Credit Card,Egypt,Aswan,Middle East
+898,519,2024-08-05,completed,394.19,PayPal,New Zealand,Auckland,Oceania
+899,285,2023-11-06,completed,151.48,PayPal,Italy,Milan,Europe
+900,167,2023-08-04,processing,781.42,Cash on Delivery,Lebanon,Sidon,Middle East
+901,357,2024-11-10,completed,2007.53,Credit Card,Jordan,Irbid,Middle East
+902,512,2023-04-06,cancelled,861.34,Credit Card,Iraq,Erbil,Middle East
+903,472,2024-02-24,completed,131.49,Digital Wallet,Ghana,Kumasi,Africa
+904,186,2023-02-12,completed,997.65,Cash on Delivery,China,Shenzhen,Asia
+905,542,2024-03-24,completed,2625.63,Credit Card,Netherlands,The Hague,Europe
+906,24,2024-07-25,refunded,4485.9,PayPal,Egypt,Alexandria,Middle East
+907,68,2024-11-01,completed,4500.71,Credit Card,USA,Phoenix,North America
+908,77,2023-06-09,completed,1567.59,Credit Card,Bangladesh,Dhaka,Asia
+909,23,2024-02-27,completed,1003.96,Credit Card,Oman,Muscat,Middle East
+910,8,2023-08-16,refunded,2992.52,Digital Wallet,Argentina,Mendoza,South America
+911,316,2024-09-29,completed,2353.93,PayPal,South Korea,Daejeon,Asia
+912,122,2024-06-10,completed,356.43,Credit Card,Chile,Antofagasta,South America
+913,434,2024-06-12,completed,232.64,Cash on Delivery,UAE,Sharjah,Middle East
+914,32,2023-04-21,completed,513.28,Digital Wallet,Kuwait,Kuwait City,Middle East
+915,419,2024-04-08,completed,338.82,Credit Card,Japan,Nagoya,Asia
+916,49,2023-10-22,completed,1642.13,Cash on Delivery,France,Paris,Europe
+917,541,2024-11-23,completed,3033.56,PayPal,Ethiopia,Mekelle,Africa
+918,448,2023-06-02,completed,3162.59,PayPal,Thailand,Phuket,Asia
+919,479,2023-05-08,completed,548.44,Credit Card,Ghana,Tamale,Africa
+920,566,2023-03-11,processing,2582.84,Cash on Delivery,Spain,Valencia,Europe
+921,405,2024-09-12,cancelled,2402.76,Cash on Delivery,Lebanon,Tripoli,Middle East
+922,300,2023-04-15,completed,587.56,PayPal,Saudi Arabia,Medina,Middle East
+923,51,2024-05-11,completed,2002.04,Cash on Delivery,Ghana,Tamale,Africa
+924,457,2023-01-16,completed,1887.6,Digital Wallet,Jordan,Irbid,Middle East
+925,163,2024-11-07,refunded,121.43,Bank Transfer,Poland,Poznan,Europe
+926,586,2024-06-09,cancelled,4188.73,Cash on Delivery,Bahrain,Riffa,Middle East
+927,239,2024-08-07,completed,698.66,Cash on Delivery,Turkey,Istanbul,Europe
+928,185,2023-07-13,completed,201.16,Cash on Delivery,Bahrain,Muharraq,Middle East
+929,87,2023-06-11,cancelled,2838.01,Cash on Delivery,Malaysia,Johor Bahru,Asia
+930,91,2024-08-17,completed,3104.76,Credit Card,UAE,Al Ain,Middle East
+931,472,2024-08-17,refunded,3109.01,Bank Transfer,Ghana,Kumasi,Africa
+932,320,2023-06-05,completed,196.04,PayPal,Bahrain,Manama,Middle East
+933,164,2023-12-31,cancelled,1085.1,Digital Wallet,Germany,Berlin,Europe
+934,514,2023-08-22,cancelled,2306.29,Credit Card,Argentina,Rosario,South America
+935,168,2023-07-29,processing,1445.04,PayPal,Qatar,Al Khor,Middle East
+936,1,2023-12-16,completed,203.3,Credit Card,Egypt,Cairo,Middle East
+937,23,2023-06-19,completed,1601.94,Credit Card,Oman,Muscat,Middle East
+938,581,2024-03-02,completed,2466.19,Credit Card,Morocco,Tangier,Middle East
+939,278,2024-02-28,cancelled,2160.52,Credit Card,Turkey,Istanbul,Europe
+940,552,2024-09-24,completed,3046.35,Bank Transfer,Brazil,Rio de Janeiro,South America
+941,490,2024-01-05,completed,908.72,Bank Transfer,Chile,Concepción,South America
+942,594,2023-09-24,completed,2505.32,PayPal,Lebanon,Beirut,Middle East
+943,335,2024-03-22,completed,1733.04,Credit Card,Saudi Arabia,Medina,Middle East
+944,502,2024-03-29,completed,1447.68,Cash on Delivery,Germany,Hamburg,Europe
+945,197,2024-06-02,cancelled,3581.99,Credit Card,Malaysia,Ipoh,Asia
+946,356,2023-08-23,completed,1792.54,Credit Card,Turkey,Antalya,Europe
+947,107,2023-03-22,completed,807.12,Credit Card,Iraq,Mosul,Middle East
+948,530,2024-10-16,completed,1185.84,Credit Card,Argentina,Mendoza,South America
+949,406,2024-05-07,processing,2926.04,Cash on Delivery,Chile,Santiago,South America
+950,169,2023-02-24,completed,3893.86,Cash on Delivery,Jordan,Amman,Middle East
+951,173,2024-01-13,completed,1657.31,Cash on Delivery,Tunisia,Bizerte,Middle East
+952,371,2023-10-02,completed,3412.83,Credit Card,UAE,Sharjah,Middle East
+953,504,2024-11-29,cancelled,1533.04,Digital Wallet,Canada,Toronto,North America
+954,249,2024-11-11,completed,921.32,Bank Transfer,Ghana,Kumasi,Africa
+955,487,2023-12-29,processing,5383.81,Credit Card,Saudi Arabia,Jeddah,Middle East
+956,13,2023-02-06,refunded,958.84,Bank Transfer,Mexico,Monterrey,North America
+957,294,2024-06-10,completed,2079.9,PayPal,Egypt,Aswan,Middle East
+958,487,2024-09-09,cancelled,4791.94,Credit Card,Saudi Arabia,Jeddah,Middle East
+959,63,2023-11-10,completed,1705.0,Cash on Delivery,Mexico,Guadalajara,North America
+960,167,2024-06-17,completed,3107.05,Credit Card,Lebanon,Sidon,Middle East
+961,180,2023-01-03,completed,5113.03,Credit Card,Kuwait,Kuwait City,Middle East
+962,297,2023-11-23,refunded,640.38,Credit Card,Bangladesh,Dhaka,Asia
+963,564,2024-10-18,completed,3187.58,Credit Card,Jordan,Aqaba,Middle East
+964,4,2024-01-14,completed,3712.21,PayPal,Netherlands,Amsterdam,Europe
+965,2,2024-04-02,cancelled,1162.05,PayPal,Ethiopia,Dire Dawa,Africa
+966,481,2023-02-12,cancelled,435.6,Cash on Delivery,Poland,Wroclaw,Europe
+967,562,2023-07-27,completed,879.98,Cash on Delivery,Qatar,Al Wakrah,Middle East
+968,572,2024-07-22,cancelled,2982.9,Bank Transfer,Vietnam,Hanoi,Asia
+969,136,2024-03-17,refunded,1161.12,Digital Wallet,Lebanon,Sidon,Middle East
+970,370,2023-12-10,cancelled,595.76,PayPal,Saudi Arabia,Mecca,Middle East
+971,93,2024-11-18,processing,2166.73,Credit Card,Pakistan,Karachi,Asia
+972,77,2024-04-05,completed,2246.26,Digital Wallet,Bangladesh,Dhaka,Asia
+973,130,2023-01-03,cancelled,674.5,Credit Card,Tunisia,Tunis,Middle East
+974,225,2024-12-22,completed,2225.58,PayPal,Oman,Muscat,Middle East
+975,92,2024-05-12,cancelled,3802.48,Bank Transfer,Indonesia,Jakarta,Asia
+976,2,2024-09-17,completed,433.12,PayPal,Ethiopia,Dire Dawa,Africa
+977,45,2024-01-07,completed,21.25,PayPal,Bahrain,Muharraq,Middle East
+978,73,2024-03-16,cancelled,1360.5,PayPal,Jordan,Zarqa,Middle East
+979,89,2024-05-31,cancelled,3773.28,Credit Card,Chile,Santiago,South America
+980,528,2023-05-25,completed,458.9,Credit Card,Oman,Nizwa,Middle East
+981,304,2023-08-07,processing,1239.25,PayPal,Poland,Krakow,Europe
+982,225,2023-09-15,completed,4265.94,Cash on Delivery,Oman,Muscat,Middle East
+983,460,2024-09-26,completed,213.94,PayPal,UAE,Ajman,Middle East
+984,188,2023-01-10,cancelled,2255.19,Credit Card,UK,Birmingham,Europe
+985,456,2024-11-29,completed,2668.94,Credit Card,Tunisia,Bizerte,Middle East
+986,275,2024-12-16,completed,1500.22,Bank Transfer,Tunisia,Bizerte,Middle East
+987,61,2023-01-11,completed,171.94,PayPal,Egypt,Aswan,Middle East
+988,188,2023-12-22,refunded,2049.28,Bank Transfer,UK,Birmingham,Europe
+989,68,2023-02-19,completed,748.02,PayPal,USA,Phoenix,North America
+990,292,2023-03-07,completed,2698.65,Cash on Delivery,Jordan,Irbid,Middle East
+991,371,2024-02-02,completed,323.84,Credit Card,UAE,Sharjah,Middle East
+992,408,2024-08-07,completed,965.44,Cash on Delivery,Jordan,Zarqa,Middle East
+993,46,2024-12-13,completed,4082.9,Cash on Delivery,China,Beijing,Asia
+994,224,2023-06-14,refunded,985.52,PayPal,Egypt,Aswan,Middle East
+995,321,2023-09-19,completed,1748.6,PayPal,France,Toulouse,Europe
+996,587,2024-12-20,processing,1573.99,Credit Card,Saudi Arabia,Mecca,Middle East
+997,432,2024-11-24,completed,570.9,PayPal,Pakistan,Karachi,Asia
+998,455,2023-08-14,completed,1437.18,Cash on Delivery,UAE,Sharjah,Middle East
+999,468,2023-12-09,processing,2396.72,Cash on Delivery,Argentina,Córdoba,South America
+1000,474,2024-04-19,completed,1822.07,Bank Transfer,Chile,Santiago,South America
+1001,580,2023-04-07,completed,508.5,Credit Card,Bahrain,Hamad Town,Middle East
+1002,564,2023-03-25,processing,1786.71,Cash on Delivery,Jordan,Aqaba,Middle East
+1003,222,2023-03-10,cancelled,3675.83,PayPal,Italy,Florence,Europe
+1004,235,2023-05-19,refunded,428.94,Credit Card,Qatar,Lusail,Middle East
+1005,286,2024-11-01,completed,2652.48,Digital Wallet,Jordan,Irbid,Middle East
+1006,130,2024-10-04,processing,281.39,Credit Card,Tunisia,Tunis,Middle East
+1007,450,2024-05-24,completed,51.02,Credit Card,Saudi Arabia,Mecca,Middle East
+1008,134,2024-05-30,completed,2610.03,PayPal,Lebanon,Tyre,Middle East
+1009,408,2024-08-21,completed,3263.44,Cash on Delivery,Jordan,Zarqa,Middle East
+1010,555,2023-10-10,completed,3610.78,Cash on Delivery,Colombia,Barranquilla,South America
+1011,42,2024-01-28,completed,2819.69,Bank Transfer,Tunisia,Bizerte,Middle East
+1012,194,2023-08-19,cancelled,893.96,PayPal,Poland,Krakow,Europe
+1013,151,2023-09-19,completed,680.05,PayPal,Nigeria,Lagos,Africa
+1014,505,2024-08-31,refunded,727.12,Cash on Delivery,India,Delhi,Asia
+1015,87,2024-11-04,cancelled,2439.39,Cash on Delivery,Malaysia,Johor Bahru,Asia
+1016,208,2023-02-05,refunded,823.24,Credit Card,China,Beijing,Asia
+1017,383,2023-10-01,completed,5717.44,PayPal,Poland,Warsaw,Europe
+1018,278,2024-02-07,completed,2765.21,Digital Wallet,Turkey,Istanbul,Europe
+1019,331,2024-01-16,cancelled,2887.86,PayPal,Egypt,Giza,Middle East
+1020,293,2023-02-23,refunded,3219.41,Credit Card,Canada,Toronto,North America
+1021,544,2023-12-31,completed,202.92,Credit Card,Japan,Yokohama,Asia
+1022,571,2023-10-15,completed,1646.93,Credit Card,Tunisia,Sfax,Middle East
+1023,511,2023-02-19,completed,2533.68,Cash on Delivery,Sweden,Malmö,Europe
+1024,136,2024-08-14,completed,1613.52,PayPal,Lebanon,Sidon,Middle East
+1025,550,2023-03-06,completed,1519.58,PayPal,Bangladesh,Sylhet,Asia
+1026,200,2023-05-03,completed,2209.65,Credit Card,Bangladesh,Dhaka,Asia
+1027,28,2024-09-07,refunded,3075.18,Credit Card,Tunisia,Sfax,Middle East
+1028,486,2024-12-08,refunded,776.62,Credit Card,Nigeria,Port Harcourt,Africa
+1029,192,2024-02-03,cancelled,96.36,Cash on Delivery,Chile,Concepción,South America
+1030,15,2024-05-18,completed,4008.74,Credit Card,Qatar,Al Khor,Middle East
+1031,333,2024-03-29,processing,1902.78,Credit Card,Jordan,Amman,Middle East
+1032,521,2023-01-18,refunded,4002.13,Credit Card,Spain,Barcelona,Europe
+1033,251,2023-03-10,refunded,2916.74,Credit Card,Oman,Salalah,Middle East
+1034,74,2023-08-14,processing,730.7,PayPal,Canada,Calgary,North America
+1035,485,2024-11-03,completed,1189.26,PayPal,Spain,Bilbao,Europe
+1036,47,2024-01-06,completed,2190.43,Credit Card,Lebanon,Sidon,Middle East
+1037,190,2023-03-03,completed,753.52,Credit Card,Bahrain,Riffa,Middle East
+1038,509,2023-04-09,completed,470.7,Digital Wallet,Ethiopia,Mekelle,Africa
+1039,586,2023-09-07,processing,2310.64,Digital Wallet,Bahrain,Riffa,Middle East
+1040,29,2024-04-16,completed,1878.47,Bank Transfer,Spain,Madrid,Europe
+1041,71,2023-12-27,completed,1950.19,Digital Wallet,Bangladesh,Chittagong,Asia
+1042,575,2024-04-20,completed,2849.56,Credit Card,Argentina,Rosario,South America
+1043,356,2024-03-12,refunded,1535.98,Credit Card,Turkey,Antalya,Europe
+1044,191,2024-04-20,completed,461.04,Credit Card,UAE,Sharjah,Middle East
+1045,211,2023-02-20,refunded,2697.06,PayPal,France,Toulouse,Europe
+1046,289,2024-02-28,refunded,1628.2,PayPal,Oman,Salalah,Middle East
+1047,264,2023-03-16,completed,755.46,Cash on Delivery,Tunisia,Bizerte,Middle East
+1048,249,2024-12-23,completed,1939.42,Credit Card,Ghana,Kumasi,Africa
+1049,546,2024-10-19,processing,4066.2,Cash on Delivery,Egypt,Aswan,Middle East
+1050,423,2024-01-15,completed,1545.84,Cash on Delivery,UAE,Sharjah,Middle East
+1051,118,2023-07-28,processing,3270.18,PayPal,Qatar,Lusail,Middle East
+1052,268,2024-12-23,completed,1022.83,Cash on Delivery,South Korea,Busan,Asia
+1053,188,2023-07-15,completed,935.7,Credit Card,UK,Birmingham,Europe
+1054,111,2023-01-20,completed,4474.26,Credit Card,Oman,Salalah,Middle East
+1055,499,2024-03-24,completed,1250.92,Credit Card,Australia,Sydney,Oceania
+1056,460,2023-12-11,processing,597.58,Digital Wallet,UAE,Ajman,Middle East
+1057,138,2023-12-05,completed,118.71,Cash on Delivery,South Korea,Incheon,Asia
+1058,225,2023-07-22,completed,3168.29,PayPal,Oman,Muscat,Middle East
+1059,323,2023-09-13,processing,1065.11,Credit Card,China,Chengdu,Asia
+1060,570,2023-09-22,completed,1624.15,Credit Card,Egypt,Cairo,Middle East
+1061,470,2023-03-11,cancelled,958.04,Digital Wallet,Ghana,Tamale,Africa
+1062,136,2023-10-27,completed,1834.24,PayPal,Lebanon,Sidon,Middle East
+1063,266,2024-11-07,cancelled,655.8,PayPal,Thailand,Bangkok,Asia
+1064,267,2024-02-28,completed,1991.41,Cash on Delivery,South Korea,Busan,Asia
+1065,547,2023-10-16,processing,4365.8,Credit Card,UAE,Al Ain,Middle East
+1066,567,2024-03-01,processing,432.16,Cash on Delivery,Iraq,Mosul,Middle East
+1067,497,2023-10-26,refunded,575.57,Credit Card,Spain,Valencia,Europe
+1068,326,2023-04-23,completed,2453.78,Credit Card,Malaysia,Ipoh,Asia
+1069,187,2023-06-17,completed,2926.32,PayPal,Canada,Montreal,North America
+1070,197,2023-07-19,processing,452.22,Digital Wallet,Malaysia,Ipoh,Asia
+1071,454,2023-01-19,completed,2827.14,Cash on Delivery,Nigeria,Kano,Africa
+1072,187,2024-02-11,completed,1440.52,Bank Transfer,Canada,Montreal,North America
+1073,175,2023-06-13,completed,518.65,Cash on Delivery,Turkey,Izmir,Europe
+1074,138,2023-01-29,refunded,1422.55,PayPal,South Korea,Incheon,Asia
+1075,387,2023-03-19,completed,201.48,Bank Transfer,Oman,Salalah,Middle East
+1076,86,2023-07-01,completed,1645.4,Credit Card,Lebanon,Tripoli,Middle East
+1077,557,2024-03-03,cancelled,3105.76,Cash on Delivery,Kuwait,Farwaniya,Middle East
+1078,182,2024-08-06,completed,2757.81,Cash on Delivery,UAE,Ajman,Middle East
+1079,185,2023-04-25,cancelled,2802.64,Credit Card,Bahrain,Muharraq,Middle East
+1080,582,2024-12-17,completed,1606.73,Credit Card,Australia,Melbourne,Oceania
+1081,173,2024-12-24,completed,543.84,Credit Card,Tunisia,Bizerte,Middle East
+1082,199,2024-07-11,completed,166.69,Credit Card,Chile,Santiago,South America
+1083,184,2023-10-04,completed,1153.96,Cash on Delivery,Colombia,Medellín,South America
+1084,547,2024-12-15,completed,2807.52,Credit Card,UAE,Al Ain,Middle East
+1085,556,2024-02-17,completed,2287.79,PayPal,Iraq,Baghdad,Middle East
+1086,192,2024-04-17,processing,206.0,Cash on Delivery,Chile,Concepción,South America
+1087,494,2024-05-19,completed,1240.89,Credit Card,Qatar,Doha,Middle East
+1088,172,2023-01-07,refunded,3784.39,Cash on Delivery,Jordan,Madaba,Middle East
+1089,18,2023-06-04,refunded,2428.32,PayPal,Germany,Munich,Europe
+1090,280,2024-11-18,completed,1331.58,Bank Transfer,Vietnam,Hanoi,Asia
+1091,594,2024-09-14,completed,2297.77,PayPal,Lebanon,Beirut,Middle East
+1092,567,2024-09-01,completed,2602.74,Credit Card,Iraq,Mosul,Middle East
+1093,532,2024-10-07,completed,1905.17,Credit Card,New Zealand,Wellington,Oceania
+1094,143,2024-04-14,completed,1010.07,PayPal,Tunisia,Sfax,Middle East
+1095,313,2024-11-13,cancelled,357.84,Cash on Delivery,Jordan,Amman,Middle East
+1096,458,2024-01-15,completed,1084.5,Credit Card,Morocco,Tangier,Middle East
+1097,413,2023-04-15,cancelled,2489.63,Digital Wallet,Ethiopia,Mekelle,Africa
+1098,544,2024-04-28,completed,433.44,PayPal,Japan,Yokohama,Asia
+1099,126,2023-02-18,completed,2809.12,Credit Card,Iraq,Baghdad,Middle East
+1100,384,2023-06-18,completed,3759.56,Credit Card,Colombia,Bogotá,South America
+1101,340,2023-08-30,completed,2179.33,Bank Transfer,UAE,Abu Dhabi,Middle East
+1102,335,2023-06-24,completed,1709.34,Credit Card,Saudi Arabia,Medina,Middle East
+1103,484,2023-08-31,processing,1052.66,Bank Transfer,Poland,Poznan,Europe
+1104,570,2023-11-25,processing,1060.43,Bank Transfer,Egypt,Cairo,Middle East
+1105,515,2023-12-02,completed,2495.97,PayPal,Saudi Arabia,Riyadh,Middle East
+1106,542,2023-10-30,completed,1057.95,PayPal,Netherlands,The Hague,Europe
+1107,585,2024-04-15,completed,929.7,Credit Card,Poland,Warsaw,Europe
+1108,71,2024-12-05,completed,2377.54,Credit Card,Bangladesh,Chittagong,Asia
+1109,314,2024-02-23,completed,669.14,Bank Transfer,Ghana,Kumasi,Africa
+1110,490,2023-07-12,completed,3634.91,Credit Card,Chile,Concepción,South America
+1111,441,2023-09-26,completed,2795.31,Credit Card,Saudi Arabia,Dammam,Middle East
+1112,527,2024-06-13,completed,4189.29,Cash on Delivery,Iraq,Najaf,Middle East
+1113,76,2023-05-21,completed,4625.55,Cash on Delivery,Malaysia,Penang,Asia
+1114,223,2024-10-15,completed,3391.6,Credit Card,UAE,Al Ain,Middle East
+1115,436,2024-03-09,cancelled,1506.15,Credit Card,South Korea,Seoul,Asia
+1116,327,2023-07-19,completed,1588.95,Bank Transfer,UK,Glasgow,Europe
+1117,437,2023-02-13,cancelled,3620.96,Credit Card,Saudi Arabia,Riyadh,Middle East
+1118,144,2024-03-26,completed,2034.06,Credit Card,Oman,Muscat,Middle East
+1119,441,2023-04-03,completed,952.62,Bank Transfer,Saudi Arabia,Dammam,Middle East
+1120,119,2023-04-14,completed,711.51,Credit Card,Chile,Concepción,South America
+1121,29,2023-06-12,cancelled,1265.04,Cash on Delivery,Spain,Madrid,Europe
+1122,473,2023-11-28,refunded,2137.78,Credit Card,Jordan,Aqaba,Middle East
+1123,9,2023-09-28,completed,3708.61,Cash on Delivery,Netherlands,Rotterdam,Europe
+1124,46,2024-03-04,completed,2474.36,PayPal,China,Beijing,Asia
+1125,243,2023-12-03,cancelled,3632.5,Digital Wallet,South Africa,Cape Town,Africa
+1126,214,2024-08-27,completed,3848.79,Digital Wallet,Bahrain,Muharraq,Middle East
+1127,13,2024-09-29,completed,957.29,PayPal,Mexico,Monterrey,North America
+1128,171,2023-02-10,completed,648.7,Credit Card,Japan,Nagoya,Asia
+1129,275,2023-10-14,completed,163.05,Credit Card,Tunisia,Bizerte,Middle East
+1130,221,2023-06-13,completed,1587.64,PayPal,China,Chengdu,Asia
+1131,284,2024-07-11,completed,3698.78,Credit Card,UAE,Dubai,Middle East
+1132,547,2024-09-28,completed,456.51,Credit Card,UAE,Al Ain,Middle East
+1133,153,2024-07-13,completed,1809.38,PayPal,Kuwait,Hawalli,Middle East
+1134,425,2023-05-19,completed,214.72,Cash on Delivery,Saudi Arabia,Dammam,Middle East
+1135,577,2023-01-13,completed,923.74,PayPal,Kuwait,Farwaniya,Middle East
+1136,112,2023-07-29,cancelled,2094.1,PayPal,Kuwait,Farwaniya,Middle East
+1137,314,2023-09-08,completed,1516.56,Credit Card,Ghana,Kumasi,Africa
+1138,407,2023-01-16,completed,1604.73,PayPal,Egypt,Aswan,Middle East
+1139,457,2024-04-30,completed,3226.21,PayPal,Jordan,Irbid,Middle East
+1140,368,2024-08-21,cancelled,114.72,PayPal,Nigeria,Ibadan,Africa
+1141,589,2024-11-14,completed,4261.05,PayPal,UAE,Ajman,Middle East
+1142,266,2023-01-25,cancelled,1085.8,Digital Wallet,Thailand,Bangkok,Asia
+1143,581,2023-05-14,completed,2803.76,PayPal,Morocco,Tangier,Middle East
+1144,523,2024-03-23,completed,578.34,PayPal,Ghana,Kumasi,Africa
+1145,541,2024-02-25,completed,2834.59,Credit Card,Ethiopia,Mekelle,Africa
+1146,22,2023-01-19,cancelled,1565.5,Cash on Delivery,Kuwait,Kuwait City,Middle East
+1147,156,2023-08-29,completed,2822.04,Bank Transfer,Bahrain,Hamad Town,Middle East
+1148,42,2023-02-21,completed,2850.39,Cash on Delivery,Tunisia,Bizerte,Middle East
+1149,194,2024-10-13,completed,330.7,Bank Transfer,Poland,Krakow,Europe
+1150,245,2023-10-12,completed,1888.04,PayPal,Jordan,Irbid,Middle East
+1151,257,2023-10-18,cancelled,997.09,Digital Wallet,Kenya,Nakuru,Africa
+1152,553,2023-04-04,refunded,2162.36,Cash on Delivery,UK,Glasgow,Europe
+1153,401,2023-05-25,completed,2247.15,Cash on Delivery,UAE,Al Ain,Middle East
+1154,164,2023-08-16,completed,83.94,PayPal,Germany,Berlin,Europe
+1155,97,2024-07-27,completed,2977.55,Cash on Delivery,Germany,Hamburg,Europe
+1156,33,2023-03-04,completed,716.55,Cash on Delivery,Saudi Arabia,Riyadh,Middle East
+1157,249,2024-06-18,completed,208.5,PayPal,Ghana,Kumasi,Africa
+1158,131,2024-08-04,processing,1903.58,Bank Transfer,Iraq,Basra,Middle East
+1159,313,2024-11-01,completed,2942.59,Credit Card,Jordan,Amman,Middle East
+1160,153,2023-09-23,completed,6857.09,PayPal,Kuwait,Hawalli,Middle East
+1161,134,2023-10-10,completed,2279.64,Cash on Delivery,Lebanon,Tyre,Middle East
+1162,112,2024-06-06,completed,4345.74,Cash on Delivery,Kuwait,Farwaniya,Middle East
+1163,444,2023-09-16,cancelled,3164.83,Digital Wallet,Egypt,Cairo,Middle East
+1164,91,2023-05-07,completed,2856.63,Bank Transfer,UAE,Al Ain,Middle East
+1165,415,2024-02-19,completed,496.52,Digital Wallet,Poland,Poznan,Europe
+1166,187,2023-04-04,completed,1123.57,PayPal,Canada,Montreal,North America
+1167,541,2024-03-10,completed,1711.82,Credit Card,Ethiopia,Mekelle,Africa
+1168,34,2023-01-14,completed,1546.5,Credit Card,Ethiopia,Mekelle,Africa
+1169,364,2024-12-01,processing,1270.41,Cash on Delivery,France,Toulouse,Europe
+1170,478,2024-06-20,completed,958.62,PayPal,UK,Leeds,Europe
+1171,349,2023-08-17,completed,2085.28,Cash on Delivery,Egypt,Giza,Middle East
+1172,480,2024-09-05,processing,2181.8,Credit Card,Germany,Cologne,Europe
+1173,159,2023-05-13,completed,4947.53,Bank Transfer,Bahrain,Riffa,Middle East
+1174,513,2023-02-02,completed,1587.46,Credit Card,Kenya,Nairobi,Africa
+1175,394,2024-09-08,refunded,4509.42,Digital Wallet,Bangladesh,Sylhet,Asia
+1176,146,2023-04-02,completed,394.52,Credit Card,Jordan,Madaba,Middle East
+1177,5,2024-05-06,completed,2046.57,Credit Card,Kuwait,Kuwait City,Middle East
+1178,116,2024-09-26,cancelled,2365.64,Credit Card,Colombia,Cali,South America
+1179,374,2024-07-17,completed,1110.82,Bank Transfer,India,Delhi,Asia
+1180,122,2023-10-10,completed,2295.28,PayPal,Chile,Antofagasta,South America
+1181,79,2024-04-04,completed,1151.13,PayPal,Egypt,Alexandria,Middle East
+1182,510,2024-06-02,completed,2248.58,PayPal,Malaysia,Ipoh,Asia
+1183,300,2024-03-21,processing,1241.86,Digital Wallet,Saudi Arabia,Medina,Middle East
+1184,513,2024-04-19,completed,3260.11,PayPal,Kenya,Nairobi,Africa
+1185,75,2023-11-05,completed,4703.02,PayPal,South Korea,Incheon,Asia
+1186,460,2024-03-02,completed,1803.26,Credit Card,UAE,Ajman,Middle East
+1187,212,2023-12-13,completed,3422.02,Digital Wallet,India,Bangalore,Asia
+1188,343,2024-01-15,processing,1796.72,Credit Card,Kuwait,Kuwait City,Middle East
+1189,264,2023-01-10,completed,1191.33,Credit Card,Tunisia,Bizerte,Middle East
+1190,29,2023-09-05,cancelled,1050.18,Credit Card,Spain,Madrid,Europe
+1191,181,2023-06-29,refunded,2117.07,Credit Card,Lebanon,Tyre,Middle East
+1192,557,2024-01-16,completed,2148.96,Credit Card,Kuwait,Farwaniya,Middle East
+1193,185,2024-02-28,cancelled,681.82,Cash on Delivery,Bahrain,Muharraq,Middle East
+1194,276,2024-05-22,completed,2468.67,Credit Card,Tunisia,Sousse,Middle East
+1195,214,2023-07-09,completed,1731.16,PayPal,Bahrain,Muharraq,Middle East
+1196,455,2024-03-19,completed,372.01,Cash on Delivery,UAE,Sharjah,Middle East
+1197,333,2023-09-24,completed,2232.41,Credit Card,Jordan,Amman,Middle East
+1198,587,2023-05-01,completed,2782.64,Credit Card,Saudi Arabia,Mecca,Middle East
+1199,567,2024-10-21,completed,1276.59,PayPal,Iraq,Mosul,Middle East
+1200,429,2024-05-22,completed,1830.51,Digital Wallet,Egypt,Alexandria,Middle East
+1201,556,2024-08-09,completed,1452.81,Cash on Delivery,Iraq,Baghdad,Middle East
+1202,172,2023-09-08,completed,525.93,Credit Card,Jordan,Madaba,Middle East
+1203,61,2023-04-27,cancelled,2367.55,Digital Wallet,Egypt,Aswan,Middle East
+1204,568,2024-07-27,completed,1276.58,Bank Transfer,Morocco,Marrakech,Middle East
+1205,168,2024-08-29,completed,131.22,Credit Card,Qatar,Al Khor,Middle East
+1206,276,2023-10-04,completed,3720.72,Credit Card,Tunisia,Sousse,Middle East
+1207,68,2023-01-16,completed,3221.08,Credit Card,USA,Phoenix,North America
+1208,281,2024-04-29,completed,2258.22,Credit Card,Chile,Valparaíso,South America
+1209,109,2023-03-06,completed,271.67,Bank Transfer,Bahrain,Muharraq,Middle East
+1210,108,2023-11-03,completed,1282.68,Bank Transfer,Pakistan,Karachi,Asia
+1211,268,2024-04-22,cancelled,1407.2,Credit Card,South Korea,Busan,Asia
+1212,8,2023-11-06,processing,2766.19,Cash on Delivery,Argentina,Mendoza,South America
+1213,479,2024-07-09,refunded,4799.83,Credit Card,Ghana,Tamale,Africa
+1214,19,2024-06-04,completed,2165.47,PayPal,Iraq,Baghdad,Middle East
+1215,109,2024-06-30,completed,2626.04,PayPal,Bahrain,Muharraq,Middle East
+1216,588,2023-06-29,cancelled,833.16,Credit Card,UAE,Al Ain,Middle East
+1217,455,2023-02-10,completed,2654.67,PayPal,UAE,Sharjah,Middle East
+1218,87,2024-08-11,completed,697.46,Credit Card,Malaysia,Johor Bahru,Asia
+1219,430,2023-01-22,cancelled,2916.72,Credit Card,UAE,Abu Dhabi,Middle East
+1220,539,2024-12-31,completed,363.44,Credit Card,Morocco,Tangier,Middle East
+1221,278,2024-03-09,completed,1318.85,PayPal,Turkey,Istanbul,Europe
+1222,399,2023-12-24,completed,469.28,Credit Card,Thailand,Bangkok,Asia
+1223,398,2024-06-19,completed,1930.64,Cash on Delivery,Iraq,Erbil,Middle East
+1224,89,2024-05-21,cancelled,4482.43,Cash on Delivery,Chile,Santiago,South America
+1225,514,2024-02-03,cancelled,2362.41,Credit Card,Argentina,Rosario,South America
+1226,273,2023-03-06,refunded,944.34,Credit Card,Argentina,Rosario,South America
+1227,321,2024-05-08,processing,845.36,Credit Card,France,Toulouse,Europe
+1228,80,2023-09-26,refunded,1479.32,PayPal,UAE,Dubai,Middle East
+1229,301,2023-08-16,completed,3361.02,Cash on Delivery,Saudi Arabia,Mecca,Middle East
+1230,69,2024-01-12,refunded,469.5,Credit Card,Saudi Arabia,Riyadh,Middle East
+1231,153,2024-04-08,completed,572.21,Bank Transfer,Kuwait,Hawalli,Middle East
+1232,242,2024-01-08,completed,1724.6,Digital Wallet,Ethiopia,Mekelle,Africa
+1233,415,2024-04-27,refunded,2886.8,Credit Card,Poland,Poznan,Europe
+1234,174,2024-12-14,cancelled,2204.04,Bank Transfer,Bahrain,Muharraq,Middle East
+1235,412,2024-11-30,processing,194.96,PayPal,Ethiopia,Gondar,Africa
+1236,63,2023-03-13,completed,1439.72,Digital Wallet,Mexico,Guadalajara,North America
+1237,576,2023-06-07,completed,1370.28,Bank Transfer,Ethiopia,Addis Ababa,Africa
+1238,212,2024-12-13,cancelled,1011.99,Cash on Delivery,India,Bangalore,Asia
+1239,580,2024-09-17,completed,72.88,PayPal,Bahrain,Hamad Town,Middle East
+1240,349,2024-07-05,completed,959.0,Credit Card,Egypt,Giza,Middle East
+1241,279,2023-08-26,cancelled,2903.65,Cash on Delivery,South Korea,Daejeon,Asia
+1242,278,2024-11-10,completed,55.96,Bank Transfer,Turkey,Istanbul,Europe
+1243,259,2024-08-17,processing,344.46,Bank Transfer,Italy,Milan,Europe
+1244,160,2024-02-27,refunded,40.78,Credit Card,Malaysia,Penang,Asia
+1245,553,2023-02-02,cancelled,317.44,Bank Transfer,UK,Glasgow,Europe
+1246,170,2024-09-07,completed,1497.56,Cash on Delivery,Spain,Seville,Europe
+1247,529,2024-06-03,refunded,451.15,Cash on Delivery,Saudi Arabia,Dammam,Middle East
+1248,484,2024-02-20,completed,123.85,Credit Card,Poland,Poznan,Europe
+1249,123,2024-04-12,completed,1699.54,Bank Transfer,Lebanon,Tripoli,Middle East
+1250,189,2024-10-19,completed,2619.85,PayPal,Germany,Berlin,Europe
+1251,273,2024-08-06,completed,1305.08,PayPal,Argentina,Rosario,South America
+1252,460,2023-01-01,completed,1105.87,Digital Wallet,UAE,Ajman,Middle East
+1253,451,2024-01-12,processing,1263.0,Credit Card,Bangladesh,Rajshahi,Asia
+1254,523,2024-07-13,completed,1790.2,Credit Card,Ghana,Kumasi,Africa
+1255,391,2024-02-17,completed,2676.25,Cash on Delivery,New Zealand,Wellington,Oceania
+1256,427,2024-02-12,completed,4421.17,PayPal,Morocco,Casablanca,Middle East
+1257,445,2023-01-13,completed,163.04,Credit Card,Canada,Montreal,North America
+1258,205,2024-09-09,cancelled,556.77,Digital Wallet,Netherlands,Amsterdam,Europe
+1259,51,2024-10-30,refunded,1967.08,Bank Transfer,Ghana,Tamale,Africa
+1260,589,2024-05-22,completed,2703.68,Credit Card,UAE,Ajman,Middle East
+1261,238,2023-02-01,cancelled,2982.6,Cash on Delivery,Jordan,Amman,Middle East
+1262,252,2024-10-05,completed,3253.07,PayPal,Egypt,Aswan,Middle East
+1263,199,2024-05-08,refunded,783.82,Cash on Delivery,Chile,Santiago,South America
+1264,430,2023-03-30,processing,1655.38,Cash on Delivery,UAE,Abu Dhabi,Middle East
+1265,471,2023-02-11,completed,814.45,Credit Card,Jordan,Zarqa,Middle East
+1266,506,2024-03-17,completed,3961.91,PayPal,Kuwait,Farwaniya,Middle East
+1267,393,2023-07-17,completed,3311.15,Credit Card,Egypt,Aswan,Middle East
+1268,485,2023-01-03,completed,488.61,Credit Card,Spain,Bilbao,Europe
+1269,320,2023-05-01,cancelled,186.42,Credit Card,Bahrain,Manama,Middle East
+1270,553,2023-01-25,refunded,3321.34,Credit Card,UK,Glasgow,Europe
+1271,392,2023-10-17,refunded,2063.64,PayPal,Iraq,Erbil,Middle East
+1272,121,2024-09-05,refunded,88.08,Cash on Delivery,USA,Phoenix,North America
+1273,205,2024-11-28,completed,1800.07,PayPal,Netherlands,Amsterdam,Europe
+1274,466,2024-12-01,refunded,845.26,Credit Card,Egypt,Cairo,Middle East
+1275,280,2024-01-08,processing,2154.01,Credit Card,Vietnam,Hanoi,Asia
+1276,587,2023-12-14,processing,3947.62,Credit Card,Saudi Arabia,Mecca,Middle East
+1277,383,2024-05-12,cancelled,115.88,PayPal,Poland,Warsaw,Europe
+1278,54,2024-02-07,completed,4244.84,Credit Card,Chile,Antofagasta,South America
+1279,122,2023-06-18,completed,907.53,Digital Wallet,Chile,Antofagasta,South America
+1280,472,2024-01-15,cancelled,4525.98,PayPal,Ghana,Kumasi,Africa
+1281,141,2023-02-14,completed,3061.84,Credit Card,Ghana,Kumasi,Africa
+1282,416,2023-06-10,completed,2419.26,Cash on Delivery,Morocco,Fes,Middle East
+1283,143,2023-11-14,cancelled,681.63,PayPal,Tunisia,Sfax,Middle East
+1284,158,2024-03-07,completed,376.52,Credit Card,Pakistan,Karachi,Asia
+1285,204,2024-11-28,completed,657.59,Credit Card,Nigeria,Kano,Africa
+1286,252,2024-08-27,completed,3718.6,Credit Card,Egypt,Aswan,Middle East
+1287,82,2024-10-20,cancelled,2644.61,Bank Transfer,Poland,Lodz,Europe
+1288,480,2023-02-20,processing,557.33,Credit Card,Germany,Cologne,Europe
+1289,168,2023-01-27,cancelled,1907.38,PayPal,Qatar,Al Khor,Middle East
+1290,168,2024-02-09,completed,801.54,PayPal,Qatar,Al Khor,Middle East
+1291,194,2023-08-22,processing,2601.24,Credit Card,Poland,Krakow,Europe
+1292,454,2023-11-28,completed,3661.68,Cash on Delivery,Nigeria,Kano,Africa
+1293,209,2023-03-19,completed,2677.71,Digital Wallet,Jordan,Aqaba,Middle East
+1294,39,2024-10-17,completed,1614.68,Digital Wallet,India,Bangalore,Asia
+1295,583,2023-01-03,completed,398.0,Credit Card,Tunisia,Tunis,Middle East
+1296,521,2024-11-09,completed,3290.23,Bank Transfer,Spain,Barcelona,Europe
+1297,80,2023-09-21,cancelled,3135.64,Digital Wallet,UAE,Dubai,Middle East
+1298,562,2024-08-22,processing,850.14,Cash on Delivery,Qatar,Al Wakrah,Middle East
+1299,348,2023-08-22,completed,885.12,Credit Card,Saudi Arabia,Jeddah,Middle East
+1300,168,2023-05-21,completed,4669.46,Cash on Delivery,Qatar,Al Khor,Middle East
+1301,298,2023-03-11,completed,493.79,Cash on Delivery,Qatar,Doha,Middle East
+1302,205,2024-12-15,processing,3193.68,Credit Card,Netherlands,Amsterdam,Europe
+1303,405,2023-05-03,completed,195.17,Cash on Delivery,Lebanon,Tripoli,Middle East
+1304,136,2023-01-08,completed,3262.62,PayPal,Lebanon,Sidon,Middle East
+1305,368,2024-05-20,completed,1620.8,Credit Card,Nigeria,Ibadan,Africa
+1306,346,2024-06-17,completed,576.12,Cash on Delivery,Sweden,Uppsala,Europe
+1307,110,2023-06-07,completed,2130.46,Credit Card,Saudi Arabia,Medina,Middle East
+1308,239,2023-11-22,completed,414.12,Credit Card,Turkey,Istanbul,Europe
+1309,47,2024-09-29,completed,412.9,Credit Card,Lebanon,Sidon,Middle East
+1310,548,2023-08-17,completed,3158.31,Cash on Delivery,Japan,Osaka,Asia
+1311,590,2024-05-13,completed,1140.56,Credit Card,Kuwait,Farwaniya,Middle East
+1312,363,2024-01-22,processing,1660.49,Bank Transfer,Morocco,Marrakech,Middle East
+1313,257,2023-10-04,completed,1368.36,Bank Transfer,Kenya,Nakuru,Africa
+1314,144,2023-12-07,cancelled,3083.78,Credit Card,Oman,Muscat,Middle East
+1315,436,2023-10-01,refunded,2239.42,Cash on Delivery,South Korea,Seoul,Asia
+1316,284,2023-04-19,cancelled,1264.65,PayPal,UAE,Dubai,Middle East
+1317,386,2024-09-29,processing,1000.32,Credit Card,USA,Los Angeles,North America
+1318,3,2024-01-29,completed,2658.76,Credit Card,Malaysia,Kuala Lumpur,Asia
+1319,148,2023-08-14,refunded,490.44,Cash on Delivery,Tunisia,Bizerte,Middle East
+1320,176,2023-08-22,completed,3507.21,Bank Transfer,Qatar,Lusail,Middle East
+1321,208,2024-08-30,cancelled,3893.44,Credit Card,China,Beijing,Asia
+1322,454,2024-02-25,completed,809.2,Cash on Delivery,Nigeria,Kano,Africa
+1323,155,2023-09-01,cancelled,317.86,PayPal,New Zealand,Christchurch,Oceania
+1324,342,2023-04-01,cancelled,257.82,Cash on Delivery,Morocco,Rabat,Middle East
+1325,138,2023-01-28,refunded,437.17,Cash on Delivery,South Korea,Incheon,Asia
+1326,49,2024-04-10,cancelled,1753.1,Credit Card,France,Paris,Europe
+1327,524,2024-11-09,completed,2382.52,Bank Transfer,Brazil,Salvador,South America
+1328,196,2023-12-13,completed,1120.88,Bank Transfer,Egypt,Cairo,Middle East
+1329,96,2024-06-21,completed,2694.29,Cash on Delivery,Tunisia,Sfax,Middle East
+1330,331,2023-02-20,completed,4648.95,PayPal,Egypt,Giza,Middle East
+1331,270,2024-02-26,completed,2222.06,Cash on Delivery,Oman,Nizwa,Middle East
+1332,511,2024-06-02,refunded,744.8,Credit Card,Sweden,Malmö,Europe
+1333,165,2024-09-07,processing,329.65,Bank Transfer,UAE,Ajman,Middle East
+1334,91,2023-12-06,cancelled,1113.96,PayPal,UAE,Al Ain,Middle East
+1335,598,2024-03-19,completed,3726.42,Credit Card,Kuwait,Salmiya,Middle East
+1336,118,2024-03-10,completed,898.58,PayPal,Qatar,Lusail,Middle East
+1337,79,2024-06-09,refunded,2175.41,Credit Card,Egypt,Alexandria,Middle East
+1338,461,2023-10-22,completed,1408.59,Digital Wallet,UAE,Abu Dhabi,Middle East
+1339,435,2024-10-11,completed,125.4,Digital Wallet,Saudi Arabia,Jeddah,Middle East
+1340,194,2024-03-01,completed,2252.38,PayPal,Poland,Krakow,Europe
+1341,226,2023-10-03,cancelled,2096.82,Cash on Delivery,Bahrain,Muharraq,Middle East
+1342,301,2023-01-28,cancelled,1997.39,Credit Card,Saudi Arabia,Mecca,Middle East
+1343,144,2024-01-21,completed,4990.29,Credit Card,Oman,Muscat,Middle East
+1344,270,2023-04-05,completed,18.69,Cash on Delivery,Oman,Nizwa,Middle East
+1345,184,2023-12-09,completed,2361.75,Credit Card,Colombia,Medellín,South America
+1346,185,2024-06-30,cancelled,4300.74,Credit Card,Bahrain,Muharraq,Middle East
+1347,469,2024-06-22,cancelled,1660.15,PayPal,Bahrain,Hamad Town,Middle East
+1348,549,2024-05-06,completed,1077.38,Credit Card,Tunisia,Tunis,Middle East
+1349,16,2024-05-12,cancelled,2961.76,Credit Card,Qatar,Lusail,Middle East
+1350,74,2024-01-17,completed,990.47,Credit Card,Canada,Calgary,North America
+1351,443,2023-12-10,refunded,2333.29,Bank Transfer,Egypt,Luxor,Middle East
+1352,106,2023-11-19,completed,1559.74,Credit Card,Bahrain,Hamad Town,Middle East
+1353,285,2023-02-08,completed,109.04,PayPal,Italy,Milan,Europe
+1354,48,2023-03-19,completed,970.79,Digital Wallet,Tunisia,Sfax,Middle East
+1355,373,2023-07-05,cancelled,735.6,PayPal,UAE,Abu Dhabi,Middle East
+1356,261,2023-12-10,completed,1502.3,Bank Transfer,Sweden,Stockholm,Europe
+1357,525,2024-03-16,completed,1918.65,Credit Card,Mexico,Guadalajara,North America
+1358,484,2023-08-26,completed,997.3,PayPal,Poland,Poznan,Europe
+1359,414,2024-01-15,completed,1921.68,Cash on Delivery,Italy,Florence,Europe
+1360,379,2023-09-10,refunded,171.27,Cash on Delivery,Canada,Vancouver,North America
+1361,485,2024-01-14,completed,3669.36,Credit Card,Spain,Bilbao,Europe
+1362,158,2023-10-24,completed,2620.75,Digital Wallet,Pakistan,Karachi,Asia
+1363,294,2024-02-25,cancelled,1367.97,PayPal,Egypt,Aswan,Middle East
+1364,528,2024-11-02,completed,2007.31,Bank Transfer,Oman,Nizwa,Middle East
+1365,434,2024-05-08,cancelled,867.15,Digital Wallet,UAE,Sharjah,Middle East
+1366,121,2023-05-15,completed,2785.53,Credit Card,USA,Phoenix,North America
+1367,416,2023-07-30,completed,31.86,Cash on Delivery,Morocco,Fes,Middle East
+1368,405,2024-08-09,completed,1411.0,Cash on Delivery,Lebanon,Tripoli,Middle East
+1369,393,2023-10-27,cancelled,208.79,PayPal,Egypt,Aswan,Middle East
+1370,564,2023-08-18,completed,1659.32,PayPal,Jordan,Aqaba,Middle East
+1371,585,2023-01-29,completed,621.2,PayPal,Poland,Warsaw,Europe
+1372,279,2023-08-09,completed,1626.79,Bank Transfer,South Korea,Daejeon,Asia
+1373,258,2024-07-11,completed,3366.28,Credit Card,South Korea,Daejeon,Asia
+1374,75,2024-09-27,cancelled,941.62,Credit Card,South Korea,Incheon,Asia
+1375,268,2023-06-09,completed,523.28,Credit Card,South Korea,Busan,Asia
+1376,332,2024-05-07,completed,878.14,Bank Transfer,Pakistan,Faisalabad,Asia
+1377,101,2024-08-19,refunded,1344.64,Credit Card,Jordan,Amman,Middle East
+1378,5,2023-06-15,cancelled,70.6,Cash on Delivery,Kuwait,Kuwait City,Middle East
+1379,547,2024-04-15,refunded,2691.96,Credit Card,UAE,Al Ain,Middle East
+1380,439,2023-07-12,cancelled,1009.6,Credit Card,South Korea,Busan,Asia
+1381,294,2023-06-23,completed,1777.74,Bank Transfer,Egypt,Aswan,Middle East
+1382,224,2023-12-06,completed,3671.23,PayPal,Egypt,Aswan,Middle East
+1383,67,2024-12-25,completed,3190.71,Cash on Delivery,Kuwait,Hawalli,Middle East
+1384,517,2023-10-31,completed,2673.86,Credit Card,Egypt,Giza,Middle East
+1385,282,2023-04-24,completed,960.62,Credit Card,Lebanon,Beirut,Middle East
+1386,8,2024-04-28,completed,1458.62,Credit Card,Argentina,Mendoza,South America
+1387,152,2023-07-05,completed,2214.39,Cash on Delivery,Bahrain,Riffa,Middle East
+1388,305,2023-02-02,completed,1218.56,Credit Card,Malaysia,Johor Bahru,Asia
+1389,119,2023-08-22,completed,413.89,Credit Card,Chile,Concepción,South America
+1390,322,2023-07-18,completed,1454.34,Digital Wallet,Indonesia,Medan,Asia
+1391,554,2023-01-18,completed,1876.28,Credit Card,UK,London,Europe
+1392,420,2024-04-10,completed,782.17,Digital Wallet,Thailand,Phuket,Asia
+1393,353,2024-05-24,cancelled,335.48,Bank Transfer,China,Guangzhou,Asia
+1394,100,2023-08-16,refunded,3205.43,Cash on Delivery,UAE,Ajman,Middle East
+1395,285,2023-07-11,cancelled,1141.56,Digital Wallet,Italy,Milan,Europe
+1396,51,2024-12-07,completed,791.31,PayPal,Ghana,Tamale,Africa
+1397,247,2023-08-28,completed,1039.49,Digital Wallet,Iraq,Najaf,Middle East
+1398,566,2023-03-01,completed,1127.86,PayPal,Spain,Valencia,Europe
+1399,408,2023-10-30,completed,1809.29,Credit Card,Jordan,Zarqa,Middle East
+1400,130,2023-11-12,completed,1887.12,Digital Wallet,Tunisia,Tunis,Middle East
+1401,511,2024-07-30,completed,1347.07,Credit Card,Sweden,Malmö,Europe
+1402,347,2024-11-22,cancelled,1016.85,Credit Card,Poland,Warsaw,Europe
+1403,93,2024-03-29,completed,3285.17,Credit Card,Pakistan,Karachi,Asia
+1404,487,2023-01-06,completed,635.02,Credit Card,Saudi Arabia,Jeddah,Middle East
+1405,310,2024-06-28,processing,211.9,PayPal,Oman,Salalah,Middle East
+1406,600,2023-02-19,completed,1122.0,Cash on Delivery,Jordan,Amman,Middle East
+1407,64,2023-01-03,completed,216.92,Bank Transfer,Egypt,Luxor,Middle East
+1408,150,2023-07-08,completed,1854.1,PayPal,Oman,Muscat,Middle East
+1409,353,2023-08-11,completed,1516.26,Digital Wallet,China,Guangzhou,Asia
+1410,452,2023-10-22,completed,305.79,PayPal,UK,London,Europe
+1411,107,2023-03-24,refunded,2755.67,PayPal,Iraq,Mosul,Middle East
+1412,57,2024-02-21,refunded,3410.2,Credit Card,UAE,Dubai,Middle East
+1413,498,2023-05-07,cancelled,2856.39,PayPal,Saudi Arabia,Mecca,Middle East
+1414,252,2024-08-06,processing,2153.81,Cash on Delivery,Egypt,Aswan,Middle East
+1415,584,2023-03-15,completed,3397.87,Credit Card,Lebanon,Sidon,Middle East
+1416,500,2023-07-07,completed,4498.44,PayPal,New Zealand,Hamilton,Oceania
+1417,267,2024-06-25,completed,2792.58,Cash on Delivery,South Korea,Busan,Asia
+1418,323,2023-01-06,completed,1897.24,Cash on Delivery,China,Chengdu,Asia
+1419,56,2024-03-07,processing,1779.79,Credit Card,South Africa,Johannesburg,Africa
+1420,590,2023-04-23,completed,3357.85,PayPal,Kuwait,Farwaniya,Middle East
+1421,581,2024-04-19,completed,232.18,PayPal,Morocco,Tangier,Middle East
+1422,209,2023-08-24,refunded,3569.75,Cash on Delivery,Jordan,Aqaba,Middle East
+1423,225,2024-11-18,completed,865.48,Cash on Delivery,Oman,Muscat,Middle East
+1424,218,2024-03-09,completed,4969.57,Bank Transfer,Thailand,Pattaya,Asia
+1425,287,2024-08-04,processing,938.13,Credit Card,Morocco,Fes,Middle East
+1426,96,2024-07-31,completed,449.97,PayPal,Tunisia,Sfax,Middle East
+1427,299,2024-02-05,completed,2054.27,Cash on Delivery,Sweden,Uppsala,Europe
+1428,66,2023-12-23,completed,2816.28,PayPal,France,Nice,Europe
+1429,326,2024-01-26,completed,68.61,PayPal,Malaysia,Ipoh,Asia
+1430,39,2023-06-08,completed,488.9,Bank Transfer,India,Bangalore,Asia
+1431,106,2024-03-22,completed,1137.0,Credit Card,Bahrain,Hamad Town,Middle East
+1432,68,2024-05-02,completed,2094.35,Digital Wallet,USA,Phoenix,North America
+1433,559,2024-01-14,completed,392.78,PayPal,Pakistan,Karachi,Asia
+1434,494,2023-12-10,cancelled,1394.61,Credit Card,Qatar,Doha,Middle East
+1435,439,2024-07-15,completed,981.99,Cash on Delivery,South Korea,Busan,Asia
+1436,474,2023-07-03,completed,2637.28,Digital Wallet,Chile,Santiago,South America
+1437,8,2024-07-02,cancelled,1508.94,Cash on Delivery,Argentina,Mendoza,South America
+1438,119,2023-05-04,processing,2925.88,Cash on Delivery,Chile,Concepción,South America
+1439,150,2023-03-16,completed,3166.43,Credit Card,Oman,Muscat,Middle East
+1440,97,2024-09-25,processing,742.24,PayPal,Germany,Hamburg,Europe
+1441,445,2023-12-25,processing,1524.46,PayPal,Canada,Montreal,North America
+1442,289,2023-05-22,refunded,1481.48,PayPal,Oman,Salalah,Middle East
+1443,371,2024-12-10,completed,240.78,Cash on Delivery,UAE,Sharjah,Middle East
+1444,99,2023-02-14,completed,1101.82,PayPal,Jordan,Amman,Middle East
+1445,214,2024-11-16,completed,738.47,PayPal,Bahrain,Muharraq,Middle East
+1446,413,2024-04-28,cancelled,3255.87,Credit Card,Ethiopia,Mekelle,Africa
+1447,507,2024-12-10,completed,3153.4,Bank Transfer,Nigeria,Kano,Africa
+1448,41,2023-02-05,refunded,190.49,Digital Wallet,UAE,Dubai,Middle East
+1449,25,2024-07-26,processing,3839.05,PayPal,Morocco,Fes,Middle East
+1450,223,2024-01-26,cancelled,108.45,Digital Wallet,UAE,Al Ain,Middle East
+1451,455,2024-06-17,completed,90.88,Digital Wallet,UAE,Sharjah,Middle East
+1452,237,2023-12-10,refunded,628.74,Credit Card,Oman,Sohar,Middle East
+1453,52,2024-09-28,processing,637.02,Credit Card,Bangladesh,Chittagong,Asia
+1454,428,2024-03-10,completed,2904.01,Credit Card,Chile,Valparaíso,South America
+1455,263,2024-04-13,completed,508.12,PayPal,Kuwait,Kuwait City,Middle East
+1456,444,2024-05-24,completed,2803.85,Cash on Delivery,Egypt,Cairo,Middle East
+1457,107,2024-02-20,completed,3180.18,PayPal,Iraq,Mosul,Middle East
+1458,412,2023-06-26,cancelled,2193.12,Credit Card,Ethiopia,Gondar,Africa
+1459,88,2024-02-09,completed,949.58,Credit Card,Poland,Warsaw,Europe
+1460,350,2024-09-29,completed,3416.71,Cash on Delivery,Poland,Lodz,Europe
+1461,298,2023-05-08,processing,1111.84,PayPal,Qatar,Doha,Middle East
+1462,193,2024-08-08,completed,2982.88,Credit Card,Nigeria,Kano,Africa
+1463,186,2024-06-19,completed,2465.01,Cash on Delivery,China,Shenzhen,Asia
+1464,520,2024-02-05,refunded,2084.4,Credit Card,Kuwait,Hawalli,Middle East
+1465,14,2024-05-25,refunded,905.66,Credit Card,Qatar,Doha,Middle East
+1466,434,2023-05-23,completed,3928.87,Bank Transfer,UAE,Sharjah,Middle East
+1467,371,2024-10-23,completed,3555.27,Credit Card,UAE,Sharjah,Middle East
+1468,275,2024-06-02,completed,4915.81,Credit Card,Tunisia,Bizerte,Middle East
+1469,483,2023-01-05,cancelled,3310.91,Cash on Delivery,Morocco,Casablanca,Middle East
+1470,33,2023-12-31,completed,2333.84,Digital Wallet,Saudi Arabia,Riyadh,Middle East
+1471,288,2023-06-26,processing,885.41,Cash on Delivery,France,Paris,Europe
+1472,354,2024-11-13,refunded,36.4,Bank Transfer,Kuwait,Salmiya,Middle East
+1473,142,2023-12-10,cancelled,692.24,PayPal,Bahrain,Muharraq,Middle East
+1474,5,2023-11-04,completed,1551.3,Credit Card,Kuwait,Kuwait City,Middle East
+1475,239,2023-08-18,processing,1632.43,Cash on Delivery,Turkey,Istanbul,Europe
+1476,390,2023-07-07,refunded,462.44,PayPal,USA,Houston,North America
+1477,198,2024-07-21,processing,3540.84,Bank Transfer,Chile,Valparaíso,South America
+1478,489,2024-11-12,completed,1586.52,PayPal,Ethiopia,Gondar,Africa
+1479,453,2023-09-14,completed,1525.04,Credit Card,Iraq,Najaf,Middle East
+1480,264,2023-04-14,completed,771.11,Digital Wallet,Tunisia,Bizerte,Middle East
+1481,241,2024-09-25,cancelled,1883.24,PayPal,Kenya,Mombasa,Africa
+1482,319,2023-12-10,completed,1337.95,Digital Wallet,Kuwait,Kuwait City,Middle East
+1483,353,2023-04-03,refunded,1476.48,Credit Card,China,Guangzhou,Asia
+1484,149,2024-07-20,completed,981.41,Digital Wallet,Saudi Arabia,Mecca,Middle East
+1485,190,2024-09-12,cancelled,375.5,Credit Card,Bahrain,Riffa,Middle East
+1486,265,2023-07-18,completed,2212.07,Cash on Delivery,Colombia,Barranquilla,South America
+1487,161,2024-11-11,cancelled,2133.28,Cash on Delivery,Egypt,Cairo,Middle East
+1488,145,2024-12-02,cancelled,165.16,Credit Card,Oman,Sohar,Middle East
+1489,564,2023-09-10,completed,682.6,Cash on Delivery,Jordan,Aqaba,Middle East
+1490,446,2024-05-10,completed,984.92,Digital Wallet,Ethiopia,Gondar,Africa
+1491,453,2024-10-20,completed,2381.63,PayPal,Iraq,Najaf,Middle East
+1492,57,2023-06-24,cancelled,3041.64,PayPal,UAE,Dubai,Middle East
+1493,555,2024-06-01,completed,451.94,Credit Card,Colombia,Barranquilla,South America
+1494,74,2023-02-19,processing,572.31,PayPal,Canada,Calgary,North America
+1495,103,2024-07-12,completed,722.14,Credit Card,Lebanon,Sidon,Middle East
+1496,564,2023-07-21,refunded,363.21,Digital Wallet,Jordan,Aqaba,Middle East
+1497,421,2023-08-16,completed,1718.21,Credit Card,Vietnam,Can Tho,Asia
+1498,439,2024-05-08,completed,89.98,Credit Card,South Korea,Busan,Asia
+1499,103,2023-02-21,completed,1025.94,Credit Card,Lebanon,Sidon,Middle East
+1500,312,2024-01-06,completed,2453.14,PayPal,Saudi Arabia,Jeddah,Middle East
+1501,247,2024-08-21,completed,1848.84,PayPal,Iraq,Najaf,Middle East
+1502,452,2024-07-10,completed,2189.34,Credit Card,UK,London,Europe
+1503,296,2024-11-14,completed,3627.12,Credit Card,Germany,Frankfurt,Europe
+1504,114,2023-03-15,completed,190.42,PayPal,USA,Chicago,North America
+1505,303,2024-06-07,completed,2947.53,Credit Card,France,Marseille,Europe
+1506,285,2024-07-08,completed,3288.14,Cash on Delivery,Italy,Milan,Europe
+1507,52,2024-01-22,processing,622.96,Bank Transfer,Bangladesh,Chittagong,Asia
+1508,198,2023-01-21,completed,1310.96,Cash on Delivery,Chile,Valparaíso,South America
+1509,492,2023-12-09,refunded,4082.08,PayPal,Sweden,Gothenburg,Europe
+1510,548,2024-11-09,completed,1508.73,Credit Card,Japan,Osaka,Asia
+1511,183,2024-02-29,completed,2229.76,PayPal,South Africa,Durban,Africa
+1512,176,2023-04-28,completed,464.5,Credit Card,Qatar,Lusail,Middle East
+1513,47,2023-11-14,refunded,605.36,Cash on Delivery,Lebanon,Sidon,Middle East
+1514,303,2024-01-16,cancelled,2498.05,Digital Wallet,France,Marseille,Europe
+1515,158,2023-05-29,completed,2173.01,Digital Wallet,Pakistan,Karachi,Asia
+1516,184,2023-04-19,processing,896.26,Credit Card,Colombia,Medellín,South America
+1517,101,2023-08-01,processing,2338.78,Digital Wallet,Jordan,Amman,Middle East
+1518,594,2024-07-05,completed,668.97,Credit Card,Lebanon,Beirut,Middle East
+1519,482,2023-07-16,completed,129.82,PayPal,South Korea,Daegu,Asia
+1520,232,2024-12-24,completed,1462.54,Credit Card,Tunisia,Sfax,Middle East
+1521,63,2024-02-26,refunded,799.35,Credit Card,Mexico,Guadalajara,North America
+1522,318,2023-10-25,completed,823.78,Credit Card,Kuwait,Kuwait City,Middle East
+1523,94,2023-05-01,refunded,2474.43,Digital Wallet,UK,Manchester,Europe
+1524,138,2023-11-04,completed,3458.57,Credit Card,South Korea,Incheon,Asia
+1525,434,2024-09-06,completed,960.09,Digital Wallet,UAE,Sharjah,Middle East
+1526,555,2023-07-16,cancelled,287.64,Bank Transfer,Colombia,Barranquilla,South America
+1527,153,2023-10-29,completed,3432.72,PayPal,Kuwait,Hawalli,Middle East
+1528,520,2024-03-21,processing,1841.72,PayPal,Kuwait,Hawalli,Middle East
+1529,349,2023-01-23,cancelled,1448.64,PayPal,Egypt,Giza,Middle East
+1530,438,2024-09-11,completed,516.58,Credit Card,Canada,Toronto,North America
+1531,349,2023-10-08,completed,4351.81,Cash on Delivery,Egypt,Giza,Middle East
+1532,444,2024-08-21,completed,1812.66,Credit Card,Egypt,Cairo,Middle East
+1533,368,2024-03-04,completed,681.32,Digital Wallet,Nigeria,Ibadan,Africa
+1534,213,2024-01-12,cancelled,2599.42,Bank Transfer,Turkey,Antalya,Europe
+1535,446,2023-03-15,completed,2747.29,Bank Transfer,Ethiopia,Gondar,Africa
+1536,256,2024-06-13,refunded,4048.99,Credit Card,UK,Leeds,Europe
+1537,87,2024-09-17,refunded,233.94,Credit Card,Malaysia,Johor Bahru,Asia
+1538,502,2024-04-15,completed,1946.28,Cash on Delivery,Germany,Hamburg,Europe
+1539,387,2023-09-08,completed,2929.92,Credit Card,Oman,Salalah,Middle East
+1540,424,2023-05-20,completed,3479.46,Credit Card,Tunisia,Sousse,Middle East
+1541,363,2023-07-14,completed,2413.82,Digital Wallet,Morocco,Marrakech,Middle East
+1542,364,2023-03-24,completed,1595.9,Cash on Delivery,France,Toulouse,Europe
+1543,382,2024-02-12,completed,3797.05,Digital Wallet,South Korea,Incheon,Asia
+1544,38,2023-09-24,completed,4373.29,Credit Card,UAE,Ajman,Middle East
+1545,459,2023-10-11,completed,713.52,PayPal,Saudi Arabia,Riyadh,Middle East
+1546,436,2023-04-06,cancelled,2041.99,Bank Transfer,South Korea,Seoul,Asia
+1547,352,2024-09-06,cancelled,704.36,PayPal,Argentina,Rosario,South America
+1548,238,2023-01-04,processing,3808.69,Credit Card,Jordan,Amman,Middle East
+1549,386,2023-02-03,completed,2719.03,Cash on Delivery,USA,Los Angeles,North America
+1550,310,2023-05-12,completed,2149.58,Credit Card,Oman,Salalah,Middle East
+1551,509,2024-05-05,completed,490.18,Credit Card,Ethiopia,Mekelle,Africa
+1552,383,2023-07-20,completed,2173.6,PayPal,Poland,Warsaw,Europe
+1553,60,2024-08-14,cancelled,551.1,Credit Card,Lebanon,Tyre,Middle East
+1554,532,2023-04-24,completed,2245.19,PayPal,New Zealand,Wellington,Oceania
+1555,546,2023-03-08,completed,1186.39,PayPal,Egypt,Aswan,Middle East
+1556,248,2023-02-23,cancelled,244.8,Digital Wallet,Ghana,Kumasi,Africa
+1557,198,2023-10-30,completed,1157.02,Credit Card,Chile,Valparaíso,South America
+1558,195,2023-03-02,completed,337.5,Credit Card,Lebanon,Sidon,Middle East
+1559,103,2023-02-18,cancelled,2925.98,Digital Wallet,Lebanon,Sidon,Middle East
+1560,101,2023-05-25,completed,4310.62,Cash on Delivery,Jordan,Amman,Middle East
+1561,540,2024-10-13,completed,2633.72,Credit Card,UAE,Ajman,Middle East
+1562,412,2023-06-24,refunded,1717.58,PayPal,Ethiopia,Gondar,Africa
+1563,32,2023-02-17,refunded,1805.38,Bank Transfer,Kuwait,Kuwait City,Middle East
+1564,525,2024-10-19,completed,376.48,Digital Wallet,Mexico,Guadalajara,North America
+1565,429,2024-01-03,completed,2322.57,Cash on Delivery,Egypt,Alexandria,Middle East
+1566,266,2023-07-29,completed,2830.43,Credit Card,Thailand,Bangkok,Asia
+1567,54,2024-03-02,refunded,438.77,Credit Card,Chile,Antofagasta,South America
+1568,287,2024-05-08,cancelled,2117.88,Credit Card,Morocco,Fes,Middle East
+1569,125,2023-09-23,completed,669.15,Cash on Delivery,Bahrain,Muharraq,Middle East
+1570,575,2023-09-03,cancelled,643.2,PayPal,Argentina,Rosario,South America
+1571,578,2023-12-06,processing,2037.96,Credit Card,South Africa,Durban,Africa
+1572,542,2024-02-28,completed,1255.19,PayPal,Netherlands,The Hague,Europe
+1573,114,2024-06-23,completed,1248.26,Credit Card,USA,Chicago,North America
+1574,433,2024-05-11,completed,3243.62,Bank Transfer,Sweden,Malmö,Europe
+1575,84,2024-05-04,completed,2670.89,PayPal,Saudi Arabia,Riyadh,Middle East
+1576,161,2024-03-14,completed,529.2,PayPal,Egypt,Cairo,Middle East
+1577,230,2023-10-02,cancelled,1969.32,PayPal,Poland,Lodz,Europe
+1578,9,2023-02-21,cancelled,1892.89,Credit Card,Netherlands,Rotterdam,Europe
+1579,159,2023-06-26,completed,1144.46,Credit Card,Bahrain,Riffa,Middle East
+1580,50,2024-08-04,refunded,916.16,Cash on Delivery,Qatar,Al Khor,Middle East
+1581,342,2023-08-13,completed,1312.04,Digital Wallet,Morocco,Rabat,Middle East
+1582,280,2024-03-02,completed,1707.57,PayPal,Vietnam,Hanoi,Asia
+1583,413,2024-10-10,refunded,4266.08,Credit Card,Ethiopia,Mekelle,Africa
+1584,158,2024-05-28,completed,1455.24,Digital Wallet,Pakistan,Karachi,Asia
+1585,223,2024-07-24,completed,1841.95,Credit Card,UAE,Al Ain,Middle East
+1586,575,2024-09-16,processing,1871.91,Credit Card,Argentina,Rosario,South America
+1587,103,2024-03-15,completed,3942.54,Cash on Delivery,Lebanon,Sidon,Middle East
+1588,216,2024-10-15,completed,1595.08,Credit Card,Bahrain,Muharraq,Middle East
+1589,369,2024-08-30,completed,65.92,PayPal,Qatar,Doha,Middle East
+1590,342,2024-10-20,completed,2750.12,PayPal,Morocco,Rabat,Middle East
+1591,351,2023-10-04,refunded,3398.46,Digital Wallet,Tunisia,Sfax,Middle East
+1592,597,2023-12-19,completed,1609.25,Digital Wallet,Japan,Nagoya,Asia
+1593,477,2023-04-15,completed,3918.32,PayPal,Saudi Arabia,Riyadh,Middle East
+1594,413,2023-02-07,completed,219.52,PayPal,Ethiopia,Mekelle,Africa
+1595,80,2024-04-16,completed,1504.4,Cash on Delivery,UAE,Dubai,Middle East
+1596,393,2024-04-16,cancelled,2550.83,Bank Transfer,Egypt,Aswan,Middle East
+1597,374,2024-08-15,processing,3815.16,Credit Card,India,Delhi,Asia
+1598,88,2023-08-07,completed,41.83,PayPal,Poland,Warsaw,Europe
+1599,195,2023-02-18,cancelled,4599.13,PayPal,Lebanon,Sidon,Middle East
+1600,582,2024-02-28,completed,102.03,Digital Wallet,Australia,Melbourne,Oceania
+1601,12,2024-11-11,completed,1949.34,PayPal,Ghana,Accra,Africa
+1602,351,2023-07-05,refunded,1935.45,PayPal,Tunisia,Sfax,Middle East
+1603,598,2023-04-17,completed,942.67,Credit Card,Kuwait,Salmiya,Middle East
+1604,85,2023-04-21,cancelled,3435.18,Cash on Delivery,Lebanon,Tripoli,Middle East
+1605,546,2024-11-12,processing,2746.56,Bank Transfer,Egypt,Aswan,Middle East
+1606,553,2023-04-13,refunded,2915.12,Cash on Delivery,UK,Glasgow,Europe
+1607,267,2024-01-27,refunded,1328.29,Credit Card,South Korea,Busan,Asia
+1608,62,2023-04-10,completed,3134.26,Credit Card,Oman,Salalah,Middle East
+1609,557,2023-08-31,processing,2006.45,PayPal,Kuwait,Farwaniya,Middle East
+1610,307,2023-04-16,completed,3108.88,PayPal,Tunisia,Tunis,Middle East
+1611,257,2024-08-05,completed,2282.99,Cash on Delivery,Kenya,Nakuru,Africa
+1612,474,2023-10-11,completed,3020.26,Credit Card,Chile,Santiago,South America
+1613,144,2023-06-28,completed,3051.2,PayPal,Oman,Muscat,Middle East
+1614,335,2023-03-28,completed,1666.58,Credit Card,Saudi Arabia,Medina,Middle East
+1615,91,2023-06-04,cancelled,1243.36,Credit Card,UAE,Al Ain,Middle East
+1616,348,2024-09-09,completed,2183.56,Credit Card,Saudi Arabia,Jeddah,Middle East
+1617,96,2024-02-06,completed,1986.38,Cash on Delivery,Tunisia,Sfax,Middle East
+1618,414,2024-04-13,completed,3643.84,Bank Transfer,Italy,Florence,Europe
+1619,595,2024-03-06,processing,2787.14,Digital Wallet,Chile,Santiago,South America
+1620,555,2023-04-05,completed,488.82,PayPal,Colombia,Barranquilla,South America
+1621,466,2024-08-31,processing,2192.65,Cash on Delivery,Egypt,Cairo,Middle East
+1622,371,2023-10-24,refunded,1123.76,Digital Wallet,UAE,Sharjah,Middle East
+1623,26,2023-07-28,cancelled,2642.9,Credit Card,Vietnam,Hanoi,Asia
+1624,454,2024-03-27,completed,2102.41,PayPal,Nigeria,Kano,Africa
+1625,568,2024-09-03,completed,982.1,Credit Card,Morocco,Marrakech,Middle East
+1626,248,2023-02-23,completed,4133.33,Credit Card,Ghana,Kumasi,Africa
+1627,402,2023-11-27,processing,2962.56,Credit Card,Nigeria,Ibadan,Africa
+1628,593,2024-10-08,processing,3330.51,Digital Wallet,Qatar,Doha,Middle East
+1629,29,2024-11-26,completed,579.78,Credit Card,Spain,Madrid,Europe
+1630,96,2024-09-28,processing,4449.18,PayPal,Tunisia,Sfax,Middle East
+1631,592,2024-02-06,completed,202.76,Credit Card,Turkey,Bursa,Europe
+1632,188,2024-07-08,cancelled,165.47,Cash on Delivery,UK,Birmingham,Europe
+1633,43,2023-07-03,cancelled,1547.08,Cash on Delivery,Jordan,Madaba,Middle East
+1634,376,2023-10-06,completed,2260.18,PayPal,Lebanon,Tripoli,Middle East
+1635,19,2023-04-11,completed,908.65,Credit Card,Iraq,Baghdad,Middle East
+1636,244,2024-12-06,cancelled,3519.97,Credit Card,Egypt,Giza,Middle East
+1637,103,2024-09-27,refunded,362.57,PayPal,Lebanon,Sidon,Middle East
+1638,580,2024-03-18,completed,1444.26,Cash on Delivery,Bahrain,Hamad Town,Middle East
+1639,590,2024-10-24,completed,4566.55,Digital Wallet,Kuwait,Farwaniya,Middle East
+1640,20,2024-04-22,completed,900.74,PayPal,Oman,Salalah,Middle East
+1641,559,2023-09-01,refunded,2883.08,Credit Card,Pakistan,Karachi,Asia
+1642,473,2024-05-06,completed,2078.44,Digital Wallet,Jordan,Aqaba,Middle East
+1643,346,2024-02-20,processing,2111.59,Digital Wallet,Sweden,Uppsala,Europe
+1644,596,2024-03-04,completed,302.7,Bank Transfer,Morocco,Rabat,Middle East
+1645,430,2024-12-16,completed,1690.26,Cash on Delivery,UAE,Abu Dhabi,Middle East
+1646,142,2023-05-09,completed,2555.41,Credit Card,Bahrain,Muharraq,Middle East
+1647,406,2023-11-15,completed,2539.22,Credit Card,Chile,Santiago,South America
+1648,590,2024-07-05,refunded,2712.38,Credit Card,Kuwait,Farwaniya,Middle East
+1649,171,2024-03-17,processing,779.48,Credit Card,Japan,Nagoya,Asia
+1650,465,2024-02-21,completed,2148.66,Bank Transfer,Ghana,Cape Coast,Africa
+1651,128,2024-02-15,cancelled,3966.04,Cash on Delivery,Argentina,Córdoba,South America
+1652,572,2024-12-11,completed,1152.4,PayPal,Vietnam,Hanoi,Asia
+1653,184,2023-06-06,completed,2054.21,Digital Wallet,Colombia,Medellín,South America
+1654,136,2023-12-01,completed,2238.86,Credit Card,Lebanon,Sidon,Middle East
+1655,81,2024-08-30,cancelled,1979.37,Credit Card,Argentina,Córdoba,South America
+1656,358,2023-08-17,processing,3252.57,Bank Transfer,Spain,Bilbao,Europe
+1657,402,2024-03-18,completed,1662.83,Credit Card,Nigeria,Ibadan,Africa
+1658,57,2023-11-18,cancelled,1590.6,Cash on Delivery,UAE,Dubai,Middle East
+1659,292,2024-03-03,processing,490.74,Credit Card,Jordan,Irbid,Middle East
+1660,526,2024-06-21,completed,1201.89,Cash on Delivery,Morocco,Rabat,Middle East
+1661,401,2024-11-03,completed,2821.2,PayPal,UAE,Al Ain,Middle East
+1662,47,2023-12-25,refunded,4479.5,Credit Card,Lebanon,Sidon,Middle East
+1663,198,2024-04-14,completed,2512.2,PayPal,Chile,Valparaíso,South America
+1664,210,2024-02-26,completed,3551.43,Credit Card,Kuwait,Salmiya,Middle East
+1665,87,2024-03-11,completed,2667.61,PayPal,Malaysia,Johor Bahru,Asia
+1666,542,2023-12-21,completed,1082.98,PayPal,Netherlands,The Hague,Europe
+1667,508,2024-12-05,cancelled,188.73,Cash on Delivery,Canada,Calgary,North America
+1668,561,2024-05-07,refunded,1002.21,Credit Card,South Korea,Busan,Asia
+1669,142,2024-01-19,completed,1515.65,PayPal,Bahrain,Muharraq,Middle East
+1670,523,2024-05-04,completed,1338.74,Credit Card,Ghana,Kumasi,Africa
+1671,315,2024-09-25,completed,4335.05,Credit Card,Mexico,Monterrey,North America
+1672,345,2023-06-08,completed,901.99,Digital Wallet,Iraq,Baghdad,Middle East
+1673,480,2024-04-07,completed,691.66,Credit Card,Germany,Cologne,Europe
+1674,556,2023-04-28,completed,3114.85,Credit Card,Iraq,Baghdad,Middle East
+1675,149,2023-06-13,completed,2579.6,Bank Transfer,Saudi Arabia,Mecca,Middle East
+1676,125,2023-09-27,completed,626.15,Cash on Delivery,Bahrain,Muharraq,Middle East
+1677,582,2023-05-08,completed,3432.42,Cash on Delivery,Australia,Melbourne,Oceania
+1678,576,2024-10-10,completed,165.0,Credit Card,Ethiopia,Addis Ababa,Africa
+1679,119,2024-03-31,cancelled,96.32,Bank Transfer,Chile,Concepción,South America
+1680,370,2024-02-29,completed,1513.54,Cash on Delivery,Saudi Arabia,Mecca,Middle East
+1681,363,2024-02-04,completed,2312.75,PayPal,Morocco,Marrakech,Middle East
+1682,595,2024-09-20,cancelled,355.47,PayPal,Chile,Santiago,South America
+1683,403,2024-09-21,completed,183.29,Credit Card,Tunisia,Sousse,Middle East
+1684,462,2023-12-26,completed,3498.88,Credit Card,Turkey,Bursa,Europe
+1685,39,2024-02-02,completed,1426.62,Credit Card,India,Bangalore,Asia
+1686,410,2024-04-20,cancelled,3165.79,Credit Card,UAE,Abu Dhabi,Middle East
+1687,228,2024-10-31,completed,1439.94,PayPal,Iraq,Erbil,Middle East
+1688,301,2023-03-30,completed,2532.85,PayPal,Saudi Arabia,Mecca,Middle East
+1689,2,2023-02-26,completed,6476.74,Cash on Delivery,Ethiopia,Dire Dawa,Africa
+1690,156,2023-07-20,processing,2448.56,Cash on Delivery,Bahrain,Hamad Town,Middle East
+1691,248,2023-10-08,cancelled,891.84,Credit Card,Ghana,Kumasi,Africa
+1692,35,2024-03-16,completed,1299.38,PayPal,Ghana,Kumasi,Africa
+1693,403,2024-12-15,cancelled,1821.77,Cash on Delivery,Tunisia,Sousse,Middle East
+1694,405,2024-02-12,processing,920.76,Cash on Delivery,Lebanon,Tripoli,Middle East
+1695,178,2024-02-03,completed,46.17,Credit Card,Egypt,Giza,Middle East
+1696,335,2024-03-10,completed,1184.85,PayPal,Saudi Arabia,Medina,Middle East
+1697,527,2023-03-25,completed,1662.61,Credit Card,Iraq,Najaf,Middle East
+1698,385,2024-08-09,cancelled,2312.58,Credit Card,Malaysia,Kuala Lumpur,Asia
+1699,72,2024-09-12,completed,208.28,Credit Card,Qatar,Al Wakrah,Middle East
+1700,84,2024-06-22,processing,689.37,PayPal,Saudi Arabia,Riyadh,Middle East
+1701,447,2024-09-14,completed,3622.52,PayPal,New Zealand,Christchurch,Oceania
+1702,105,2023-06-29,completed,1233.34,Cash on Delivery,Nigeria,Lagos,Africa
+1703,425,2023-09-21,completed,4071.2,Credit Card,Saudi Arabia,Dammam,Middle East
+1704,491,2023-03-29,completed,1217.82,PayPal,Morocco,Tangier,Middle East
+1705,17,2024-12-31,processing,2002.75,Credit Card,Oman,Sohar,Middle East
+1706,328,2023-12-19,refunded,3269.89,Cash on Delivery,Sweden,Gothenburg,Europe
+1707,222,2024-02-05,completed,654.72,Credit Card,Italy,Florence,Europe
+1708,374,2024-07-22,completed,2312.62,Digital Wallet,India,Delhi,Asia
+1709,33,2024-06-04,refunded,2833.37,Credit Card,Saudi Arabia,Riyadh,Middle East
+1710,3,2024-04-28,completed,219.51,Credit Card,Malaysia,Kuala Lumpur,Asia
+1711,482,2023-09-17,refunded,4032.09,Credit Card,South Korea,Daegu,Asia
+1712,34,2024-06-09,completed,435.51,Cash on Delivery,Ethiopia,Mekelle,Africa
+1713,247,2023-11-26,completed,2809.3,Credit Card,Iraq,Najaf,Middle East
+1714,437,2024-09-18,completed,1717.31,Cash on Delivery,Saudi Arabia,Riyadh,Middle East
+1715,5,2023-02-01,refunded,2746.33,Cash on Delivery,Kuwait,Kuwait City,Middle East
+1716,175,2024-06-12,completed,1420.78,Cash on Delivery,Turkey,Izmir,Europe
+1717,426,2023-04-12,processing,1410.62,Digital Wallet,France,Toulouse,Europe
+1718,137,2024-11-07,cancelled,2758.58,Credit Card,Tunisia,Sousse,Middle East
+1719,349,2024-11-23,completed,1453.26,Cash on Delivery,Egypt,Giza,Middle East
+1720,557,2024-07-19,cancelled,2602.19,Credit Card,Kuwait,Farwaniya,Middle East
+1721,443,2023-03-11,completed,2340.48,Credit Card,Egypt,Luxor,Middle East
+1722,186,2023-02-16,completed,2604.62,Digital Wallet,China,Shenzhen,Asia
+1723,479,2024-02-26,completed,1940.6,PayPal,Ghana,Tamale,Africa
+1724,172,2023-07-05,completed,1016.96,Digital Wallet,Jordan,Madaba,Middle East
+1725,73,2023-05-14,refunded,5153.78,Cash on Delivery,Jordan,Zarqa,Middle East
+1726,532,2024-11-23,completed,3730.61,Credit Card,New Zealand,Wellington,Oceania
+1727,321,2024-04-18,refunded,1988.93,Bank Transfer,France,Toulouse,Europe
+1728,352,2023-10-19,refunded,2126.61,Credit Card,Argentina,Rosario,South America
+1729,582,2023-02-25,completed,3977.23,Cash on Delivery,Australia,Melbourne,Oceania
+1730,101,2024-12-04,completed,1712.92,PayPal,Jordan,Amman,Middle East
+1731,194,2024-02-23,cancelled,3415.89,Cash on Delivery,Poland,Krakow,Europe
+1732,160,2023-09-26,cancelled,253.22,Bank Transfer,Malaysia,Penang,Asia
+1733,494,2024-05-13,completed,1909.76,Credit Card,Qatar,Doha,Middle East
+1734,429,2023-11-13,completed,4256.0,PayPal,Egypt,Alexandria,Middle East
+1735,106,2023-06-07,completed,3088.55,Credit Card,Bahrain,Hamad Town,Middle East
+1736,418,2023-08-06,processing,3078.19,PayPal,Lebanon,Sidon,Middle East
+1737,421,2023-02-06,completed,1543.27,Cash on Delivery,Vietnam,Can Tho,Asia
+1738,189,2023-06-03,completed,932.81,Cash on Delivery,Germany,Berlin,Europe
+1739,599,2023-08-02,completed,2837.61,Credit Card,Qatar,Lusail,Middle East
+1740,346,2023-08-18,completed,103.4,Cash on Delivery,Sweden,Uppsala,Europe
+1741,57,2024-07-26,completed,3974.92,Credit Card,UAE,Dubai,Middle East
+1742,531,2024-12-11,processing,1952.56,Digital Wallet,Canada,Toronto,North America
+1743,567,2023-02-24,completed,1287.92,Credit Card,Iraq,Mosul,Middle East
+1744,264,2023-12-17,completed,2578.61,PayPal,Tunisia,Bizerte,Middle East
+1745,89,2023-05-26,cancelled,1724.19,Cash on Delivery,Chile,Santiago,South America
+1746,397,2024-02-12,cancelled,768.44,Cash on Delivery,Argentina,Córdoba,South America
+1747,484,2024-08-14,completed,898.6,Bank Transfer,Poland,Poznan,Europe
+1748,179,2023-09-26,completed,692.63,Cash on Delivery,Kenya,Kisumu,Africa
+1749,3,2024-12-20,completed,186.67,Cash on Delivery,Malaysia,Kuala Lumpur,Asia
+1750,41,2024-05-06,completed,101.46,Bank Transfer,UAE,Dubai,Middle East
+1751,232,2023-08-19,completed,2333.7,Cash on Delivery,Tunisia,Sfax,Middle East
+1752,109,2024-05-23,cancelled,1086.24,Digital Wallet,Bahrain,Muharraq,Middle East
+1753,13,2024-11-21,completed,3372.52,Cash on Delivery,Mexico,Monterrey,North America
+1754,393,2024-11-10,refunded,2164.36,Bank Transfer,Egypt,Aswan,Middle East
+1755,405,2024-08-10,processing,2872.19,Bank Transfer,Lebanon,Tripoli,Middle East
+1756,36,2024-06-11,completed,1705.84,Credit Card,USA,Phoenix,North America
+1757,383,2023-09-07,completed,3147.6,Credit Card,Poland,Warsaw,Europe
+1758,79,2023-09-06,completed,1573.61,Cash on Delivery,Egypt,Alexandria,Middle East
+1759,508,2024-11-09,completed,1898.61,Credit Card,Canada,Calgary,North America
+1760,262,2024-09-15,processing,2975.47,Cash on Delivery,New Zealand,Christchurch,Oceania
+1761,185,2023-03-24,completed,685.16,PayPal,Bahrain,Muharraq,Middle East
+1762,49,2023-10-05,completed,4981.01,Credit Card,France,Paris,Europe
+1763,119,2024-09-17,completed,2845.4,Digital Wallet,Chile,Concepción,South America
+1764,491,2024-09-10,completed,1263.38,PayPal,Morocco,Tangier,Middle East
+1765,477,2023-01-29,refunded,896.71,PayPal,Saudi Arabia,Riyadh,Middle East
+1766,55,2023-08-07,completed,1971.76,Bank Transfer,Netherlands,Utrecht,Europe
+1767,361,2024-03-04,completed,548.18,Credit Card,Egypt,Luxor,Middle East
+1768,15,2024-05-18,cancelled,3026.03,Credit Card,Qatar,Al Khor,Middle East
+1769,565,2024-11-27,cancelled,1966.16,Credit Card,Egypt,Luxor,Middle East
+1770,539,2023-11-14,completed,3796.9,Cash on Delivery,Morocco,Tangier,Middle East
+1771,391,2024-06-19,completed,1390.81,Credit Card,New Zealand,Wellington,Oceania
+1772,148,2024-06-25,completed,2017.41,Digital Wallet,Tunisia,Bizerte,Middle East
+1773,356,2024-10-13,processing,3228.15,PayPal,Turkey,Antalya,Europe
+1774,482,2023-08-12,completed,1237.45,Credit Card,South Korea,Daegu,Asia
+1775,421,2024-06-17,cancelled,2092.84,Digital Wallet,Vietnam,Can Tho,Asia
+1776,551,2023-03-12,completed,3044.47,Cash on Delivery,Tunisia,Sousse,Middle East
+1777,183,2024-09-30,completed,615.52,Bank Transfer,South Africa,Durban,Africa
+1778,434,2023-06-15,completed,2963.46,Bank Transfer,UAE,Sharjah,Middle East
+1779,248,2024-05-31,completed,2875.81,Credit Card,Ghana,Kumasi,Africa
+1780,203,2023-11-30,completed,348.08,PayPal,Kuwait,Salmiya,Middle East
+1781,472,2023-03-14,completed,2861.28,PayPal,Ghana,Kumasi,Africa
+1782,27,2023-12-17,completed,1539.21,Bank Transfer,Qatar,Lusail,Middle East
+1783,294,2023-03-18,cancelled,3159.98,Credit Card,Egypt,Aswan,Middle East
+1784,328,2023-06-02,completed,1534.76,Credit Card,Sweden,Gothenburg,Europe
+1785,269,2024-04-19,completed,3156.06,Credit Card,Egypt,Luxor,Middle East
+1786,23,2024-08-12,completed,2233.78,Credit Card,Oman,Muscat,Middle East
+1787,597,2024-08-04,completed,1223.4,Digital Wallet,Japan,Nagoya,Asia
+1788,259,2023-04-01,completed,724.79,Bank Transfer,Italy,Milan,Europe
+1789,310,2023-08-27,completed,1308.4,Cash on Delivery,Oman,Salalah,Middle East
+1790,506,2023-09-02,completed,387.77,Credit Card,Kuwait,Farwaniya,Middle East
+1791,89,2024-12-13,processing,2005.86,Credit Card,Chile,Santiago,South America
+1792,72,2024-11-17,completed,2363.45,Credit Card,Qatar,Al Wakrah,Middle East
+1793,71,2024-05-10,completed,718.71,Credit Card,Bangladesh,Chittagong,Asia
+1794,211,2023-06-12,completed,1066.43,Digital Wallet,France,Toulouse,Europe
+1795,532,2024-05-01,processing,1154.06,PayPal,New Zealand,Wellington,Oceania
+1796,27,2023-07-20,refunded,2120.83,Cash on Delivery,Qatar,Lusail,Middle East
+1797,252,2023-05-21,processing,640.88,Credit Card,Egypt,Aswan,Middle East
+1798,594,2024-05-22,completed,190.78,Credit Card,Lebanon,Beirut,Middle East
+1799,306,2023-08-09,completed,1801.94,Digital Wallet,Australia,Brisbane,Oceania
+1800,333,2024-07-08,refunded,1911.53,Credit Card,Jordan,Amman,Middle East
+1801,532,2023-06-19,processing,2310.84,Digital Wallet,New Zealand,Wellington,Oceania
+1802,198,2023-05-29,completed,417.08,Cash on Delivery,Chile,Valparaíso,South America
+1803,450,2024-01-08,cancelled,2689.32,Credit Card,Saudi Arabia,Mecca,Middle East
+1804,173,2024-08-11,completed,1866.46,Cash on Delivery,Tunisia,Bizerte,Middle East
+1805,389,2023-03-12,completed,2042.12,PayPal,Thailand,Chiang Mai,Asia
+1806,513,2023-09-10,completed,732.41,Cash on Delivery,Kenya,Nairobi,Africa
+1807,347,2024-08-03,completed,2186.14,Bank Transfer,Poland,Warsaw,Europe
+1808,483,2023-10-01,refunded,396.68,Credit Card,Morocco,Casablanca,Middle East
+1809,544,2023-08-26,cancelled,62.52,PayPal,Japan,Yokohama,Asia
+1810,600,2023-07-18,completed,914.17,Credit Card,Jordan,Amman,Middle East
+1811,431,2023-06-26,completed,1045.39,Cash on Delivery,Kuwait,Farwaniya,Middle East
+1812,87,2024-12-14,completed,1187.3,Bank Transfer,Malaysia,Johor Bahru,Asia
+1813,473,2024-08-16,refunded,2936.97,Credit Card,Jordan,Aqaba,Middle East
+1814,527,2024-09-12,completed,225.25,Digital Wallet,Iraq,Najaf,Middle East
+1815,477,2024-07-23,completed,2222.09,Credit Card,Saudi Arabia,Riyadh,Middle East
+1816,495,2023-06-23,refunded,2387.8,Cash on Delivery,Morocco,Tangier,Middle East
+1817,85,2023-12-16,cancelled,585.57,Cash on Delivery,Lebanon,Tripoli,Middle East
+1818,591,2023-05-04,completed,530.44,PayPal,Kuwait,Farwaniya,Middle East
+1819,391,2024-12-30,refunded,739.2,Credit Card,New Zealand,Wellington,Oceania
+1820,311,2023-06-26,processing,4383.3,Digital Wallet,Morocco,Rabat,Middle East
+1821,58,2024-04-25,cancelled,180.86,Cash on Delivery,Qatar,Lusail,Middle East
+1822,98,2023-06-10,completed,3020.26,Digital Wallet,Iraq,Basra,Middle East
+1823,413,2024-11-15,cancelled,686.04,Credit Card,Ethiopia,Mekelle,Africa
+1824,484,2023-01-10,processing,3196.63,Digital Wallet,Poland,Poznan,Europe
+1825,159,2024-11-19,refunded,3640.12,Bank Transfer,Bahrain,Riffa,Middle East
+1826,453,2023-05-17,completed,3621.8,Cash on Delivery,Iraq,Najaf,Middle East
+1827,136,2023-06-02,completed,2011.35,Credit Card,Lebanon,Sidon,Middle East
+1828,41,2024-01-26,completed,232.77,PayPal,UAE,Dubai,Middle East
+1829,153,2023-10-06,completed,2039.18,PayPal,Kuwait,Hawalli,Middle East
+1830,505,2024-03-20,completed,1541.49,Credit Card,India,Delhi,Asia
+1831,594,2023-08-01,completed,1879.31,Credit Card,Lebanon,Beirut,Middle East
+1832,213,2023-09-15,completed,2051.17,Credit Card,Turkey,Antalya,Europe
+1833,561,2024-10-02,completed,2898.1,Credit Card,South Korea,Busan,Asia
+1834,366,2023-11-11,completed,1778.8,Digital Wallet,Egypt,Luxor,Middle East
+1835,31,2023-11-27,completed,1324.8,Digital Wallet,Netherlands,Utrecht,Europe
+1836,136,2024-06-22,cancelled,4035.6,Credit Card,Lebanon,Sidon,Middle East
+1837,12,2024-02-10,completed,3209.11,PayPal,Ghana,Accra,Africa
+1838,1,2023-08-25,cancelled,1313.05,PayPal,Egypt,Cairo,Middle East
+1839,411,2023-09-05,refunded,2408.59,PayPal,Lebanon,Tyre,Middle East
+1840,357,2023-11-25,processing,1158.77,Credit Card,Jordan,Irbid,Middle East
+1841,386,2023-08-15,refunded,1498.8,Digital Wallet,USA,Los Angeles,North America
+1842,210,2023-10-19,completed,1337.97,PayPal,Kuwait,Salmiya,Middle East
+1843,442,2024-02-10,processing,419.22,Digital Wallet,New Zealand,Hamilton,Oceania
+1844,312,2024-04-03,processing,2101.92,Digital Wallet,Saudi Arabia,Jeddah,Middle East
+1845,359,2024-05-17,completed,1443.92,Digital Wallet,Kenya,Kisumu,Africa
+1846,587,2023-01-31,refunded,2911.64,PayPal,Saudi Arabia,Mecca,Middle East
+1847,413,2024-06-04,completed,804.06,Cash on Delivery,Ethiopia,Mekelle,Africa
+1848,585,2024-10-22,cancelled,1259.44,Bank Transfer,Poland,Warsaw,Europe
+1849,399,2023-02-02,completed,1367.44,Cash on Delivery,Thailand,Bangkok,Asia
+1850,441,2024-08-19,completed,185.64,Bank Transfer,Saudi Arabia,Dammam,Middle East
+1851,347,2023-02-15,processing,2388.6,Credit Card,Poland,Warsaw,Europe
+1852,229,2024-06-11,completed,1181.34,PayPal,Chile,Santiago,South America
+1853,494,2023-07-17,cancelled,857.02,Credit Card,Qatar,Doha,Middle East
+1854,363,2024-04-21,completed,195.46,Cash on Delivery,Morocco,Marrakech,Middle East
+1855,93,2024-09-04,completed,3939.75,Cash on Delivery,Pakistan,Karachi,Asia
+1856,152,2024-09-03,completed,1919.52,Digital Wallet,Bahrain,Riffa,Middle East
+1857,226,2023-08-01,completed,333.75,Credit Card,Bahrain,Muharraq,Middle East
+1858,54,2023-08-07,completed,790.38,Bank Transfer,Chile,Antofagasta,South America
+1859,358,2024-01-30,completed,3436.77,Digital Wallet,Spain,Bilbao,Europe
+1860,440,2023-11-22,completed,279.41,Bank Transfer,Saudi Arabia,Jeddah,Middle East
+1861,50,2024-10-20,completed,876.06,Cash on Delivery,Qatar,Al Khor,Middle East
+1862,227,2023-07-20,completed,3977.08,Credit Card,Australia,Melbourne,Oceania
+1863,350,2024-09-06,completed,2642.46,Cash on Delivery,Poland,Lodz,Europe
+1864,281,2023-04-16,refunded,1682.88,Cash on Delivery,Chile,Valparaíso,South America
+1865,555,2024-12-19,completed,3208.4,Bank Transfer,Colombia,Barranquilla,South America
+1866,468,2023-09-26,completed,2006.13,PayPal,Argentina,Córdoba,South America
+1867,454,2024-03-17,completed,1564.88,PayPal,Nigeria,Kano,Africa
+1868,401,2023-10-20,completed,3970.89,Credit Card,UAE,Al Ain,Middle East
+1869,554,2024-02-13,completed,1253.92,Credit Card,UK,London,Europe
+1870,48,2023-05-08,completed,2213.88,PayPal,Tunisia,Sfax,Middle East
+1871,208,2023-12-15,completed,3083.43,PayPal,China,Beijing,Asia
+1872,369,2023-08-22,completed,259.94,Credit Card,Qatar,Doha,Middle East
+1873,381,2024-02-28,completed,2430.91,PayPal,UAE,Dubai,Middle East
+1874,32,2024-07-05,completed,1376.38,Cash on Delivery,Kuwait,Kuwait City,Middle East
+1875,312,2023-02-16,processing,235.8,Credit Card,Saudi Arabia,Jeddah,Middle East
+1876,223,2024-05-18,cancelled,3504.81,Cash on Delivery,UAE,Al Ain,Middle East
+1877,356,2023-05-11,completed,2421.03,Credit Card,Turkey,Antalya,Europe
+1878,120,2023-03-11,completed,1882.87,Cash on Delivery,France,Marseille,Europe
+1879,554,2024-07-13,completed,1266.4,Credit Card,UK,London,Europe
+1880,195,2023-04-16,completed,1402.19,Digital Wallet,Lebanon,Sidon,Middle East
+1881,85,2023-09-21,completed,181.6,Credit Card,Lebanon,Tripoli,Middle East
+1882,294,2023-12-31,completed,2797.31,Cash on Delivery,Egypt,Aswan,Middle East
+1883,443,2024-09-22,completed,793.9,Credit Card,Egypt,Luxor,Middle East
+1884,310,2023-08-20,completed,2921.06,Credit Card,Oman,Salalah,Middle East
+1885,448,2023-08-13,cancelled,1116.39,Credit Card,Thailand,Phuket,Asia
+1886,212,2024-12-03,completed,1783.58,Credit Card,India,Bangalore,Asia
+1887,563,2023-06-08,completed,3320.49,Credit Card,Kuwait,Hawalli,Middle East
+1888,369,2024-10-21,cancelled,2695.01,PayPal,Qatar,Doha,Middle East
+1889,534,2024-11-04,completed,914.18,PayPal,UK,Manchester,Europe
+1890,231,2024-01-21,completed,4470.05,Bank Transfer,Vietnam,Ho Chi Minh,Asia
+1891,404,2023-12-11,cancelled,1611.68,Cash on Delivery,Mexico,Puebla,North America
+1892,215,2024-01-05,cancelled,245.34,PayPal,Indonesia,Surabaya,Asia
+1893,75,2024-08-21,completed,1106.78,Credit Card,South Korea,Incheon,Asia
+1894,539,2023-01-01,completed,2245.95,Credit Card,Morocco,Tangier,Middle East
+1895,14,2023-03-31,completed,3734.76,Digital Wallet,Qatar,Doha,Middle East
+1896,186,2023-02-07,cancelled,4121.99,Bank Transfer,China,Shenzhen,Asia
+1897,274,2024-01-07,cancelled,1243.76,Cash on Delivery,South Africa,Pretoria,Africa
+1898,161,2024-05-15,completed,1021.59,Credit Card,Egypt,Cairo,Middle East
+1899,99,2024-04-22,refunded,1027.85,Cash on Delivery,Jordan,Amman,Middle East
+1900,566,2024-12-05,cancelled,4518.81,Bank Transfer,Spain,Valencia,Europe
+1901,509,2023-02-22,completed,3303.32,PayPal,Ethiopia,Mekelle,Africa
+1902,271,2023-12-09,cancelled,3585.3,PayPal,USA,Los Angeles,North America
+1903,133,2023-09-17,completed,1508.44,Digital Wallet,UAE,Ajman,Middle East
+1904,28,2023-08-31,completed,1706.52,PayPal,Tunisia,Sfax,Middle East
+1905,389,2023-11-07,processing,239.99,Cash on Delivery,Thailand,Chiang Mai,Asia
+1906,470,2023-08-03,completed,452.48,Credit Card,Ghana,Tamale,Africa
+1907,264,2023-01-31,completed,782.04,Credit Card,Tunisia,Bizerte,Middle East
+1908,546,2024-04-07,refunded,2887.16,Cash on Delivery,Egypt,Aswan,Middle East
+1909,585,2024-09-26,completed,784.74,Credit Card,Poland,Warsaw,Europe
+1910,590,2023-10-18,completed,883.68,Credit Card,Kuwait,Farwaniya,Middle East
+1911,495,2024-06-30,completed,4432.63,Bank Transfer,Morocco,Tangier,Middle East
+1912,381,2023-10-04,processing,3090.85,Cash on Delivery,UAE,Dubai,Middle East
+1913,555,2024-11-27,completed,3655.59,Credit Card,Colombia,Barranquilla,South America
+1914,513,2024-04-01,completed,2187.44,PayPal,Kenya,Nairobi,Africa
+1915,201,2023-01-11,completed,3840.49,Credit Card,Turkey,Antalya,Europe
+1916,519,2023-09-08,refunded,3134.73,PayPal,New Zealand,Auckland,Oceania
+1917,221,2023-01-25,completed,662.04,Credit Card,China,Chengdu,Asia
+1918,351,2023-06-08,completed,2567.76,Cash on Delivery,Tunisia,Sfax,Middle East
+1919,121,2023-12-28,completed,137.98,Credit Card,USA,Phoenix,North America
+1920,335,2023-01-05,completed,1512.46,Credit Card,Saudi Arabia,Medina,Middle East
+1921,57,2023-11-05,cancelled,456.51,Credit Card,UAE,Dubai,Middle East
+1922,295,2024-12-26,completed,2889.94,Credit Card,UAE,Dubai,Middle East
+1923,142,2024-03-23,completed,3966.59,Credit Card,Bahrain,Muharraq,Middle East
+1924,465,2024-02-01,completed,1761.41,Bank Transfer,Ghana,Cape Coast,Africa
+1925,298,2023-02-12,completed,529.8,PayPal,Qatar,Doha,Middle East
+1926,361,2024-09-07,refunded,1318.63,Digital Wallet,Egypt,Luxor,Middle East
+1927,338,2023-11-04,completed,2895.35,Digital Wallet,South Korea,Incheon,Asia
+1928,482,2024-09-22,completed,3867.6,Credit Card,South Korea,Daegu,Asia
+1929,578,2023-12-16,completed,1761.76,Bank Transfer,South Africa,Durban,Africa
+1930,159,2023-06-06,completed,2916.52,Credit Card,Bahrain,Riffa,Middle East
+1931,374,2023-12-11,cancelled,2503.43,Credit Card,India,Delhi,Asia
+1932,496,2024-12-17,processing,2791.51,PayPal,Egypt,Cairo,Middle East
+1933,573,2023-11-25,processing,230.84,Credit Card,Iraq,Basra,Middle East
+1934,570,2024-01-28,completed,1873.69,Digital Wallet,Egypt,Cairo,Middle East
+1935,416,2023-10-19,completed,3821.51,Credit Card,Morocco,Fes,Middle East
+1936,461,2024-06-16,completed,1948.95,Digital Wallet,UAE,Abu Dhabi,Middle East
+1937,285,2023-06-02,processing,1344.46,PayPal,Italy,Milan,Europe
+1938,336,2024-06-14,completed,3271.43,Bank Transfer,Jordan,Aqaba,Middle East
+1939,148,2023-07-20,cancelled,424.21,Credit Card,Tunisia,Bizerte,Middle East
+1940,579,2024-01-20,completed,3599.38,Digital Wallet,Tunisia,Sfax,Middle East
+1941,572,2023-10-04,completed,994.04,PayPal,Vietnam,Hanoi,Asia
+1942,309,2024-12-24,cancelled,5027.2,PayPal,Vietnam,Hanoi,Asia
+1943,3,2023-02-25,completed,1310.28,PayPal,Malaysia,Kuala Lumpur,Asia
+1944,268,2024-10-16,completed,1290.54,Cash on Delivery,South Korea,Busan,Asia
+1945,260,2023-07-01,completed,1663.22,Credit Card,UAE,Ajman,Middle East
+1946,589,2023-04-05,cancelled,1398.9,Cash on Delivery,UAE,Ajman,Middle East
+1947,193,2023-07-10,completed,3115.39,Digital Wallet,Nigeria,Kano,Africa
+1948,155,2023-05-10,cancelled,3550.0,Credit Card,New Zealand,Christchurch,Oceania
+1949,516,2023-07-18,completed,198.39,Credit Card,Jordan,Madaba,Middle East
+1950,42,2024-03-14,completed,2059.2,Credit Card,Tunisia,Bizerte,Middle East
+1951,255,2023-03-31,completed,3583.75,PayPal,Kuwait,Hawalli,Middle East
+1952,340,2023-12-13,completed,1604.94,PayPal,UAE,Abu Dhabi,Middle East
+1953,43,2024-03-12,cancelled,1775.4,Credit Card,Jordan,Madaba,Middle East
+1954,193,2024-08-11,completed,1476.71,Digital Wallet,Nigeria,Kano,Africa
+1955,58,2024-03-28,cancelled,1414.9,Credit Card,Qatar,Lusail,Middle East
+1956,423,2024-06-25,completed,1279.05,Bank Transfer,UAE,Sharjah,Middle East
+1957,101,2023-02-21,cancelled,1855.59,Credit Card,Jordan,Amman,Middle East
+1958,7,2023-11-20,completed,3459.16,Digital Wallet,Saudi Arabia,Dammam,Middle East
+1959,34,2024-10-17,refunded,669.63,Credit Card,Ethiopia,Mekelle,Africa
+1960,114,2023-07-08,completed,3590.73,Digital Wallet,USA,Chicago,North America
+1961,577,2023-09-02,completed,1340.34,Digital Wallet,Kuwait,Farwaniya,Middle East
+1962,86,2024-01-23,cancelled,3552.44,Digital Wallet,Lebanon,Tripoli,Middle East
+1963,378,2024-04-23,completed,1476.13,Bank Transfer,Jordan,Aqaba,Middle East
+1964,164,2024-02-25,completed,436.08,Digital Wallet,Germany,Berlin,Europe
+1965,28,2024-09-12,completed,408.22,PayPal,Tunisia,Sfax,Middle East
+1966,69,2024-10-31,completed,1386.8,Credit Card,Saudi Arabia,Riyadh,Middle East
+1967,173,2024-06-24,completed,4464.21,PayPal,Tunisia,Bizerte,Middle East
+1968,503,2024-04-05,completed,1286.46,Bank Transfer,Lebanon,Beirut,Middle East
+1969,583,2024-11-09,completed,3075.65,Credit Card,Tunisia,Tunis,Middle East
+1970,461,2023-10-16,completed,3082.33,PayPal,UAE,Abu Dhabi,Middle East
+1971,127,2023-06-02,completed,218.72,Cash on Delivery,Canada,Ottawa,North America
+1972,245,2024-11-25,completed,1122.48,Credit Card,Jordan,Irbid,Middle East
+1973,41,2023-11-25,refunded,2476.29,PayPal,UAE,Dubai,Middle East
+1974,413,2024-08-28,refunded,999.14,Cash on Delivery,Ethiopia,Mekelle,Africa
+1975,141,2024-08-15,completed,3334.39,Credit Card,Ghana,Kumasi,Africa
+1976,577,2023-03-22,completed,712.08,Credit Card,Kuwait,Farwaniya,Middle East
+1977,79,2023-03-12,refunded,3891.35,PayPal,Egypt,Alexandria,Middle East
+1978,191,2024-09-18,completed,2278.93,Credit Card,UAE,Sharjah,Middle East
+1979,410,2024-08-09,processing,266.58,Credit Card,UAE,Abu Dhabi,Middle East
+1980,499,2024-08-30,completed,3312.11,Credit Card,Australia,Sydney,Oceania
+1981,80,2023-04-14,completed,2885.94,PayPal,UAE,Dubai,Middle East
+1982,291,2024-03-02,completed,1220.58,Credit Card,Jordan,Madaba,Middle East
+1983,256,2024-08-06,completed,2284.92,Credit Card,UK,Leeds,Europe
+1984,256,2024-08-07,cancelled,175.92,Credit Card,UK,Leeds,Europe
+1985,195,2023-12-12,completed,1741.99,Credit Card,Lebanon,Sidon,Middle East
+1986,346,2024-03-22,completed,99.91,Bank Transfer,Sweden,Uppsala,Europe
+1987,202,2024-03-21,completed,167.73,PayPal,Saudi Arabia,Riyadh,Middle East
+1988,442,2024-12-14,processing,2698.47,PayPal,New Zealand,Hamilton,Oceania
+1989,277,2024-05-30,completed,112.12,Credit Card,USA,Chicago,North America
+1990,526,2024-01-06,refunded,508.9,Digital Wallet,Morocco,Rabat,Middle East
+1991,519,2024-10-24,completed,2105.6,Bank Transfer,New Zealand,Auckland,Oceania
+1992,128,2023-09-11,refunded,1776.6,PayPal,Argentina,Córdoba,South America
+1993,530,2023-11-19,completed,888.34,Credit Card,Argentina,Mendoza,South America
+1994,242,2023-10-24,completed,2824.92,Cash on Delivery,Ethiopia,Mekelle,Africa
+1995,162,2023-01-11,completed,1500.2,PayPal,Poland,Lodz,Europe
+1996,31,2023-11-15,processing,5586.13,Credit Card,Netherlands,Utrecht,Europe
+1997,54,2023-01-21,completed,345.52,Credit Card,Chile,Antofagasta,South America
+1998,505,2023-05-29,completed,1932.94,PayPal,India,Delhi,Asia
+1999,545,2024-08-29,refunded,5311.68,Credit Card,Sweden,Uppsala,Europe
+2000,490,2023-02-10,completed,168.34,Credit Card,Chile,Concepción,South America

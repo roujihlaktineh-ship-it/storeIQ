@@ -1,0 +1,105 @@
+# Environment & Sensitive Data
+.env
+.env.local
+.env.*.local
+.env.prod
+.env.staging
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Data & Logs (Sensitive)
+data/
+*.csv
+*.xlsx
+*.xls
+logs/
+*.log
+
+# Streamlit
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Testing
+.tox/
+.hypothesis/
+*.cover
+
+# Misc
+.cache/
+*.pickle
+*.pkl
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+!data/sample/
+
+# Logs
+*.log
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/

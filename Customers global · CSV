@@ -1,0 +1,601 @@
+customer_id,customer_name,country,city,region,gender,age,join_date
+1,Customer_1,Egypt,Cairo,Middle East,Male,65,2022-08-14
+2,Customer_2,Ethiopia,Dire Dawa,Africa,Male,26,2022-11-10
+3,Customer_3,Malaysia,Kuala Lumpur,Asia,Female,20,2022-12-17
+4,Customer_4,Netherlands,Amsterdam,Europe,Male,32,2022-04-18
+5,Customer_5,Kuwait,Kuwait City,Middle East,Male,63,2022-02-03
+6,Customer_6,Kuwait,Farwaniya,Middle East,Male,46,2022-03-06
+7,Customer_7,Saudi Arabia,Dammam,Middle East,Male,28,2022-01-09
+8,Customer_8,Argentina,Mendoza,South America,Female,35,2022-10-14
+9,Customer_9,Netherlands,Rotterdam,Europe,Female,24,2022-11-15
+10,Customer_10,South Korea,Daegu,Asia,Male,40,2022-07-09
+11,Customer_11,Jordan,Madaba,Middle East,Female,20,2022-05-11
+12,Customer_12,Ghana,Accra,Africa,Female,23,2022-03-25
+13,Customer_13,Mexico,Monterrey,North America,Female,54,2022-09-25
+14,Customer_14,Qatar,Doha,Middle East,Male,60,2022-09-07
+15,Customer_15,Qatar,Al Khor,Middle East,Male,32,2022-11-11
+16,Customer_16,Qatar,Lusail,Middle East,Female,47,2022-02-10
+17,Customer_17,Oman,Sohar,Middle East,Male,41,2022-07-04
+18,Customer_18,Germany,Munich,Europe,Female,62,2022-01-17
+19,Customer_19,Iraq,Baghdad,Middle East,Male,52,2022-08-29
+20,Customer_20,Oman,Salalah,Middle East,Female,42,2022-08-16
+21,Customer_21,Sweden,Gothenburg,Europe,Female,21,2022-09-06
+22,Customer_22,Kuwait,Kuwait City,Middle East,Female,43,2022-08-17
+23,Customer_23,Oman,Muscat,Middle East,Male,54,2022-07-24
+24,Customer_24,Egypt,Alexandria,Middle East,Female,43,2022-02-06
+25,Customer_25,Morocco,Fes,Middle East,Male,34,2022-10-22
+26,Customer_26,Vietnam,Hanoi,Asia,Female,65,2022-03-08
+27,Customer_27,Qatar,Lusail,Middle East,Female,41,2022-09-11
+28,Customer_28,Tunisia,Sfax,Middle East,Female,23,2022-12-08
+29,Customer_29,Spain,Madrid,Europe,Male,58,2022-10-12
+30,Customer_30,Saudi Arabia,Mecca,Middle East,Male,42,2022-06-20
+31,Customer_31,Netherlands,Utrecht,Europe,Female,53,2022-12-27
+32,Customer_32,Kuwait,Kuwait City,Middle East,Female,59,2022-07-11
+33,Customer_33,Saudi Arabia,Riyadh,Middle East,Female,45,2022-10-13
+34,Customer_34,Ethiopia,Mekelle,Africa,Male,64,2022-08-20
+35,Customer_35,Ghana,Kumasi,Africa,Male,58,2022-08-02
+36,Customer_36,USA,Phoenix,North America,Male,27,2022-06-24
+37,Customer_37,Lebanon,Tripoli,Middle East,Male,56,2022-07-20
+38,Customer_38,UAE,Ajman,Middle East,Male,25,2022-06-30
+39,Customer_39,India,Bangalore,Asia,Male,21,2022-08-31
+40,Customer_40,Morocco,Tangier,Middle East,Male,23,2022-04-28
+41,Customer_41,UAE,Dubai,Middle East,Male,26,2022-01-29
+42,Customer_42,Tunisia,Bizerte,Middle East,Male,34,2022-04-06
+43,Customer_43,Jordan,Madaba,Middle East,Female,31,2022-03-31
+44,Customer_44,Nigeria,Abuja,Africa,Female,43,2022-01-23
+45,Customer_45,Bahrain,Muharraq,Middle East,Female,51,2022-05-15
+46,Customer_46,China,Beijing,Asia,Male,32,2022-11-30
+47,Customer_47,Lebanon,Sidon,Middle East,Male,55,2022-03-24
+48,Customer_48,Tunisia,Sfax,Middle East,Male,18,2022-11-26
+49,Customer_49,France,Paris,Europe,Male,22,2022-12-16
+50,Customer_50,Qatar,Al Khor,Middle East,Male,50,2022-09-02
+51,Customer_51,Ghana,Tamale,Africa,Female,31,2022-03-31
+52,Customer_52,Bangladesh,Chittagong,Asia,Female,33,2022-05-04
+53,Customer_53,Kenya,Nakuru,Africa,Male,24,2022-11-13
+54,Customer_54,Chile,Antofagasta,South America,Female,45,2022-06-05
+55,Customer_55,Netherlands,Utrecht,Europe,Male,61,2022-02-01
+56,Customer_56,South Africa,Johannesburg,Africa,Male,43,2022-07-12
+57,Customer_57,UAE,Dubai,Middle East,Male,30,2022-09-26
+58,Customer_58,Qatar,Lusail,Middle East,Male,45,2022-09-30
+59,Customer_59,Saudi Arabia,Dammam,Middle East,Female,33,2022-11-24
+60,Customer_60,Lebanon,Tyre,Middle East,Male,21,2022-02-02
+61,Customer_61,Egypt,Aswan,Middle East,Male,23,2022-09-02
+62,Customer_62,Oman,Salalah,Middle East,Female,49,2022-04-30
+63,Customer_63,Mexico,Guadalajara,North America,Female,21,2022-10-09
+64,Customer_64,Egypt,Luxor,Middle East,Male,42,2022-08-19
+65,Customer_65,Oman,Nizwa,Middle East,Female,45,2022-01-10
+66,Customer_66,France,Nice,Europe,Female,27,2022-09-26
+67,Customer_67,Kuwait,Hawalli,Middle East,Male,21,2022-03-11
+68,Customer_68,USA,Phoenix,North America,Male,65,2022-07-25
+69,Customer_69,Saudi Arabia,Riyadh,Middle East,Male,55,2022-05-02
+70,Customer_70,New Zealand,Wellington,Oceania,Male,50,2022-11-21
+71,Customer_71,Bangladesh,Chittagong,Asia,Male,56,2022-11-28
+72,Customer_72,Qatar,Al Wakrah,Middle East,Female,25,2022-03-16
+73,Customer_73,Jordan,Zarqa,Middle East,Male,57,2022-11-21
+74,Customer_74,Canada,Calgary,North America,Female,34,2022-09-19
+75,Customer_75,South Korea,Incheon,Asia,Male,34,2022-06-13
+76,Customer_76,Malaysia,Penang,Asia,Female,47,2022-07-24
+77,Customer_77,Bangladesh,Dhaka,Asia,Male,47,2022-02-17
+78,Customer_78,Saudi Arabia,Medina,Middle East,Male,22,2022-04-01
+79,Customer_79,Egypt,Alexandria,Middle East,Female,26,2022-07-07
+80,Customer_80,UAE,Dubai,Middle East,Male,41,2022-08-09
+81,Customer_81,Argentina,Córdoba,South America,Female,52,2022-01-06
+82,Customer_82,Poland,Lodz,Europe,Male,60,2022-03-24
+83,Customer_83,Lebanon,Sidon,Middle East,Male,26,2022-08-19
+84,Customer_84,Saudi Arabia,Riyadh,Middle East,Male,65,2022-03-24
+85,Customer_85,Lebanon,Tripoli,Middle East,Female,36,2022-02-26
+86,Customer_86,Lebanon,Tripoli,Middle East,Female,31,2022-01-15
+87,Customer_87,Malaysia,Johor Bahru,Asia,Female,34,2022-12-06
+88,Customer_88,Poland,Warsaw,Europe,Female,35,2022-12-10
+89,Customer_89,Chile,Santiago,South America,Female,26,2022-02-09
+90,Customer_90,Morocco,Marrakech,Middle East,Male,65,2022-05-20
+91,Customer_91,UAE,Al Ain,Middle East,Female,53,2022-12-28
+92,Customer_92,Indonesia,Jakarta,Asia,Male,62,2022-10-17
+93,Customer_93,Pakistan,Karachi,Asia,Female,55,2022-03-25
+94,Customer_94,UK,Manchester,Europe,Female,26,2022-12-11
+95,Customer_95,Bangladesh,Sylhet,Asia,Female,20,2022-07-02
+96,Customer_96,Tunisia,Sfax,Middle East,Male,60,2022-11-10
+97,Customer_97,Germany,Hamburg,Europe,Female,57,2022-10-14
+98,Customer_98,Iraq,Basra,Middle East,Male,29,2022-06-04
+99,Customer_99,Jordan,Amman,Middle East,Male,65,2022-07-15
+100,Customer_100,UAE,Ajman,Middle East,Male,35,2022-10-12
+101,Customer_101,Jordan,Amman,Middle East,Female,20,2022-05-06
+102,Customer_102,Poland,Krakow,Europe,Male,47,2022-07-06
+103,Customer_103,Lebanon,Sidon,Middle East,Male,32,2022-12-20
+104,Customer_104,Tunisia,Sfax,Middle East,Female,39,2022-08-12
+105,Customer_105,Nigeria,Lagos,Africa,Female,40,2022-02-07
+106,Customer_106,Bahrain,Hamad Town,Middle East,Female,19,2022-11-03
+107,Customer_107,Iraq,Mosul,Middle East,Male,55,2022-08-19
+108,Customer_108,Pakistan,Karachi,Asia,Male,56,2022-05-24
+109,Customer_109,Bahrain,Muharraq,Middle East,Female,45,2022-02-25
+110,Customer_110,Saudi Arabia,Medina,Middle East,Male,42,2022-03-12
+111,Customer_111,Oman,Salalah,Middle East,Female,20,2022-01-04
+112,Customer_112,Kuwait,Farwaniya,Middle East,Male,51,2022-04-01
+113,Customer_113,Kenya,Mombasa,Africa,Female,45,2022-11-27
+114,Customer_114,USA,Chicago,North America,Female,60,2022-10-30
+115,Customer_115,Poland,Lodz,Europe,Female,60,2022-06-06
+116,Customer_116,Colombia,Cali,South America,Female,62,2022-08-03
+117,Customer_117,USA,Phoenix,North America,Male,30,2022-05-31
+118,Customer_118,Qatar,Lusail,Middle East,Male,57,2022-03-16
+119,Customer_119,Chile,Concepción,South America,Female,53,2023-01-01
+120,Customer_120,France,Marseille,Europe,Female,31,2022-05-26
+121,Customer_121,USA,Phoenix,North America,Female,47,2022-05-20
+122,Customer_122,Chile,Antofagasta,South America,Male,50,2022-05-04
+123,Customer_123,Lebanon,Tripoli,Middle East,Male,36,2022-04-13
+124,Customer_124,UAE,Al Ain,Middle East,Female,23,2022-09-03
+125,Customer_125,Bahrain,Muharraq,Middle East,Male,30,2022-10-18
+126,Customer_126,Iraq,Baghdad,Middle East,Male,33,2022-05-03
+127,Customer_127,Canada,Ottawa,North America,Male,47,2022-06-03
+128,Customer_128,Argentina,Córdoba,South America,Female,49,2022-06-11
+129,Customer_129,Jordan,Zarqa,Middle East,Male,59,2022-01-14
+130,Customer_130,Tunisia,Tunis,Middle East,Male,45,2022-09-11
+131,Customer_131,Iraq,Basra,Middle East,Female,21,2022-03-22
+132,Customer_132,Bahrain,Riffa,Middle East,Male,47,2022-10-25
+133,Customer_133,UAE,Ajman,Middle East,Female,46,2022-02-22
+134,Customer_134,Lebanon,Tyre,Middle East,Female,28,2022-05-03
+135,Customer_135,Ethiopia,Mekelle,Africa,Female,33,2022-02-09
+136,Customer_136,Lebanon,Sidon,Middle East,Female,58,2022-09-01
+137,Customer_137,Tunisia,Sousse,Middle East,Female,22,2022-01-01
+138,Customer_138,South Korea,Incheon,Asia,Male,35,2022-07-14
+139,Customer_139,Egypt,Giza,Middle East,Male,26,2022-10-16
+140,Customer_140,Australia,Melbourne,Oceania,Female,62,2022-10-15
+141,Customer_141,Ghana,Kumasi,Africa,Male,44,2022-06-07
+142,Customer_142,Bahrain,Muharraq,Middle East,Female,44,2022-12-01
+143,Customer_143,Tunisia,Sfax,Middle East,Female,42,2022-03-08
+144,Customer_144,Oman,Muscat,Middle East,Female,48,2022-12-29
+145,Customer_145,Oman,Sohar,Middle East,Female,42,2022-06-01
+146,Customer_146,Jordan,Madaba,Middle East,Male,49,2022-09-11
+147,Customer_147,Sweden,Malmö,Europe,Female,49,2022-12-18
+148,Customer_148,Tunisia,Bizerte,Middle East,Female,60,2022-01-19
+149,Customer_149,Saudi Arabia,Mecca,Middle East,Male,47,2022-10-28
+150,Customer_150,Oman,Muscat,Middle East,Female,55,2022-03-19
+151,Customer_151,Nigeria,Lagos,Africa,Male,59,2022-05-27
+152,Customer_152,Bahrain,Riffa,Middle East,Female,29,2022-12-07
+153,Customer_153,Kuwait,Hawalli,Middle East,Female,38,2022-09-15
+154,Customer_154,Tunisia,Bizerte,Middle East,Female,39,2022-06-21
+155,Customer_155,New Zealand,Christchurch,Oceania,Female,34,2022-11-21
+156,Customer_156,Bahrain,Hamad Town,Middle East,Male,65,2022-03-31
+157,Customer_157,Japan,Tokyo,Asia,Female,32,2022-02-03
+158,Customer_158,Pakistan,Karachi,Asia,Male,19,2022-08-28
+159,Customer_159,Bahrain,Riffa,Middle East,Male,57,2022-10-15
+160,Customer_160,Malaysia,Penang,Asia,Male,48,2022-01-24
+161,Customer_161,Egypt,Cairo,Middle East,Male,47,2022-01-08
+162,Customer_162,Poland,Lodz,Europe,Female,28,2022-02-25
+163,Customer_163,Poland,Poznan,Europe,Male,28,2022-07-26
+164,Customer_164,Germany,Berlin,Europe,Male,37,2022-03-13
+165,Customer_165,UAE,Ajman,Middle East,Female,63,2022-09-22
+166,Customer_166,Mexico,Mexico City,North America,Male,24,2022-01-10
+167,Customer_167,Lebanon,Sidon,Middle East,Male,54,2022-12-11
+168,Customer_168,Qatar,Al Khor,Middle East,Female,60,2022-06-26
+169,Customer_169,Jordan,Amman,Middle East,Female,18,2022-05-31
+170,Customer_170,Spain,Seville,Europe,Male,45,2022-06-30
+171,Customer_171,Japan,Nagoya,Asia,Male,45,2022-10-03
+172,Customer_172,Jordan,Madaba,Middle East,Female,57,2022-04-01
+173,Customer_173,Tunisia,Bizerte,Middle East,Female,45,2022-03-04
+174,Customer_174,Bahrain,Muharraq,Middle East,Female,33,2022-11-18
+175,Customer_175,Turkey,Izmir,Europe,Female,33,2022-05-09
+176,Customer_176,Qatar,Lusail,Middle East,Female,19,2022-04-23
+177,Customer_177,India,Bangalore,Asia,Male,49,2022-09-15
+178,Customer_178,Egypt,Giza,Middle East,Female,39,2022-08-11
+179,Customer_179,Kenya,Kisumu,Africa,Male,51,2022-09-26
+180,Customer_180,Kuwait,Kuwait City,Middle East,Male,64,2022-06-07
+181,Customer_181,Lebanon,Tyre,Middle East,Male,62,2022-05-03
+182,Customer_182,UAE,Ajman,Middle East,Female,19,2022-11-15
+183,Customer_183,South Africa,Durban,Africa,Male,43,2022-01-12
+184,Customer_184,Colombia,Medellín,South America,Female,60,2022-03-10
+185,Customer_185,Bahrain,Muharraq,Middle East,Female,53,2022-04-05
+186,Customer_186,China,Shenzhen,Asia,Female,65,2022-03-26
+187,Customer_187,Canada,Montreal,North America,Female,62,2022-05-14
+188,Customer_188,UK,Birmingham,Europe,Female,34,2022-09-05
+189,Customer_189,Germany,Berlin,Europe,Male,38,2022-11-01
+190,Customer_190,Bahrain,Riffa,Middle East,Male,31,2022-04-29
+191,Customer_191,UAE,Sharjah,Middle East,Female,24,2022-09-24
+192,Customer_192,Chile,Concepción,South America,Male,41,2022-10-02
+193,Customer_193,Nigeria,Kano,Africa,Male,63,2022-04-03
+194,Customer_194,Poland,Krakow,Europe,Female,20,2022-12-05
+195,Customer_195,Lebanon,Sidon,Middle East,Male,58,2022-04-25
+196,Customer_196,Egypt,Cairo,Middle East,Male,54,2022-08-09
+197,Customer_197,Malaysia,Ipoh,Asia,Female,46,2022-07-11
+198,Customer_198,Chile,Valparaíso,South America,Male,34,2022-05-02
+199,Customer_199,Chile,Santiago,South America,Male,43,2022-04-25
+200,Customer_200,Bangladesh,Dhaka,Asia,Male,27,2022-10-17
+201,Customer_201,Turkey,Antalya,Europe,Female,23,2022-08-27
+202,Customer_202,Saudi Arabia,Riyadh,Middle East,Female,56,2022-03-02
+203,Customer_203,Kuwait,Salmiya,Middle East,Female,46,2022-05-20
+204,Customer_204,Nigeria,Kano,Africa,Female,37,2022-03-16
+205,Customer_205,Netherlands,Amsterdam,Europe,Male,31,2022-02-15
+206,Customer_206,Jordan,Zarqa,Middle East,Female,60,2022-11-21
+207,Customer_207,UAE,Abu Dhabi,Middle East,Male,29,2022-03-25
+208,Customer_208,China,Beijing,Asia,Male,18,2022-06-06
+209,Customer_209,Jordan,Aqaba,Middle East,Female,36,2022-12-16
+210,Customer_210,Kuwait,Salmiya,Middle East,Female,63,2022-08-10
+211,Customer_211,France,Toulouse,Europe,Male,61,2022-09-04
+212,Customer_212,India,Bangalore,Asia,Male,45,2022-11-04
+213,Customer_213,Turkey,Antalya,Europe,Male,59,2022-10-17
+214,Customer_214,Bahrain,Muharraq,Middle East,Male,22,2022-12-02
+215,Customer_215,Indonesia,Surabaya,Asia,Female,56,2022-03-16
+216,Customer_216,Bahrain,Muharraq,Middle East,Female,25,2022-05-07
+217,Customer_217,Lebanon,Sidon,Middle East,Female,35,2022-04-20
+218,Customer_218,Thailand,Pattaya,Asia,Female,23,2022-03-01
+219,Customer_219,Turkey,Istanbul,Europe,Female,65,2022-07-20
+220,Customer_220,Brazil,Brasília,South America,Male,23,2022-09-06
+221,Customer_221,China,Chengdu,Asia,Male,61,2022-08-17
+222,Customer_222,Italy,Florence,Europe,Male,29,2022-05-06
+223,Customer_223,UAE,Al Ain,Middle East,Female,35,2022-10-01
+224,Customer_224,Egypt,Aswan,Middle East,Female,58,2022-04-25
+225,Customer_225,Oman,Muscat,Middle East,Female,40,2022-06-06
+226,Customer_226,Bahrain,Muharraq,Middle East,Female,60,2022-11-09
+227,Customer_227,Australia,Melbourne,Oceania,Female,44,2022-01-11
+228,Customer_228,Iraq,Erbil,Middle East,Female,60,2022-06-10
+229,Customer_229,Chile,Santiago,South America,Female,23,2022-07-24
+230,Customer_230,Poland,Lodz,Europe,Female,25,2022-06-09
+231,Customer_231,Vietnam,Ho Chi Minh,Asia,Female,44,2022-12-05
+232,Customer_232,Tunisia,Sfax,Middle East,Female,57,2022-04-21
+233,Customer_233,Italy,Turin,Europe,Male,31,2022-08-18
+234,Customer_234,Tunisia,Sfax,Middle East,Female,46,2022-01-09
+235,Customer_235,Qatar,Lusail,Middle East,Male,19,2022-02-13
+236,Customer_236,Indonesia,Makassar,Asia,Male,63,2022-10-12
+237,Customer_237,Oman,Sohar,Middle East,Male,53,2022-06-07
+238,Customer_238,Jordan,Amman,Middle East,Male,25,2022-05-10
+239,Customer_239,Turkey,Istanbul,Europe,Male,49,2022-08-05
+240,Customer_240,Qatar,Al Khor,Middle East,Female,48,2022-05-05
+241,Customer_241,Kenya,Mombasa,Africa,Female,53,2022-10-19
+242,Customer_242,Ethiopia,Mekelle,Africa,Male,56,2022-04-16
+243,Customer_243,South Africa,Cape Town,Africa,Male,35,2022-06-03
+244,Customer_244,Egypt,Giza,Middle East,Female,18,2022-08-10
+245,Customer_245,Jordan,Irbid,Middle East,Female,27,2022-05-18
+246,Customer_246,Kenya,Nakuru,Africa,Female,39,2022-03-25
+247,Customer_247,Iraq,Najaf,Middle East,Female,47,2022-07-21
+248,Customer_248,Ghana,Kumasi,Africa,Male,54,2022-06-19
+249,Customer_249,Ghana,Kumasi,Africa,Female,20,2022-07-23
+250,Customer_250,Brazil,Salvador,South America,Female,42,2022-01-27
+251,Customer_251,Oman,Salalah,Middle East,Female,20,2022-10-29
+252,Customer_252,Egypt,Aswan,Middle East,Female,24,2022-05-21
+253,Customer_253,Brazil,São Paulo,South America,Female,18,2022-10-20
+254,Customer_254,Lebanon,Tyre,Middle East,Male,22,2022-05-06
+255,Customer_255,Kuwait,Hawalli,Middle East,Female,57,2022-01-12
+256,Customer_256,UK,Leeds,Europe,Male,39,2022-01-21
+257,Customer_257,Kenya,Nakuru,Africa,Female,58,2022-04-27
+258,Customer_258,South Korea,Daejeon,Asia,Male,57,2022-11-27
+259,Customer_259,Italy,Milan,Europe,Female,32,2022-11-16
+260,Customer_260,UAE,Ajman,Middle East,Male,58,2022-01-06
+261,Customer_261,Sweden,Stockholm,Europe,Female,28,2022-01-11
+262,Customer_262,New Zealand,Christchurch,Oceania,Male,20,2022-07-19
+263,Customer_263,Kuwait,Kuwait City,Middle East,Female,40,2022-06-24
+264,Customer_264,Tunisia,Bizerte,Middle East,Male,33,2022-04-05
+265,Customer_265,Colombia,Barranquilla,South America,Male,28,2022-10-04
+266,Customer_266,Thailand,Bangkok,Asia,Female,57,2022-01-17
+267,Customer_267,South Korea,Busan,Asia,Female,55,2022-10-20
+268,Customer_268,South Korea,Busan,Asia,Female,58,2022-08-24
+269,Customer_269,Egypt,Luxor,Middle East,Female,60,2022-12-28
+270,Customer_270,Oman,Nizwa,Middle East,Female,61,2022-03-28
+271,Customer_271,USA,Los Angeles,North America,Male,46,2022-07-09
+272,Customer_272,USA,Phoenix,North America,Female,58,2022-05-29
+273,Customer_273,Argentina,Rosario,South America,Female,37,2022-09-22
+274,Customer_274,South Africa,Pretoria,Africa,Female,24,2022-09-02
+275,Customer_275,Tunisia,Bizerte,Middle East,Female,54,2022-08-03
+276,Customer_276,Tunisia,Sousse,Middle East,Male,60,2022-06-13
+277,Customer_277,USA,Chicago,North America,Male,54,2022-01-15
+278,Customer_278,Turkey,Istanbul,Europe,Female,36,2022-09-06
+279,Customer_279,South Korea,Daejeon,Asia,Female,32,2022-02-10
+280,Customer_280,Vietnam,Hanoi,Asia,Female,61,2022-01-29
+281,Customer_281,Chile,Valparaíso,South America,Male,58,2022-02-05
+282,Customer_282,Lebanon,Beirut,Middle East,Female,46,2022-12-15
+283,Customer_283,Egypt,Aswan,Middle East,Female,64,2022-10-26
+284,Customer_284,UAE,Dubai,Middle East,Female,38,2022-06-03
+285,Customer_285,Italy,Milan,Europe,Male,26,2022-03-31
+286,Customer_286,Jordan,Irbid,Middle East,Female,28,2022-08-23
+287,Customer_287,Morocco,Fes,Middle East,Female,65,2022-07-12
+288,Customer_288,France,Paris,Europe,Female,22,2022-10-21
+289,Customer_289,Oman,Salalah,Middle East,Female,53,2022-06-28
+290,Customer_290,Spain,Madrid,Europe,Female,18,2022-08-19
+291,Customer_291,Jordan,Madaba,Middle East,Male,47,2022-06-27
+292,Customer_292,Jordan,Irbid,Middle East,Female,58,2022-06-25
+293,Customer_293,Canada,Toronto,North America,Male,48,2022-12-20
+294,Customer_294,Egypt,Aswan,Middle East,Female,57,2022-09-10
+295,Customer_295,UAE,Dubai,Middle East,Female,62,2022-07-31
+296,Customer_296,Germany,Frankfurt,Europe,Male,26,2022-12-09
+297,Customer_297,Bangladesh,Dhaka,Asia,Female,49,2022-11-03
+298,Customer_298,Qatar,Doha,Middle East,Male,52,2022-10-24
+299,Customer_299,Sweden,Uppsala,Europe,Female,41,2022-01-23
+300,Customer_300,Saudi Arabia,Medina,Middle East,Female,55,2022-10-14
+301,Customer_301,Saudi Arabia,Mecca,Middle East,Male,49,2022-02-20
+302,Customer_302,Germany,Frankfurt,Europe,Female,20,2022-01-13
+303,Customer_303,France,Marseille,Europe,Male,46,2022-05-19
+304,Customer_304,Poland,Krakow,Europe,Female,24,2022-01-15
+305,Customer_305,Malaysia,Johor Bahru,Asia,Female,21,2022-06-12
+306,Customer_306,Australia,Brisbane,Oceania,Male,25,2022-05-14
+307,Customer_307,Tunisia,Tunis,Middle East,Male,59,2022-02-08
+308,Customer_308,Lebanon,Beirut,Middle East,Male,39,2022-08-30
+309,Customer_309,Vietnam,Hanoi,Asia,Male,22,2022-03-24
+310,Customer_310,Oman,Salalah,Middle East,Male,32,2022-07-17
+311,Customer_311,Morocco,Rabat,Middle East,Male,35,2022-10-19
+312,Customer_312,Saudi Arabia,Jeddah,Middle East,Female,29,2022-11-06
+313,Customer_313,Jordan,Amman,Middle East,Male,18,2022-07-02
+314,Customer_314,Ghana,Kumasi,Africa,Female,19,2022-10-04
+315,Customer_315,Mexico,Monterrey,North America,Male,26,2022-05-31
+316,Customer_316,South Korea,Daejeon,Asia,Male,65,2022-11-30
+317,Customer_317,Iraq,Erbil,Middle East,Female,41,2022-04-14
+318,Customer_318,Kuwait,Kuwait City,Middle East,Female,50,2022-09-10
+319,Customer_319,Kuwait,Kuwait City,Middle East,Female,47,2022-02-06
+320,Customer_320,Bahrain,Manama,Middle East,Male,48,2022-06-10
+321,Customer_321,France,Toulouse,Europe,Male,49,2022-01-02
+322,Customer_322,Indonesia,Medan,Asia,Male,23,2022-07-21
+323,Customer_323,China,Chengdu,Asia,Male,22,2022-10-29
+324,Customer_324,Oman,Sohar,Middle East,Female,42,2022-03-02
+325,Customer_325,Ethiopia,Gondar,Africa,Female,50,2022-02-26
+326,Customer_326,Malaysia,Ipoh,Asia,Male,62,2022-11-04
+327,Customer_327,UK,Glasgow,Europe,Male,45,2022-05-15
+328,Customer_328,Sweden,Gothenburg,Europe,Female,39,2022-05-14
+329,Customer_329,Iraq,Erbil,Middle East,Female,64,2022-11-14
+330,Customer_330,Bahrain,Muharraq,Middle East,Female,38,2022-01-26
+331,Customer_331,Egypt,Giza,Middle East,Female,27,2022-01-15
+332,Customer_332,Pakistan,Faisalabad,Asia,Male,23,2022-11-19
+333,Customer_333,Jordan,Amman,Middle East,Female,24,2022-06-25
+334,Customer_334,UAE,Abu Dhabi,Middle East,Male,55,2022-03-20
+335,Customer_335,Saudi Arabia,Medina,Middle East,Female,60,2022-10-31
+336,Customer_336,Jordan,Aqaba,Middle East,Female,60,2022-05-30
+337,Customer_337,Argentina,Buenos Aires,South America,Female,56,2022-07-26
+338,Customer_338,South Korea,Incheon,Asia,Male,54,2022-04-17
+339,Customer_339,Morocco,Rabat,Middle East,Male,60,2022-04-30
+340,Customer_340,UAE,Abu Dhabi,Middle East,Male,40,2022-03-23
+341,Customer_341,Tunisia,Sousse,Middle East,Male,35,2022-03-14
+342,Customer_342,Morocco,Rabat,Middle East,Female,53,2022-02-17
+343,Customer_343,Kuwait,Kuwait City,Middle East,Female,19,2022-10-01
+344,Customer_344,Iraq,Mosul,Middle East,Female,39,2022-07-06
+345,Customer_345,Iraq,Baghdad,Middle East,Male,27,2022-03-18
+346,Customer_346,Sweden,Uppsala,Europe,Male,27,2022-02-11
+347,Customer_347,Poland,Warsaw,Europe,Male,65,2022-04-05
+348,Customer_348,Saudi Arabia,Jeddah,Middle East,Female,44,2022-05-14
+349,Customer_349,Egypt,Giza,Middle East,Male,41,2022-07-26
+350,Customer_350,Poland,Lodz,Europe,Male,21,2022-10-14
+351,Customer_351,Tunisia,Sfax,Middle East,Male,61,2022-11-21
+352,Customer_352,Argentina,Rosario,South America,Female,60,2022-05-29
+353,Customer_353,China,Guangzhou,Asia,Female,44,2022-08-15
+354,Customer_354,Kuwait,Salmiya,Middle East,Male,40,2022-05-26
+355,Customer_355,Saudi Arabia,Riyadh,Middle East,Female,61,2022-01-19
+356,Customer_356,Turkey,Antalya,Europe,Female,51,2022-01-25
+357,Customer_357,Jordan,Irbid,Middle East,Male,32,2022-06-13
+358,Customer_358,Spain,Bilbao,Europe,Male,18,2022-09-19
+359,Customer_359,Kenya,Kisumu,Africa,Male,26,2022-08-24
+360,Customer_360,Italy,Naples,Europe,Female,25,2022-12-29
+361,Customer_361,Egypt,Luxor,Middle East,Female,29,2022-10-27
+362,Customer_362,Turkey,Bursa,Europe,Male,50,2022-03-21
+363,Customer_363,Morocco,Marrakech,Middle East,Male,43,2022-12-11
+364,Customer_364,France,Toulouse,Europe,Male,47,2022-11-23
+365,Customer_365,Kenya,Kisumu,Africa,Female,54,2022-06-08
+366,Customer_366,Egypt,Luxor,Middle East,Female,25,2022-06-08
+367,Customer_367,Ghana,Accra,Africa,Female,28,2022-02-19
+368,Customer_368,Nigeria,Ibadan,Africa,Female,23,2022-05-23
+369,Customer_369,Qatar,Doha,Middle East,Male,45,2022-03-06
+370,Customer_370,Saudi Arabia,Mecca,Middle East,Male,43,2022-07-27
+371,Customer_371,UAE,Sharjah,Middle East,Male,39,2022-10-07
+372,Customer_372,Jordan,Amman,Middle East,Male,51,2022-04-15
+373,Customer_373,UAE,Abu Dhabi,Middle East,Female,40,2022-02-05
+374,Customer_374,India,Delhi,Asia,Male,24,2022-10-19
+375,Customer_375,Saudi Arabia,Dammam,Middle East,Male,29,2022-02-27
+376,Customer_376,Lebanon,Tripoli,Middle East,Male,29,2022-02-14
+377,Customer_377,Brazil,Salvador,South America,Female,54,2022-03-11
+378,Customer_378,Jordan,Aqaba,Middle East,Female,58,2022-07-24
+379,Customer_379,Canada,Vancouver,North America,Female,22,2022-05-06
+380,Customer_380,Oman,Nizwa,Middle East,Female,35,2022-03-05
+381,Customer_381,UAE,Dubai,Middle East,Female,50,2022-11-25
+382,Customer_382,South Korea,Incheon,Asia,Female,46,2022-12-13
+383,Customer_383,Poland,Warsaw,Europe,Female,36,2022-11-23
+384,Customer_384,Colombia,Bogotá,South America,Female,47,2022-03-10
+385,Customer_385,Malaysia,Kuala Lumpur,Asia,Female,54,2022-02-02
+386,Customer_386,USA,Los Angeles,North America,Female,56,2022-05-03
+387,Customer_387,Oman,Salalah,Middle East,Male,46,2022-11-10
+388,Customer_388,Qatar,Al Khor,Middle East,Male,50,2022-02-05
+389,Customer_389,Thailand,Chiang Mai,Asia,Male,33,2022-01-04
+390,Customer_390,USA,Houston,North America,Female,51,2022-04-09
+391,Customer_391,New Zealand,Wellington,Oceania,Female,41,2022-08-10
+392,Customer_392,Iraq,Erbil,Middle East,Female,39,2022-01-19
+393,Customer_393,Egypt,Aswan,Middle East,Male,58,2022-02-04
+394,Customer_394,Bangladesh,Sylhet,Asia,Male,39,2022-11-14
+395,Customer_395,Lebanon,Tyre,Middle East,Female,34,2022-01-30
+396,Customer_396,Kenya,Mombasa,Africa,Female,23,2022-03-09
+397,Customer_397,Argentina,Córdoba,South America,Female,37,2022-01-31
+398,Customer_398,Iraq,Erbil,Middle East,Male,56,2022-01-04
+399,Customer_399,Thailand,Bangkok,Asia,Female,53,2022-06-23
+400,Customer_400,Pakistan,Islamabad,Asia,Male,60,2022-01-07
+401,Customer_401,UAE,Al Ain,Middle East,Male,59,2022-01-23
+402,Customer_402,Nigeria,Ibadan,Africa,Female,19,2022-06-30
+403,Customer_403,Tunisia,Sousse,Middle East,Male,31,2022-07-11
+404,Customer_404,Mexico,Puebla,North America,Male,32,2022-10-23
+405,Customer_405,Lebanon,Tripoli,Middle East,Male,36,2022-11-11
+406,Customer_406,Chile,Santiago,South America,Female,57,2022-10-26
+407,Customer_407,Egypt,Aswan,Middle East,Female,27,2022-10-10
+408,Customer_408,Jordan,Zarqa,Middle East,Male,64,2022-05-22
+409,Customer_409,Nigeria,Lagos,Africa,Female,41,2022-01-20
+410,Customer_410,UAE,Abu Dhabi,Middle East,Female,57,2022-08-09
+411,Customer_411,Lebanon,Tyre,Middle East,Male,52,2022-09-01
+412,Customer_412,Ethiopia,Gondar,Africa,Female,30,2022-06-27
+413,Customer_413,Ethiopia,Mekelle,Africa,Female,36,2022-06-20
+414,Customer_414,Italy,Florence,Europe,Female,28,2022-09-21
+415,Customer_415,Poland,Poznan,Europe,Male,34,2022-12-06
+416,Customer_416,Morocco,Fes,Middle East,Female,53,2022-11-10
+417,Customer_417,Oman,Muscat,Middle East,Female,23,2022-10-11
+418,Customer_418,Lebanon,Sidon,Middle East,Female,50,2022-10-18
+419,Customer_419,Japan,Nagoya,Asia,Male,32,2022-05-16
+420,Customer_420,Thailand,Phuket,Asia,Male,44,2022-12-05
+421,Customer_421,Vietnam,Can Tho,Asia,Female,33,2022-06-18
+422,Customer_422,Vietnam,Ho Chi Minh,Asia,Female,32,2022-12-18
+423,Customer_423,UAE,Sharjah,Middle East,Male,63,2022-02-03
+424,Customer_424,Tunisia,Sousse,Middle East,Male,26,2022-12-13
+425,Customer_425,Saudi Arabia,Dammam,Middle East,Female,62,2022-10-22
+426,Customer_426,France,Toulouse,Europe,Female,57,2022-12-30
+427,Customer_427,Morocco,Casablanca,Middle East,Male,34,2022-09-13
+428,Customer_428,Chile,Valparaíso,South America,Female,25,2022-08-07
+429,Customer_429,Egypt,Alexandria,Middle East,Female,25,2022-12-08
+430,Customer_430,UAE,Abu Dhabi,Middle East,Female,58,2022-02-17
+431,Customer_431,Kuwait,Farwaniya,Middle East,Male,25,2022-04-21
+432,Customer_432,Pakistan,Karachi,Asia,Male,63,2022-10-20
+433,Customer_433,Sweden,Malmö,Europe,Female,18,2022-02-21
+434,Customer_434,UAE,Sharjah,Middle East,Male,54,2022-06-02
+435,Customer_435,Saudi Arabia,Jeddah,Middle East,Male,51,2022-07-01
+436,Customer_436,South Korea,Seoul,Asia,Male,42,2022-05-06
+437,Customer_437,Saudi Arabia,Riyadh,Middle East,Female,41,2022-08-25
+438,Customer_438,Canada,Toronto,North America,Female,22,2022-07-09
+439,Customer_439,South Korea,Busan,Asia,Male,55,2022-07-15
+440,Customer_440,Saudi Arabia,Jeddah,Middle East,Male,40,2022-03-28
+441,Customer_441,Saudi Arabia,Dammam,Middle East,Male,61,2022-05-09
+442,Customer_442,New Zealand,Hamilton,Oceania,Male,26,2022-11-30
+443,Customer_443,Egypt,Luxor,Middle East,Male,36,2022-09-20
+444,Customer_444,Egypt,Cairo,Middle East,Male,20,2022-07-24
+445,Customer_445,Canada,Montreal,North America,Female,52,2022-05-04
+446,Customer_446,Ethiopia,Gondar,Africa,Male,59,2022-09-26
+447,Customer_447,New Zealand,Christchurch,Oceania,Female,21,2022-01-31
+448,Customer_448,Thailand,Phuket,Asia,Female,25,2022-06-27
+449,Customer_449,Egypt,Luxor,Middle East,Female,65,2022-05-21
+450,Customer_450,Saudi Arabia,Mecca,Middle East,Female,29,2022-04-22
+451,Customer_451,Bangladesh,Rajshahi,Asia,Female,51,2022-08-18
+452,Customer_452,UK,London,Europe,Female,23,2022-05-26
+453,Customer_453,Iraq,Najaf,Middle East,Male,52,2022-08-04
+454,Customer_454,Nigeria,Kano,Africa,Male,23,2022-07-18
+455,Customer_455,UAE,Sharjah,Middle East,Female,46,2022-02-27
+456,Customer_456,Tunisia,Bizerte,Middle East,Male,62,2022-05-19
+457,Customer_457,Jordan,Irbid,Middle East,Female,20,2022-07-05
+458,Customer_458,Morocco,Tangier,Middle East,Female,35,2022-02-08
+459,Customer_459,Saudi Arabia,Riyadh,Middle East,Male,60,2022-02-09
+460,Customer_460,UAE,Ajman,Middle East,Female,50,2022-01-19
+461,Customer_461,UAE,Abu Dhabi,Middle East,Male,27,2022-02-24
+462,Customer_462,Turkey,Bursa,Europe,Male,26,2022-11-28
+463,Customer_463,Thailand,Chiang Mai,Asia,Female,41,2022-06-19
+464,Customer_464,Spain,Bilbao,Europe,Male,56,2022-10-15
+465,Customer_465,Ghana,Cape Coast,Africa,Female,41,2022-05-19
+466,Customer_466,Egypt,Cairo,Middle East,Male,51,2022-06-28
+467,Customer_467,Oman,Nizwa,Middle East,Female,59,2022-08-12
+468,Customer_468,Argentina,Córdoba,South America,Male,19,2022-09-28
+469,Customer_469,Bahrain,Hamad Town,Middle East,Female,53,2022-11-02
+470,Customer_470,Ghana,Tamale,Africa,Female,63,2022-05-18
+471,Customer_471,Jordan,Zarqa,Middle East,Female,62,2022-04-25
+472,Customer_472,Ghana,Kumasi,Africa,Male,26,2022-11-25
+473,Customer_473,Jordan,Aqaba,Middle East,Male,63,2022-05-19
+474,Customer_474,Chile,Santiago,South America,Female,60,2022-07-08
+475,Customer_475,Germany,Berlin,Europe,Female,37,2022-10-13
+476,Customer_476,New Zealand,Wellington,Oceania,Female,50,2022-09-09
+477,Customer_477,Saudi Arabia,Riyadh,Middle East,Male,26,2022-09-02
+478,Customer_478,UK,Leeds,Europe,Male,41,2022-03-24
+479,Customer_479,Ghana,Tamale,Africa,Female,53,2022-10-27
+480,Customer_480,Germany,Cologne,Europe,Male,22,2022-07-27
+481,Customer_481,Poland,Wroclaw,Europe,Female,51,2022-06-05
+482,Customer_482,South Korea,Daegu,Asia,Male,26,2022-07-23
+483,Customer_483,Morocco,Casablanca,Middle East,Female,47,2022-01-18
+484,Customer_484,Poland,Poznan,Europe,Female,26,2022-03-25
+485,Customer_485,Spain,Bilbao,Europe,Male,26,2022-05-25
+486,Customer_486,Nigeria,Port Harcourt,Africa,Male,25,2022-04-11
+487,Customer_487,Saudi Arabia,Jeddah,Middle East,Female,28,2022-10-11
+488,Customer_488,Oman,Sohar,Middle East,Male,40,2022-04-11
+489,Customer_489,Ethiopia,Gondar,Africa,Male,34,2022-09-23
+490,Customer_490,Chile,Concepción,South America,Male,58,2022-07-30
+491,Customer_491,Morocco,Tangier,Middle East,Male,50,2022-02-07
+492,Customer_492,Sweden,Gothenburg,Europe,Male,28,2022-01-29
+493,Customer_493,Oman,Sohar,Middle East,Male,19,2022-11-21
+494,Customer_494,Qatar,Doha,Middle East,Female,59,2022-09-16
+495,Customer_495,Morocco,Tangier,Middle East,Female,57,2022-02-08
+496,Customer_496,Egypt,Cairo,Middle East,Female,58,2022-03-28
+497,Customer_497,Spain,Valencia,Europe,Female,48,2022-08-29
+498,Customer_498,Saudi Arabia,Mecca,Middle East,Female,47,2022-11-25
+499,Customer_499,Australia,Sydney,Oceania,Male,46,2022-06-03
+500,Customer_500,New Zealand,Hamilton,Oceania,Female,31,2022-07-11
+501,Customer_501,South Korea,Daejeon,Asia,Male,38,2022-07-22
+502,Customer_502,Germany,Hamburg,Europe,Female,26,2022-06-26
+503,Customer_503,Lebanon,Beirut,Middle East,Female,33,2022-05-08
+504,Customer_504,Canada,Toronto,North America,Female,46,2022-08-28
+505,Customer_505,India,Delhi,Asia,Male,21,2022-08-06
+506,Customer_506,Kuwait,Farwaniya,Middle East,Female,33,2022-10-12
+507,Customer_507,Nigeria,Kano,Africa,Female,30,2022-10-12
+508,Customer_508,Canada,Calgary,North America,Female,49,2022-07-28
+509,Customer_509,Ethiopia,Mekelle,Africa,Male,23,2022-06-14
+510,Customer_510,Malaysia,Ipoh,Asia,Male,31,2022-03-09
+511,Customer_511,Sweden,Malmö,Europe,Male,21,2022-08-10
+512,Customer_512,Iraq,Erbil,Middle East,Female,36,2022-04-02
+513,Customer_513,Kenya,Nairobi,Africa,Male,45,2022-10-25
+514,Customer_514,Argentina,Rosario,South America,Female,43,2022-06-28
+515,Customer_515,Saudi Arabia,Riyadh,Middle East,Female,21,2022-03-16
+516,Customer_516,Jordan,Madaba,Middle East,Male,41,2022-03-24
+517,Customer_517,Egypt,Giza,Middle East,Male,42,2022-04-18
+518,Customer_518,USA,Houston,North America,Female,57,2022-01-18
+519,Customer_519,New Zealand,Auckland,Oceania,Male,24,2022-06-14
+520,Customer_520,Kuwait,Hawalli,Middle East,Female,53,2022-06-28
+521,Customer_521,Spain,Barcelona,Europe,Male,56,2022-04-16
+522,Customer_522,Egypt,Luxor,Middle East,Male,20,2022-12-13
+523,Customer_523,Ghana,Kumasi,Africa,Female,48,2022-04-11
+524,Customer_524,Brazil,Salvador,South America,Male,56,2022-04-13
+525,Customer_525,Mexico,Guadalajara,North America,Female,57,2022-07-22
+526,Customer_526,Morocco,Rabat,Middle East,Female,57,2022-08-01
+527,Customer_527,Iraq,Najaf,Middle East,Female,50,2022-04-16
+528,Customer_528,Oman,Nizwa,Middle East,Female,48,2022-12-24
+529,Customer_529,Saudi Arabia,Dammam,Middle East,Female,61,2022-11-06
+530,Customer_530,Argentina,Mendoza,South America,Female,64,2022-01-14
+531,Customer_531,Canada,Toronto,North America,Female,34,2022-01-31
+532,Customer_532,New Zealand,Wellington,Oceania,Male,55,2022-05-01
+533,Customer_533,New Zealand,Wellington,Oceania,Female,27,2022-01-18
+534,Customer_534,UK,Manchester,Europe,Male,54,2022-01-08
+535,Customer_535,Bangladesh,Dhaka,Asia,Male,19,2022-05-21
+536,Customer_536,Ethiopia,Gondar,Africa,Female,27,2022-06-04
+537,Customer_537,Brazil,Rio de Janeiro,South America,Female,50,2022-02-22
+538,Customer_538,Bahrain,Hamad Town,Middle East,Male,63,2022-10-23
+539,Customer_539,Morocco,Tangier,Middle East,Male,53,2022-07-19
+540,Customer_540,UAE,Ajman,Middle East,Female,38,2022-10-05
+541,Customer_541,Ethiopia,Mekelle,Africa,Female,52,2022-07-04
+542,Customer_542,Netherlands,The Hague,Europe,Female,30,2022-08-28
+543,Customer_543,Bahrain,Muharraq,Middle East,Female,32,2022-08-02
+544,Customer_544,Japan,Yokohama,Asia,Male,62,2022-01-06
+545,Customer_545,Sweden,Uppsala,Europe,Female,48,2022-07-07
+546,Customer_546,Egypt,Aswan,Middle East,Female,36,2022-10-31
+547,Customer_547,UAE,Al Ain,Middle East,Female,43,2022-07-09
+548,Customer_548,Japan,Osaka,Asia,Female,20,2022-08-07
+549,Customer_549,Tunisia,Tunis,Middle East,Female,46,2022-01-31
+550,Customer_550,Bangladesh,Sylhet,Asia,Female,31,2022-09-20
+551,Customer_551,Tunisia,Sousse,Middle East,Female,26,2022-11-07
+552,Customer_552,Brazil,Rio de Janeiro,South America,Male,21,2022-01-24
+553,Customer_553,UK,Glasgow,Europe,Male,58,2022-09-04
+554,Customer_554,UK,London,Europe,Male,44,2022-07-16
+555,Customer_555,Colombia,Barranquilla,South America,Male,61,2022-10-23
+556,Customer_556,Iraq,Baghdad,Middle East,Male,44,2022-02-01
+557,Customer_557,Kuwait,Farwaniya,Middle East,Female,59,2022-09-21
+558,Customer_558,Jordan,Irbid,Middle East,Female,36,2022-02-05
+559,Customer_559,Pakistan,Karachi,Asia,Male,59,2022-03-14
+560,Customer_560,Sweden,Gothenburg,Europe,Male,29,2022-06-02
+561,Customer_561,South Korea,Busan,Asia,Male,43,2022-04-23
+562,Customer_562,Qatar,Al Wakrah,Middle East,Female,20,2022-12-28
+563,Customer_563,Kuwait,Hawalli,Middle East,Male,39,2022-08-09
+564,Customer_564,Jordan,Aqaba,Middle East,Female,26,2022-04-18
+565,Customer_565,Egypt,Luxor,Middle East,Female,30,2022-11-05
+566,Customer_566,Spain,Valencia,Europe,Male,64,2022-05-12
+567,Customer_567,Iraq,Mosul,Middle East,Male,18,2022-07-13
+568,Customer_568,Morocco,Marrakech,Middle East,Male,29,2022-02-23
+569,Customer_569,Nigeria,Ibadan,Africa,Female,50,2022-07-18
+570,Customer_570,Egypt,Cairo,Middle East,Female,60,2022-11-14
+571,Customer_571,Tunisia,Sfax,Middle East,Male,48,2022-07-20
+572,Customer_572,Vietnam,Hanoi,Asia,Male,34,2022-06-19
+573,Customer_573,Iraq,Basra,Middle East,Female,35,2022-07-17
+574,Customer_574,Sweden,Malmö,Europe,Male,34,2022-02-01
+575,Customer_575,Argentina,Rosario,South America,Male,21,2022-01-25
+576,Customer_576,Ethiopia,Addis Ababa,Africa,Female,37,2022-10-12
+577,Customer_577,Kuwait,Farwaniya,Middle East,Female,62,2022-11-02
+578,Customer_578,South Africa,Durban,Africa,Female,57,2022-09-10
+579,Customer_579,Tunisia,Sfax,Middle East,Male,48,2022-10-15
+580,Customer_580,Bahrain,Hamad Town,Middle East,Female,44,2022-01-07
+581,Customer_581,Morocco,Tangier,Middle East,Female,52,2022-01-26
+582,Customer_582,Australia,Melbourne,Oceania,Male,61,2022-03-02
+583,Customer_583,Tunisia,Tunis,Middle East,Female,51,2022-01-06
+584,Customer_584,Lebanon,Sidon,Middle East,Male,54,2022-11-05
+585,Customer_585,Poland,Warsaw,Europe,Male,54,2022-04-02
+586,Customer_586,Bahrain,Riffa,Middle East,Male,38,2022-04-10
+587,Customer_587,Saudi Arabia,Mecca,Middle East,Male,61,2022-09-18
+588,Customer_588,UAE,Al Ain,Middle East,Female,23,2022-04-15
+589,Customer_589,UAE,Ajman,Middle East,Male,47,2022-10-26
+590,Customer_590,Kuwait,Farwaniya,Middle East,Female,54,2022-12-03
+591,Customer_591,Kuwait,Farwaniya,Middle East,Female,64,2022-12-21
+592,Customer_592,Turkey,Bursa,Europe,Female,18,2022-09-12
+593,Customer_593,Qatar,Doha,Middle East,Male,45,2022-07-09
+594,Customer_594,Lebanon,Beirut,Middle East,Male,22,2022-05-05
+595,Customer_595,Chile,Santiago,South America,Female,44,2022-10-01
+596,Customer_596,Morocco,Rabat,Middle East,Female,41,2022-06-20
+597,Customer_597,Japan,Nagoya,Asia,Female,42,2022-11-21
+598,Customer_598,Kuwait,Salmiya,Middle East,Female,25,2022-10-02
+599,Customer_599,Qatar,Lusail,Middle East,Male,64,2022-09-09
+600,Customer_600,Jordan,Amman,Middle East,Male,37,2022-05-09
